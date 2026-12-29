@@ -153,6 +153,7 @@ El aviso no quiere decir que Apple haya encontrado algo malo, sino que no la ha 
 - **Undaload:** un Mac con Apple Silicon y macOS 13 o posterior. Para ver los vídeos dentro de la app, macOS 14.
 - **El primer día** baja unos 750 MB de programas que usa por dentro, y ocupan 950 MB. Te lo dice antes.
 - **Para charlar con Undine**, macOS 13.3 o posterior. La app elige el modelo según tu Mac y lo baja sola después: de 25 a 29 GB, o 2,6 si tiene menos memoria. Ese es más pequeño y se equivoca más. Hacen falta otros 10 GB libres. Si ahora no te viene bien, pulsa «Dejarlo para luego». [Cuál le toca al tuyo](docs/instalar.md#undine)
+- **Hoy, en los Mac con menos memoria, el modelo de Undine no se puede bajar.** Llega con la 0.66.2. Lo demás funciona.
 
 <h2 id="de-fiar">Antes de fiarte</h2>
 

@@ -153,6 +153,7 @@ The warning doesn’t mean Apple found something bad. It means Apple hasn’t lo
 - **For Undaload:** an Apple Silicon Mac with macOS 13 or later. To play videos inside the app, macOS 14.
 - **On first launch:** a download of about 750 MB for the helper programs it relies on. They take up 950 MB, and it tells you before it starts.
 - **To chat with Undine:** macOS 13.3 or later. The app picks a model to suit your Mac, then downloads it by itself: 25 to 29 GB, or 2.6 GB if your Mac has less memory. That one is smaller and gets more things wrong. You’ll need another 10 GB free. Not a good moment? Click “Leave it for later”. [Which one your Mac gets](docs/instalar.en.md#undine)
+- **Right now, Undine’s model can’t be downloaded on Macs with less memory.** That’s coming in 0.66.2. Everything else works.
 
 <h2 id="trust">Before you trust it</h2>
 
