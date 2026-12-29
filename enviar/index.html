@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-VWibraZetVmmV4tYncQczOBQUNx6FOB9z1eYJFdHROw='; style-src 'sha256-5KmHjbhEUJsa+vX0h27vWBHHENMdW1F08mZeK0bCDME='; worker-src blob:; connect-src wss:; img-src data:; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types undaload-disco">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#eaefee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#070b0d" media="(prefers-color-scheme: dark)">
+  <title>Undaload</title>
+  <link rel="icon" href="data:image/png;base64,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">
+  <style>
+/* Los colores de Marea, el tema de serie de Undaload (DESIGN.md, 2). */
+:root {
+  color-scheme: light dark;
+  --pagina: light-dark(#eaefee, #070b0d);
+  --texto: light-dark(#121f22, #e9f0ef);
+  --segundo: light-dark(#47595c, #9dabac);
+  --detalle: light-dark(#536467, #849395);
+  --alzado: light-dark(#dde5e3, #162024);
+  --relleno: light-dark(#0a7072, #0b7a7c);
+  --acento: light-dark(#087375, #4fd8c9);
+  --agua-1: light-dark(#e85d5a, #ff8f8a);
+  --agua-2: light-dark(#8a5cd6, #b38cf2);
+  --agua-3: light-dark(#2b7fd9, #58a6f5);
+  --agua-4: light-dark(#0b9a92, #4fe0cf);
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html {
+  background: var(--pagina);
+  color: var(--texto);
+  font: 1.0625rem/1.45 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+  accent-color: var(--acento);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+h1, p, ul { margin: 0; padding: 0; }
+header, main { width: 100%; max-width: 640px; margin-inline: auto; padding-inline: max(24px, env(safe-area-inset-left)) max(24px, env(safe-area-inset-right)); }
+header { display: flex; align-items: center; gap: 10px; padding-top: calc(12px + env(safe-area-inset-top)); font-weight: 600; }
+main { padding-top: clamp(40px, 13dvh, 128px); }
+
+/* Lo que se manda es lo único grande de la página. */
+h1 { font-size: clamp(1.75rem, 1.2rem + 2.6vw, 2.5rem); line-height: 1.12; font-weight: 650; letter-spacing: -.02em; text-wrap: balance; margin-block: 6px 8px; }
+.dato { color: var(--segundo); font-variant-numeric: tabular-nums; }
+#aviso { color: var(--detalle); font-size: .9375rem; margin-top: 20px; max-width: 36em; }
+#aviso:empty, #dicho:empty, #cuanto:empty, #antes:empty { display: none; }
+#dicho { max-width: 34em; margin-top: 12px; color: var(--segundo); text-wrap: pretty; }
+#salidas { margin: 12px 0 0; padding-inline-start: 1.2em; color: var(--segundo); max-width: 34em; }
+#salidas li + li { margin-top: 6px; }
+#salidas a { color: var(--acento); }
+header a { color: inherit; text-decoration: none; padding-block: 11px; }
+header a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+progress { width: 100%; height: 6px; margin-top: 18px; appearance: none; border: 0 solid; border-radius: 3px; overflow: clip; background: var(--alzado); }
+progress::-webkit-progress-bar { background: transparent; }
+progress::-webkit-progress-value { background: var(--acento); transition: inline-size .3s linear; }
+progress::-moz-progress-bar { background: var(--acento); }
+
+.mandos { display: flex; flex-wrap: wrap; gap: 10px; }
+.mandos:has(button:not([hidden])) { margin-top: 24px; }
+button {
+  font: inherit; font-weight: 600; min-height: 48px; padding: 0 22px; border: 0; border-radius: 10px;
+  cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none;
+  transition: transform .12s ease-out, background-color .12s ease-out;
+}
+.lleno { background: var(--relleno); color: #fff; }
+.suave { background: var(--alzado); color: var(--texto); }
+button:active { transform: scale(.97); }
+button:disabled { cursor: not-allowed; opacity: .55; }
+@media (hover: hover) and (pointer: fine) {
+  .lleno:hover { background: color-mix(in oklab, var(--relleno), #000 14%); }
+  .suave:hover { background: color-mix(in oklab, var(--alzado), var(--texto) 8%); }
+}
+@media (max-width: 480px) { .mandos button { flex: 1 1 100%; } }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; border-radius: 4px; }
+button:focus-visible { border-radius: 10px; }
+
+/* El agua ocupa lo que sobra y sube con lo que se recibe. Nunca pasa por detrás de un texto. */
+#mar { flex: 1 1 0; min-height: 96px; width: 100%; display: block; margin-top: 28px; pointer-events: none; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { *, ::-webkit-progress-value { transition: none !important; } }
+@media (forced-colors: active) { progress { border: 1px solid; } }
+</style>
+</head>
+<body>
+  <header>
+    <img src="data:image/png;base64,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" alt="" width="28" height="28">
+    <a id="pie" href="https://github.com/SwonDev/Undaload" rel="noopener">Undaload</a>
+  </header>
+  <main>
+    <p id="antes" class="dato"></p>
+    <h1 id="titulo"></h1>
+    <p id="cuanto" class="dato"></p>
+    <progress id="barra" max="1" value="0" hidden></progress>
+    <p id="dicho"></p>
+    <ul id="salidas" hidden></ul>
+    <div class="mandos">
+      <button id="hacer" class="lleno" type="button" hidden></button>
+      <button id="otra" class="suave" type="button" hidden></button>
+    </div>
+    <p id="aviso" class="dato"></p>
+    <p id="voz" class="oculto" role="status"></p>
+    <noscript>Esta página necesita JavaScript para recibir el archivo. · This page needs JavaScript to receive the file. · 此页面需要 JavaScript 才能接收文件。</noscript>
+  </main>
+  <canvas id="mar" aria-hidden="true"></canvas>
+  <script>
+"use strict";
+// Recibe un archivo desde el Mac de quien ha dado el enlace. La llave va detrás de la almohadilla: el navegador no la manda a
+// nadie, y aquí solo sale de ella dónde encontrarse y con qué se cierra lo que se dicen. Lo demás va directo de un aparato a otro.
+
+const TEXTOS = {
+  es: {
+    titulo: "Un archivo para ti",
+    buscando: "Buscando el Mac de quien te lo manda…",
+    te_mandan: "Te mandan",
+    guardar: "Guardar",
+    directo: "Viene cifrado y directo desde su Mac. Para eso, los dos veis la dirección de Internet del otro.",
+    preparando: "Preparando dónde guardarlo…",
+    de: (van, total) => `${van} de ${total}`,
+    quedan: (t) => `quedan ${t}`,
+    s: (n) => `${n} s`, min: (n) => `${n} min`, h: (n) => `${n} h`,
+    abierta: "Deja esta página abierta hasta que acabe. Si se corta, sigue por donde iba.",
+    cortado: "Se ha cortado. Sigo llamando, y seguirá por donde iba.",
+    comprobando: "Comprobando que ha llegado bien…",
+    guardado: "Guardado",
+    en_su_sitio: "Está donde has elegido.",
+    en_descargas: "Mira en tus descargas. Si no ha salido, pulsa otra vez.",
+    otra_vez: "Guardar otra vez",
+    reintentar: "Probar otra vez",
+    no_llego: "No llego a su Mac",
+    no_contesta: "No contesta. Sigo llamando mientras tengas esto abierto.",
+    no_une: "Contesta, pero vuestras redes no dejan que se conecten.",
+    prueba_1: "Pídele que tenga el Mac despierto y Undaload abierto.",
+    prueba_2: "Prueba desde otra red: con los datos del móvil o con otra wifi.",
+    prueba_3: "Si estáis en la misma casa, que lo mande desde Compartir, en «En casa».",
+    prueba_4: ["Si tienes un Mac, instala ", "Undaload", " y que te lo mande de la otra manera."],
+    caducado: "Este enlace ya no vale", caducado_que: "Duran un día y sirven para una sola vez. Pídele otro.",
+    quitado: "Ya no lo comparte", quitado_que: "Quien te lo mandaba ha quitado el enlace. No tienes nada a medias guardado.",
+    cambiado: "El archivo ha cambiado", cambiado_que: "Ya no es el que te mandaba. Pídele que te lo mande de nuevo.",
+    de_otro: "Lo está bajando otra persona", de_otro_que: "Cada enlace es para una sola. Pídele otro para ti.",
+    incompleto: "A este enlace le falta un trozo", incompleto_que: "Ábrelo desde el mensaje original o cópialo entero.",
+    sin_directa: "Este navegador no puede recibirlo", sin_directa_que: "No deja conexiones directas. Abre el enlace en Safari, Chrome, Edge o Firefox.",
+    no_cabe: "No cabe en este navegador", no_cabe_que: (t) => `Son ${t} y no hay sitio libre suficiente. En un ordenador, Chrome o Edge lo guardan directamente en el disco.`,
+    no_guarda: "No se ha podido guardar", no_guarda_que: "Mira si queda sitio en el disco y prueba otra vez.",
+    mal: "No ha llegado bien", mal_que: "Lo que ha llegado no coincide con lo que se mandó. Prueba otra vez.",
+    pie: "Enviado con Undaload",
+  },
+  en: {
+    titulo: "A file for you",
+    buscando: "Looking for the sender's Mac…",
+    te_mandan: "Sent to you",
+    guardar: "Save",
+    directo: "It comes encrypted, straight from their Mac. For that to work, you each see the other's internet address.",
+    preparando: "Getting ready to save it…",
+    de: (van, total) => `${van} of ${total}`,
+    quedan: (t) => `${t} left`,
+    s: (n) => `${n} s`, min: (n) => `${n} min`, h: (n) => `${n} h`,
+    abierta: "Keep this page open until it's done. If it drops, it picks up where it left off.",
+    cortado: "The connection dropped. Still calling, and it will pick up where it left off.",
+    comprobando: "Checking it arrived in one piece…",
+    guardado: "Saved",
+    en_su_sitio: "It's where you chose to put it.",
+    en_descargas: "Check your downloads. If it's not there, press again.",
+    otra_vez: "Save again",
+    reintentar: "Try again",
+    no_llego: "Can't reach their Mac",
+    no_contesta: "No answer. Still calling while you keep this open.",
+    no_une: "It answers, but your networks won't let the two connect.",
+    prueba_1: "Ask them to keep the Mac awake with Undaload open.",
+    prueba_2: "Try another network: mobile data or a different Wi-Fi.",
+    prueba_3: "If you're in the same home, they can send it from Share, under “On your network”.",
+    prueba_4: ["If you have a Mac, install ", "Undaload", " and they can send it the other way."],
+    caducado: "This link no longer works", caducado_que: "Links last a day and work once. Ask for a new one.",
+    quitado: "It's no longer shared", quitado_que: "The sender removed the link. Nothing half-saved was left behind.",
+    cambiado: "The file has changed", cambiado_que: "It's no longer the one they were sending. Ask them to send it again.",
+    de_otro: "Someone else is getting it", de_otro_que: "Each link is for one person. Ask for one of your own.",
+    incompleto: "Part of this link is missing", incompleto_que: "Open it from the original message, or copy the whole thing.",
+    sin_directa: "This browser can't receive it", sin_directa_que: "It doesn't allow direct connections. Open the link in Safari, Chrome, Edge or Firefox.",
+    no_cabe: "It won't fit in this browser", no_cabe_que: (t) => `It's ${t} and there isn't enough free space. On a computer, Chrome or Edge can save it straight to disk.`,
+    no_guarda: "Couldn't save it", no_guarda_que: "Check there's space left on the disk and try again.",
+    mal: "It didn't arrive intact", mal_que: "What arrived doesn't match what was sent. Try again.",
+    pie: "Sent with Undaload",
+  },
+  zh: {
+    titulo: "有人给你发了一个文件",
+    buscando: "正在寻找发送者的 Mac…",
+    te_mandan: "发给你的是",
+    guardar: "存储",
+    directo: "文件经过加密，直接来自对方的 Mac。为此，你们双方都能看到对方的网络地址。",
+    preparando: "正在准备存储位置…",
+    de: (van, total) => `${van} / ${total}`,
+    quedan: (t) => `还剩 ${t}`,
+    s: (n) => `${n} 秒`, min: (n) => `${n} 分钟`, h: (n) => `${n} 小时`,
+    abierta: "完成之前请不要关闭此页面。如果中断，会从断开处继续。",
+    cortado: "连接中断了。正在重新呼叫，会从断开处继续。",
+    comprobando: "正在检查文件是否完整…",
+    guardado: "已存储",
+    en_su_sitio: "文件在你选择的位置。",
+    en_descargas: "请查看下载内容。如果没有出现，请再按一次。",
+    otra_vez: "再次存储",
+    reintentar: "重试",
+    no_llego: "连接不到对方的 Mac",
+    no_contesta: "没有应答。只要此页面开着，就会继续呼叫。",
+    no_une: "对方有应答，但你们的网络不允许两台设备直接连接。",
+    prueba_1: "请对方让 Mac 保持唤醒并打开 Undaload。",
+    prueba_2: "换个网络试试：手机流量或其他 Wi-Fi。",
+    prueba_3: "如果你们在同一个家里，对方可以在“共享”的“家中”里发送。",
+    prueba_4: ["如果你有 Mac，可以安装 ", "Undaload", "，让对方用另一种方式发送。"],
+    caducado: "此链接已失效", caducado_que: "链接有效期为一天，只能使用一次。请对方再发一个。",
+    quitado: "对方已停止共享", quitado_que: "发送者移除了链接。这里没有留下未完成的文件。",
+    cambiado: "文件已更改", cambiado_que: "它已不是对方要发的那个文件。请对方重新发送。",
+    de_otro: "另一个人正在接收", de_otro_que: "每个链接只供一人使用。请对方给你单独发一个。",
+    incompleto: "此链接不完整", incompleto_que: "请从原始消息中打开，或复制完整链接。",
+    sin_directa: "此浏览器无法接收", sin_directa_que: "它不允许直接连接。请用 Safari、Chrome、Edge 或 Firefox 打开链接。",
+    no_cabe: "此浏览器放不下", no_cabe_que: (t) => `文件大小为 ${t}，可用空间不足。在电脑上，Chrome 或 Edge 可以直接存到磁盘。`,
+    no_guarda: "无法存储", no_guarda_que: "请检查磁盘剩余空间，然后重试。",
+    mal: "文件不完整", mal_que: "收到的内容与发送的不一致。请重试。",
+    pie: "通过 Undaload 发送",
+  },
+};
+const lengua = (navigator.languages ?? [navigator.language]).map((l) => l.slice(0, 2)).find((l) => l in TEXTOS) ?? "en";
+const T = TEXTOS[lengua];
+document.documentElement.lang = lengua === "zh" ? "zh-Hans" : lengua;
+
+const $ = (id) => document.getElementById(id);
+const BLOQUE = 1 << 20;
+/** Sin disco donde ir guardando, todo va en la memoria: más de esto puede cerrar la pestaña. */
+const EN_MEMORIA = 500 * BLOQUE;
+const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// ── El agua ─────────────────────────────────────────────────────────────────────────────────────────────────────────────
+// La de la app: puntos que crecen con un tramado ordenado y tres ondas que no se repiten. Sube con lo que llega.
+const Agua = (() => {
+  const CELDA = 6;
+  const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((n) => (n + 0.5) / 16);
+  const lienzo = $("mar");
+  const pincel = lienzo.getContext("2d");
+  const calma = matchMedia("(prefers-reduced-motion: reduce)");
+  let ancho = 0, alto = 0, nivel = 0.2, quiere = 0.2, viva = false, pedido = 0, ultimo = 0, tiempo = 7, tintas = [];
+
+  function colores() {
+    // Los de `light-dark()` no se resuelven al leer la variable: los da un elemento que los lleve puestos.
+    const muestra = document.createElement("i");
+    document.body.append(muestra);
+    tintas = [1, 2, 3, 4].map((n) => {
+      muestra.style.color = `var(--agua-${n})`;
+      return getComputedStyle(muestra).color;
+    });
+    muestra.remove();
+  }
+  function medir() {
+    const caja = lienzo.getBoundingClientRect();
+    const densidad = Math.min(devicePixelRatio || 1, 2);
+    [ancho, alto] = [caja.width, caja.height];
+    lienzo.width = Math.round(ancho * densidad);
+    lienzo.height = Math.round(alto * densidad);
+    pincel.setTransform(densidad, 0, 0, densidad, 0, 0);
+    pintar();
+    seguir();
+  }
+  function pintar() {
+    if (alto < 24 || !tintas.length) return;
+    pincel.clearRect(0, 0, ancho, alto);
+    const degradado = pincel.createLinearGradient(0, 0, ancho, 0);
+    tintas.forEach((t, i) => degradado.addColorStop(i / 3, t));
+    pincel.fillStyle = degradado;
+    pincel.beginPath();
+    const bravura = (viva ? 1 : 0.7) * Math.min(1, alto / 160);
+    for (let x = 0, c = 0; x < ancho; x += CELDA, c++) {
+      const ola = Math.sin(x * 0.021 + tiempo * 0.9) * 9 + Math.sin(x * 0.047 - tiempo * 1.35) * 4 + Math.sin(x * 0.0093 + tiempo * 0.55) * 12;
+      const orilla = alto - (alto - 26) * nivel + ola * bravura;
+      for (let y = Math.max(0, Math.floor(orilla / CELDA) - 1) * CELDA, f = y / CELDA; y < alto; y += CELDA, f++) {
+        const hondo = y - orilla;
+        if (hondo <= -CELDA) continue;
+        const nace = Math.min(1, hondo / CELDA + 1);
+        const luz = Math.max(0.2, Math.exp(-Math.max(0, hondo) / 60)) + Math.sin(x * 0.03 + y * 0.05 + tiempo) * 0.06;
+        const punto = Math.min(1, luz * 1.5 - BAYER[(f % 4) * 4 + (c % 4)] * 0.42);
+        if (punto <= 0.05) continue;
+        const r = punto * nace * CELDA * 0.42;
+        pincel.moveTo(x + CELDA / 2 + r, y + CELDA / 2);
+        pincel.arc(x + CELDA / 2, y + CELDA / 2, r, 0, 6.2832);
+      }
+    }
+    pincel.fill();
+  }
+  function paso(ahora) {
+    pedido = 0;
+    const va = Math.min(0.1, (ahora - ultimo) / 1000 || 0);
+    if (va >= 0.03) {
+      ultimo = ahora;
+      tiempo += va * (viva ? 1 : 0.45);
+      nivel += (quiere - nivel) * Math.min(1, va * 3);
+      pintar();
+    }
+    seguir();
+  }
+  function seguir() {
+    if (pedido || document.hidden || alto < 24 || calma.matches) return;
+    pedido = requestAnimationFrame(paso);
+  }
+  const cambia = () => { colores(); pintar(); };
+  new ResizeObserver(medir).observe(lienzo);
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", cambia);
+  document.addEventListener("visibilitychange", seguir);
+  calma.addEventListener("change", seguir);
+  cambia();
+  return {
+    poner(cuanto, moverse) {
+      quiere = 0.2 + cuanto * 0.8;
+      viva = moverse;
+      if (calma.matches) { nivel = quiere; pintar(); }
+      seguir();
+    },
+  };
+})();
+
+// ── Lo que se ve ────────────────────────────────────────────────────────────────────────────────────────────────────────
+const numeros = new Intl.NumberFormat(document.documentElement.lang, { maximumFractionDigits: 1 });
+function tamano(bytes) {
+  // Como lo cuenta un Mac: de mil en mil.
+  const nombres = ["B", "KB", "MB", "GB", "TB"];
+  let n = 0;
+  while (bytes >= 1000 && n < 4) { bytes /= 1000; n++; }
+  return `${numeros.format(n < 2 ? Math.round(bytes) : bytes)} ${nombres[n]}`;
+}
+function tiempo(segundos) {
+  if (segundos < 60) return T.s(Math.max(1, Math.round(segundos)));
+  return segundos < 5400 ? T.min(Math.round(segundos / 60)) : T.h(numeros.format(segundos / 3600));
+}
+
+let leido = "";
+/** Pone la página entera de una vez: lo que no se diga, no está. */
+function ver({ antes = "", titulo = T.titulo, cuanto = "", va = null, dicho = "", salidas = false, hacer = null, otra = null, aviso = "", agua = 0, viva = false }) {
+  $("antes").textContent = antes;
+  $("titulo").textContent = titulo;
+  $("cuanto").textContent = cuanto;
+  $("dicho").textContent = dicho;
+  $("aviso").textContent = aviso;
+  $("salidas").hidden = !salidas;
+  $("barra").hidden = va === null;
+  if (va !== null) { $("barra").value = va; $("barra").setAttribute("aria-label", titulo); }
+  for (const [id, que] of [["hacer", hacer], ["otra", otra]]) {
+    const boton = $(id);
+    boton.hidden = !que;
+    boton.disabled = false;
+    if (que) [boton.textContent, boton.onclick] = que;
+  }
+  Agua.poner(agua, viva);
+  // Quien no ve la pantalla se entera de cada cambio de situación, no de cada megabyte.
+  const oido = [antes, titulo, dicho].filter(Boolean).join(". ");
+  if (oido !== leido) $("voz").textContent = leido = oido;
+  document.title = va === null ? `${titulo} · Undaload` : `${Math.floor(va * 100)} % · ${titulo}`;
+}
+const [delante, enlace, detras] = T.prueba_4;
+const cuarta = document.createElement("a");
+cuarta.href = "https://github.com/SwonDev/Undaload/releases/latest";
+cuarta.textContent = enlace;
+for (const t of [[T.prueba_1], [T.prueba_2], [T.prueba_3], [delante, cuarta, detras]]) {
+  const li = document.createElement("li");
+  li.append(...t);
+  $("salidas").append(li);
+}
+$("pie").textContent = T.pie;
+
+// ── La llave del enlace ─────────────────────────────────────────────────────────────────────────────────────────────────
+const textoABytes = (t) => new TextEncoder().encode(t);
+const hex = (b) => Array.from(b, (n) => n.toString(16).padStart(2, "0")).join("");
+const deBase64 = (t) => Uint8Array.from(atob(t.replaceAll("-", "+").replaceAll("_", "/")), (c) => c.charCodeAt(0));
+const aBase64 = (b) => {
+  let t = "";
+  for (let i = 0; i < b.length; i += 8192) t += String.fromCharCode(...b.subarray(i, i + 8192));
+  return btoa(t).replaceAll("+", "-").replaceAll("/", "_").replaceAll("=", "");
+};
+
+class Llave {
+  static async leer(detras) {
+    // «1.secreto.servidor~servidor»: los servidores llevan puntos.
+    const [, version, secreto, servidores] = detras.match(/^(\d+)\.([^.]*)\.(.+)$/) ?? [];
+    if (version !== "1" || !/^[\w-]{43}$/.test(secreto ?? "") || !servidores) return null;
+    const suyos = servidores.split("~").filter((s) => /^[a-z0-9.-]+(:\d+)?$/i.test(s)).slice(0, 5);
+    if (!suyos.length) return null;
+    const suya = new Llave();
+    suya.servidores = suyos;
+    suya.base = await crypto.subtle.importKey("raw", deBase64(secreto), "HKDF", false, ["deriveBits", "deriveKey"]);
+    const [mia, delMac] = await Promise.all(["navegador", "mac"].map(async (de) => ({
+      sala: hex(new Uint8Array(await crypto.subtle.deriveBits(suya.#para(`sala ${de}`), suya.base, 256)).slice(0, 16)),
+      clave: await crypto.subtle.deriveKey(suya.#para(`clave ${de}`), suya.base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]),
+    })));
+    return Object.assign(suya, { mia, delMac });
+  }
+  #para(que) {
+    return { name: "HKDF", hash: "SHA-256", salt: new Uint8Array(32), info: textoABytes(`undaload enlace 1 ${que}`) };
+  }
+  async cerrar(que) {
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const datos = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, this.mia.clave, textoABytes(JSON.stringify(que))));
+    const junto = new Uint8Array(12 + datos.length);
+    junto.set(iv);
+    junto.set(datos, 12);
+    return aBase64(junto);
+  }
+  async abrir(cerrado) {
+    try {
+      const junto = deBase64(cerrado);
+      const datos = await crypto.subtle.decrypt({ name: "AES-GCM", iv: junto.slice(0, 12) }, this.delMac.clave, junto.slice(12));
+      return JSON.parse(new TextDecoder().decode(datos));
+    } catch {
+      return null;
+    }
+  }
+}
+
+// ── La firma que piden los repetidores (BIP-340) ────────────────────────────────────────────────────────────────────────
+// Con una clave que nace y muere con la página. No protege nada: lo que importa va cerrado con la llave del enlace.
+const Firma = (() => {
+  const P = 2n ** 256n - 2n ** 32n - 977n;
+  const N = 0xfffffffffffffffffffffffffffffffebaaedce6af48a03bbfd25e8cd0364141n;
+  const G = [0x79be667ef9dcbbac55a06295ce870b07029bfcdb2dce28d959f2815b16f81798n, 0x483ada7726a3c4655da4fbfc0e1108a8fd17b448a68554199c47d08ffb10d4b8n];
+  const m = (a, n = P) => ((a % n) + n) % n;
+  function inverso(a, n = P) {
+    let [r, s, x, y] = [m(a, n), n, 1n, 0n];
+    while (r > 1n) { const q = s / r; [r, s] = [s - q * r, r]; [x, y] = [y - q * x, x]; }
+    return m(x, n);
+  }
+  function suma(a, b) {
+    if (!a) return b;
+    if (!b) return a;
+    if (a[0] === b[0] && a[1] !== b[1]) return null;
+    const pendiente = a[0] === b[0] ? m(3n * a[0] * a[0] * inverso(2n * a[1])) : m((b[1] - a[1]) * inverso(b[0] - a[0]));
+    const x = m(pendiente * pendiente - a[0] - b[0]);
+    return [x, m(pendiente * (a[0] - x) - a[1])];
+  }
+  function veces(n) {
+    let [r, p] = [null, G];
+    for (; n > 0n; n >>= 1n) { if (n & 1n) r = suma(r, p); p = suma(p, p); }
+    return r;
+  }
+  const bytes = (n) => Uint8Array.from(n.toString(16).padStart(64, "0").match(/../g), (h) => parseInt(h, 16));
+  const numero = (b) => BigInt(`0x${hex(b)}`);
+  const sha = async (...partes) => new Uint8Array(await crypto.subtle.digest("SHA-256", new Uint8Array(await new Blob(partes).arrayBuffer())));
+  const marcada = async (marca, ...partes) => { const t = await sha(textoABytes(marca)); return sha(t, t, ...partes); };
+  async function firmar(id, d0) {
+    const p = veces(d0);
+    const d = p[1] & 1n ? N - d0 : d0;
+    const azar = numero(await marcada("BIP0340/aux", crypto.getRandomValues(new Uint8Array(32))));
+    const k0 = m(numero(await marcada("BIP0340/nonce", bytes(d ^ azar), bytes(p[0]), id)), N);
+    const r = veces(k0);
+    const k = r[1] & 1n ? N - k0 : k0;
+    const e = m(numero(await marcada("BIP0340/challenge", bytes(r[0]), bytes(p[0]), id)), N);
+    return hex(bytes(r[0])) + hex(bytes(m(k + e * d, N)));
+  }
+  const clave = m(numero(crypto.getRandomValues(new Uint8Array(32))), N - 1n) + 1n;
+  const quien = hex(bytes(veces(clave)[0]));
+  const clase = async (sala) => { const s = await sha(textoABytes(sala)); return 20000 + ((s[0] << 8) | s[1]) % 10000; };
+  return {
+    clase,
+    async mensaje(sala, content) {
+      const [kind, tags, created_at] = [await clase(sala), [["x", sala]], Math.floor(Date.now() / 1000)];
+      const id = await sha(textoABytes(JSON.stringify([0, quien, created_at, kind, tags, content])));
+      return JSON.stringify(["EVENT", { id: hex(id), pubkey: quien, created_at, kind, tags, content, sig: await firmar(id, clave) }]);
+    },
+  };
+})();
+
+// ── Encontrarse ─────────────────────────────────────────────────────────────────────────────────────────────────────────
+/** Los repetidores, mientras hace falta que los dos se digan algo. */
+class Sala {
+  #hilos = [];
+  #oyentes = new Set();
+  constructor(llave) {
+    this.llave = llave;
+    for (const servidor of llave.servidores) this.#llamar(servidor);
+  }
+  async #llamar(servidor) {
+    const clase = await Firma.clase(this.llave.delMac.sala);
+    let ws;
+    try { ws = new WebSocket(`wss://${servidor}/`); } catch { return; }
+    this.#hilos.push(ws);
+    ws.onopen = () => ws.send(JSON.stringify(["REQ", "u", { kinds: [clase], "#x": [this.llave.delMac.sala] }]));
+    ws.onmessage = async ({ data }) => {
+      let m;
+      try { m = JSON.parse(data); } catch { return; }
+      if (m?.[0] !== "EVENT" || typeof m[2]?.content !== "string") return;
+      const dicho = await this.llave.abrir(m[2].content);
+      if (dicho) for (const oye of this.#oyentes) oye(dicho);
+    };
+  }
+  async decir(que) {
+    const mensaje = await Firma.mensaje(this.llave.mia.sala, await this.llave.cerrar(que));
+    for (const ws of this.#hilos) {
+      if (ws.readyState === WebSocket.OPEN) ws.send(mensaje);
+      else if (ws.readyState === WebSocket.CONNECTING) ws.addEventListener("open", () => ws.send(mensaje), { once: true });
+    }
+  }
+  oir(hacer) { this.#oyentes.add(hacer); return () => this.#oyentes.delete(hacer); }
+  cerrar() { for (const ws of this.#hilos) ws.close(); }
+}
+
+const alAzar = () => hex(crypto.getRandomValues(new Uint8Array(16)));
+class Problema extends Error { constructor(cual) { super(cual); this.cual = cual; } }
+
+/** Llama al Mac y da el canal abierto. */
+async function llamar(llave, quien) {
+  const pc = new RTCPeerConnection({ iceServers: [{ urls: "stun:stun.cloudflare.com:3478" }] });
+  const canal = pc.createDataChannel("undaload");
+  canal.binaryType = "arraybuffer";
+  const sala = new Sala(llave);
+  try {
+    await pc.setLocalDescription(await pc.createOffer());
+    // Las direcciones salen en un momento; la que tarde más no merece la espera.
+    if (pc.iceGatheringState !== "complete") {
+      await Promise.race([espera(2500), new Promise((r) => pc.addEventListener("icegatheringstatechange", () => pc.iceGatheringState === "complete" && r()))]);
+    }
+    const id = alAzar();
+    const contesta = new Promise((bien, mal) => sala.oir(({ sdp, no }) => {
+      if (sdp?.id === id) bien(sdp.sdp);
+      if (no?.id === id) mal(new Problema({ de_otro: "de_otro", ya_no_vale: "caducado" }[no.no] ?? "no_contesta"));
+    }));
+    contesta.catch(() => {});
+    const abierto = new Promise((bien) => { canal.onopen = bien; });
+    let suya = null;
+    for (let vez = 0; vez < 3 && !suya; vez++) {
+      await sala.decir({ id, quien, sdp: pc.localDescription.sdp });
+      suya = await Promise.race([contesta, espera(3500)]);
+    }
+    if (!suya) throw new Problema("no_contesta");
+    await pc.setRemoteDescription({ type: "answer", sdp: suya });
+    if (!(await Promise.race([abierto.then(() => true), espera(12000)]))) throw new Problema("no_une");
+    return { pc, canal };
+  } catch (e) {
+    pc.close();
+    throw e;
+  } finally {
+    sala.cerrar();
+  }
+}
+
+// ── Guardarlo ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+// Lo que escribe en el disco del navegador, aparte para no parar la página. Lo que hay de otra vez sirve para seguir.
+const DISCO = `
+let archivo, va = 0;
+onmessage = async ({ data: { orden, nombre, datos, sitio } }) => {
+  try {
+    if (orden === "abrir") {
+      const raiz = await navigator.storage.getDirectory();
+      const suyo = await raiz.getFileHandle(nombre, { create: true });
+      // Al recargar la página, la de antes tarda un momento en soltarlo.
+      for (let vez = 0; !archivo; vez++) {
+        try { archivo = await suyo.createSyncAccessHandle(); } catch (e) {
+          if (vez === 15) throw e;
+          await new Promise((r) => setTimeout(r, 200));
+        }
+      }
+      va = archivo.getSize();
+      postMessage({ va });
+    } else if (orden === "cortar") {
+      archivo.truncate(sitio); va = sitio; postMessage({ va });
+    } else if (orden === "poner") {
+      if (archivo.write(new Uint8Array(datos), { at: va }) !== datos.byteLength) throw new Error("lleno");
+      va += datos.byteLength;
+      // Lo que no se manda al disco se pierde si se cierra la pestaña.
+      if (va % ${8 * BLOQUE} === 0) archivo.flush();
+      postMessage({ va });
+    } else { archivo?.flush(); archivo?.close(); postMessage({ va }); }
+  } catch (e) { postMessage({ mal: String(e) }); }
+};`;
+
+const MARCA = "undaload-";
+/** Lo a medias de otros enlaces no se queda ocupando sitio. */
+async function limpiar(menos = "") {
+  try {
+    const raiz = await navigator.storage.getDirectory();
+    for await (const nombre of raiz.keys()) {
+      if (nombre.startsWith(MARCA) && nombre !== menos) await raiz.removeEntry(nombre).catch(() => {});
+    }
+  } catch { /* No tiene disco propio: nada que limpiar. */ }
+}
+
+/** En el sitio que elija la persona, directo. */
+class EnSuSitio {
+  van = 0;
+  static async abrir(nombre) {
+    const donde = await showSaveFilePicker({ suggestedName: nombre });
+    return Object.assign(new EnSuSitio(), { hoja: await donde.createWritable() });
+  }
+  async poner(datos) { await this.hoja.write(datos); this.van += datos.byteLength; }
+  async vaciar() { await this.hoja.seek(0); await this.hoja.truncate(0); this.van = 0; }
+  async acabar() { await this.hoja.close(); return T.en_su_sitio; }
+  async dejar() { await this.hoja.abort().catch(() => {}); }
+}
+
+/** En el disco del navegador, y de ahí a Descargas. */
+class EnElNavegador {
+  van = 0;
+  static async abrir(sala, nombre, total) {
+    // Hay navegadores que solo lo dan a medias: si aquí falla, va a la memoria.
+    await navigator.storage.getDirectory();
+    const suyo = Object.assign(new EnElNavegador(), { nombre, dentro: MARCA + sala.slice(0, 16) });
+    await limpiar(suyo.dentro);
+    const { quota = 0, usage = 0 } = await navigator.storage.estimate();
+    const guion = URL.createObjectURL(new Blob([DISCO], { type: "text/javascript" }));
+    const politica = globalThis.trustedTypes?.createPolicy("undaload-disco", { createScriptURL: (u) => u });
+    suyo.obrero = new Worker(politica ? politica.createScriptURL(guion) : guion);
+    suyo.van = await suyo.#pedir({ orden: "abrir", nombre: suyo.dentro });
+    if (quota - usage < total - suyo.van) { await suyo.dejar(); throw new Problema("no_cabe"); }
+    // Solo hay bloques enteros, salvo si se cerró a mitad de uno.
+    const enteros = Math.floor(Math.min(suyo.van, total) / BLOQUE) * BLOQUE;
+    if (suyo.van !== enteros) suyo.van = await suyo.#pedir({ orden: "cortar", sitio: enteros });
+    return suyo;
+  }
+  #pedir(que, lleva = []) {
+    return new Promise((bien, mal) => {
+      this.obrero.onmessage = ({ data }) => ("mal" in data ? mal(new Problema("no_guarda")) : bien(data.va));
+      this.obrero.onerror = () => mal(new Problema("no_guarda"));
+      this.obrero.postMessage(que, lleva);
+    });
+  }
+  async poner(datos) { this.van = await this.#pedir({ orden: "poner", datos }, [datos]); }
+  async vaciar() { this.van = await this.#pedir({ orden: "cortar", sitio: 0 }); }
+  async acabar() {
+    await this.#pedir({ orden: "cerrar" });
+    this.obrero.terminate();
+    const raiz = await navigator.storage.getDirectory();
+    this.archivo = await (await raiz.getFileHandle(this.dentro)).getFile();
+    this.bajar();
+    // Descargas hace su propia copia: con tiempo de sobra para acabarla, esta sobra.
+    setTimeout(() => limpiar(), 60_000 + this.archivo.size / 20_000);
+    return T.en_descargas;
+  }
+  bajar() {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(this.archivo);
+    a.download = this.nombre;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60_000);
+  }
+  async dejar() {
+    // Si ya no contesta, se cierra igual.
+    await Promise.race([this.#pedir({ orden: "cerrar" }).catch(() => {}), espera(1000)]);
+    this.obrero.terminate();
+    await limpiar();
+  }
+}
+
+/** En la memoria, si no hay otro sitio. */
+class EnLaMemoria extends EnElNavegador {
+  trozos = [];
+  constructor(nombre) { super(); this.nombre = nombre; }
+  async poner(datos) { this.trozos.push(datos); this.van += datos.byteLength; }
+  async vaciar() { this.trozos = []; this.van = 0; }
+  async acabar() { this.archivo = new Blob(this.trozos, { type: "application/octet-stream" }); this.bajar(); return T.en_descargas; }
+  async dejar() { this.trozos = []; }
+}
+
+async function dondeGuardar(llave, que) {
+  if ("showSaveFilePicker" in globalThis) return EnSuSitio.abrir(que.nombre);
+  try {
+    return await EnElNavegador.abrir(llave.mia.sala, que.nombre, que.tamano);
+  } catch (e) {
+    if (e instanceof Problema && e.cual === "no_cabe") throw e;
+    if (que.tamano > EN_MEMORIA) throw new Problema("no_cabe");
+    return new EnLaMemoria(que.nombre);
+  }
+}
+
+// ── De principio a fin ──────────────────────────────────────────────────────────────────────────────────────────────────
+/** Un nombre que viene de otro: sin letras que no se ven ni que lo den la vuelta. */
+const limpio = (n) => (String(n).replace(/[\p{Cc}\p{Cf}\u2028\u2029/\\]/gu, "").trim().slice(0, 200) || "archivo");
+
+/** Una conexión, hasta que acabe o se corte. Dice «cortado» para que se vuelva a llamar. */
+async function recibir({ pc, canal }, estado, alSaber) {
+  return new Promise((bien, mal) => {
+    let [junto, lleno, cola, vigila] = [null, 0, Promise.resolve(), 0];
+    const sumas = [];
+    const fuera = (e) => { clearInterval(vigila); canal.onmessage = canal.onclose = null; pc.close(); e ? mal(e) : bien("cortado"); };
+    canal.onclose = () => fuera();
+    // Si la wifi se va, el canal tarda en enterarse.
+    let callado = 0;
+    vigila = setInterval(() => {
+      callado = ["disconnected", "failed"].includes(pc.connectionState) ? callado + 1 : 0;
+      if (callado > 5 || pc.connectionState === "closed") fuera();
+    }, 1000);
+    const guardar = (datos) => {
+      cola = cola.then(async () => {
+        sumas.push(new Uint8Array(await crypto.subtle.digest("SHA-256", datos)));
+        const mide = datos.byteLength;
+        await estado.sitio.poner(datos);
+        estado.llegan += mide;
+        if (canal.readyState === "open") canal.send(JSON.stringify({ van: estado.sitio.van }));
+      }).catch(fuera);
+    };
+    const nuevo = () => {
+      const quedan = estado.que.tamano - estado.recibidos;
+      junto = new Uint8Array(Math.min(BLOQUE, quedan));
+      lleno = 0;
+    };
+    estado.traer = () => {
+      estado.recibidos = estado.sitio.van;
+      sumas.length = 0;
+      nuevo();
+      canal.send(JSON.stringify({ trae: estado.sitio.van }));
+    };
+    canal.onmessage = ({ data }) => {
+      if (typeof data !== "string") {
+        const b = new Uint8Array(data);
+        if (!junto || lleno + b.length > junto.length) return fuera(new Problema("mal"));
+        junto.set(b, lleno);
+        lleno += b.length;
+        estado.recibidos += b.length;
+        if (lleno === junto.length) { guardar(junto.buffer); nuevo(); }
+        return;
+      }
+      const dicho = JSON.parse(data);
+      if (dicho.es) alSaber({ ...dicho.es, nombre: limpio(dicho.es.nombre) });
+      else if (dicho.adios) fuera(new Problema({ quitado: "quitado", caducado: "caducado" }[dicho.adios] ?? "cambiado"));
+      else if (dicho.fin) {
+        cola = cola.then(async () => {
+          const todas = new Uint8Array(await new Blob(sumas).arrayBuffer());
+          const suma = hex(new Uint8Array(await crypto.subtle.digest("SHA-256", todas)));
+          if (suma !== dicho.fin || estado.sitio.van !== estado.que.tamano) throw new Problema("mal");
+          estado.dicho = await estado.sitio.acabar();
+          canal.send(JSON.stringify("listo"));
+          clearInterval(vigila);
+          canal.onclose = null;
+          setTimeout(() => pc.close(), 2000);
+          bien("entero");
+        }).catch(fuera);
+      }
+    };
+    if (estado.sitio) estado.traer();
+  });
+}
+
+async function empezar() {
+  if (!("RTCPeerConnection" in globalThis) || !crypto.subtle) {
+    return ver({ titulo: T.sin_directa, dicho: T.sin_directa_que });
+  }
+  const llave = await Llave.leer(location.hash.slice(1)).catch(() => null);
+  if (!llave) return ver({ titulo: T.incompleto, dicho: T.incompleto_que });
+  // Quién es este navegador: si se corta o se recarga la página, el Mac sabe que es el mismo. Muere con la pestaña.
+  let quien = null;
+  try { quien = sessionStorage.getItem(llave.mia.sala); } catch { /* Sin él, solo se pierde poder recargar. */ }
+  quien ??= alAzar();
+  try { sessionStorage.setItem(llave.mia.sala, quien); } catch { /* Lo mismo. */ }
+
+  const estado = { que: null, sitio: null, llegan: 0, recibidos: 0 };
+  let [ritmo, antes, cuando, dibuja, despierta] = [0, 0, 0, 0, null];
+  const cuenta = () => {
+    const total = estado.que.tamano;
+    const ahora = performance.now();
+    if (ahora - cuando > 900) {
+      const este = ((estado.llegan - antes) / (ahora - cuando)) * 1000;
+      ritmo = cuando ? ritmo * 0.6 + este * 0.4 : 0;
+      [antes, cuando] = [estado.llegan, ahora];
+    }
+    const van = estado.sitio.van;
+    const partes = [T.de(tamano(van), tamano(total))];
+    if (ritmo > 1000) partes.push(`${tamano(ritmo)}/s`, T.quedan(tiempo((total - van) / ritmo)));
+    ver({ antes: T.te_mandan, titulo: estado.que.nombre, cuanto: partes.join(" · "), va: total ? van / total : 1, aviso: T.abierta, agua: total ? van / total : 1, viva: true });
+  };
+  const guardar = async () => {
+    $("hacer").disabled = true;
+    try {
+      estado.sitio = await dondeGuardar(llave, estado.que);
+    } catch (e) {
+      // Ha cerrado el cuadro sin elegir: sigue ahí.
+      if (e?.name === "AbortError") return ofrecer();
+      throw e;
+    }
+    despierta = await navigator.wakeLock?.request("screen").catch(() => null);
+    estado.llegan = 0;
+    dibuja = setInterval(cuenta, 250);
+    cuenta();
+    estado.traer?.();
+  };
+  let falla = null;
+  const ofrecer = () => ver({
+    antes: T.te_mandan, titulo: estado.que.nombre, cuanto: tamano(estado.que.tamano), aviso: T.directo, agua: 0.12,
+    hacer: [T.guardar, () => guardar().catch((e) => falla(e))],
+  });
+
+  ver({ dicho: T.buscando, viva: true });
+  for (let fallos = 0; ; ) {
+    let fin;
+    try {
+      const linea = await llamar(llave, quien);
+      fallos = 0;
+      fin = await Promise.race([
+        recibir(linea, estado, (que) => {
+          estado.que = que;
+          if (!estado.sitio) ofrecer();
+        }),
+        new Promise((_, mal) => { falla = mal; }),
+      ]);
+    } catch (e) {
+      const cual = e instanceof Problema ? e.cual : "no_guarda";
+      // Al cerrar y volver a abrir, el Mac tarda un momento en saber que el de antes se ha ido.
+      if (cual === "de_otro" && fallos++ < 3) { await espera(7000); continue; }
+      if (cual === "no_contesta" || cual === "no_une") {
+        fallos++;
+        clearInterval(dibuja);
+        if (estado.sitio) ver({ antes: T.te_mandan, titulo: estado.que.nombre, dicho: T.cortado, va: estado.sitio.van / estado.que.tamano, agua: estado.sitio.van / estado.que.tamano });
+        else ver({ titulo: T.no_llego, dicho: T[cual], salidas: true, hacer: [T.reintentar, () => location.reload()] });
+        await espera(Math.min(30, 2 ** fallos) * 1000);
+        continue;
+      }
+      clearInterval(dibuja);
+      despierta?.release();
+      await estado.sitio?.dejar();
+      const dicho = T[`${cual}_que`];
+      return ver({
+        titulo: T[cual], dicho: typeof dicho === "function" ? dicho(tamano(estado.que.tamano)) : dicho,
+        hacer: ["no_guarda", "mal"].includes(cual) ? [T.reintentar, () => location.reload()] : null,
+      });
+    }
+    clearInterval(dibuja);
+    if (fin === "entero") {
+      despierta?.release();
+      const otra = estado.sitio.bajar ? [T.otra_vez, () => estado.sitio.bajar()] : null;
+      return ver({ antes: T.guardado, titulo: estado.que.nombre, cuanto: tamano(estado.que.tamano), dicho: estado.dicho, otra, agua: 1 });
+    }
+    // Se ha cortado: se vuelve a llamar enseguida.
+    if (estado.sitio) {
+      ver({ antes: T.te_mandan, titulo: estado.que.nombre, dicho: T.cortado, va: estado.sitio.van / estado.que.tamano, agua: estado.sitio.van / estado.que.tamano });
+      [antes, cuando, ritmo] = [estado.llegan, 0, 0];
+      dibuja = 0;
+      const seguir = estado.sitio;
+      await espera(800);
+      if (seguir === estado.sitio) dibuja = setInterval(() => estado.recibidos > estado.sitio.van || estado.llegan > antes ? cuenta() : null, 250);
+    } else {
+      ver({ dicho: T.buscando, viva: true });
+      await espera(800);
+    }
+  }
+}
+if (!globalThis.PROBANDO) empezar();
+</script>
+</body>
+</html>
