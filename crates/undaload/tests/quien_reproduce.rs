@@ -9,11 +9,15 @@ use std::process::Command;
 struct Obra(PathBuf);
 
 impl Obra {
-    fn nueva() -> Self {
+    /// Una para cada prueba: van a la vez, y la que acaba borra la suya.
+    fn nueva(cual: &str) -> Self {
         let donde = std::env::temp_dir()
             .canonicalize()
             .expect("temporal")
-            .join(format!("undaload-quien-reproduce-{}", std::process::id()));
+            .join(format!(
+                "undaload-quien-reproduce-{cual}-{}",
+                std::process::id()
+            ));
         let _ = std::fs::remove_dir_all(&donde);
         std::fs::create_dir_all(&donde).expect("carpeta");
         Self(donde)
@@ -53,7 +57,7 @@ fn que_deja_marca(marca: &Path) -> String {
 
 #[test]
 fn con_una_biblioteca_ajena_no_se_entra() {
-    let obra = Obra::nueva();
+    let obra = Obra::nueva("ajena");
     let marca = obra.0.join("marca");
     let ajena = obra.compila("ajena.dylib", &que_deja_marca(&marca), &["-dynamiclib"]);
     let auxiliar = obra.0.join("undaload-reproductor");
@@ -129,7 +133,7 @@ fn quien_va_por_su_cuenta_conserva_su_numero_y_sus_tuberias() {
 /// Con `open` o desde otro programa, la app haría con sus permisos lo que le pidan.
 #[test]
 fn los_oficios_de_la_app_solo_atienden_a_la_app() {
-    let obra = Obra::nueva();
+    let obra = Obra::nueva("oficios");
     let nota = obra.0.join("nota.par2");
     std::fs::write(&nota, "de la persona").expect("nota");
     let carpeta = obra.0.to_str().expect("ruta");

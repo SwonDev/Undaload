@@ -18,6 +18,20 @@ fn buscar(titulo: &str) -> (&'static str, Value) {
     ("buscar", json!({"titulo": titulo, "tipo": "pelicula"}))
 }
 
+/// Una que se le ha ocurrido al modelo, y no la ha nombrado ella: sin su año no se sabe cuál es, y la app no la enseña.
+fn pensada(titulo: &str) -> (&'static str, Value) {
+    let ano = match titulo {
+        "Marea Baja" => 1931,
+        "Marea Alta" => 1948,
+        "La Niebla" => 1955,
+        _ => 1960,
+    };
+    (
+        "buscar",
+        json!({"titulo": titulo, "tipo": "pelicula", "ano": ano}),
+    )
+}
+
 fn bajar(ids: &[&str]) -> Dice {
     Dice::pide([("bajar", json!({ "ids": ids }))])
 }
@@ -96,7 +110,7 @@ fn al_descargar_va_una_copia_y_de_la_que_ha_nombrado() {
     };
     let mut c = charla();
     c.modelo.escrito([
-        Dice::pide([buscar("Marea Alta"), buscar("La Niebla")]),
+        Dice::pide([pensada("Marea Alta"), pensada("La Niebla")]),
         Dice::texto(""),
     ]);
     c.di("quiero ver algo antiguo");
@@ -238,12 +252,12 @@ fn si_pide_dos_y_solo_hay_una_se_dice() {
 fn si_quiere_otras_no_salen_las_que_ya_se_ven() {
     let mut c = charla();
     c.modelo.escrito([
-        Dice::pide([buscar("Marea Baja"), buscar("La Niebla")]),
+        Dice::pide([pensada("Marea Baja"), pensada("La Niebla")]),
         Dice::texto(""),
         Dice::pide([
-            buscar("Marea Baja"),
-            buscar("La Niebla"),
-            buscar("Marea Alta"),
+            pensada("Marea Baja"),
+            pensada("La Niebla"),
+            pensada("Marea Alta"),
         ]),
         Dice::texto(""),
     ]);
@@ -323,7 +337,7 @@ fn de_las_que_hay_elige_el_modelo_y_solo_si_ella_lo_manda() {
 fn elegir_una_pregunta_y_el_si_la_descarga() {
     let mut c = charla();
     c.modelo.escrito([
-        Dice::pide([buscar("Marea Baja"), buscar("La Niebla")]),
+        Dice::pide([pensada("Marea Baja"), pensada("La Niebla")]),
         Dice::texto(""),
     ]);
     c.di("algo de barcos");
@@ -493,8 +507,8 @@ fn si_dice_que_lo_pare_no_empieza_nada() {
 fn una_sola_lista_y_el_primero_es_el_de_arriba() {
     let mut c = charla();
     c.modelo.escrito([
-        Dice::pide([buscar("Marea Alta"), buscar("El Nombre Que No Está")]),
-        Dice::pide([buscar("La Niebla"), buscar("El Muelle")]),
+        Dice::pide([pensada("Marea Alta"), pensada("El Nombre Que No Está")]),
+        Dice::pide([pensada("La Niebla"), pensada("El Muelle")]),
     ]);
     let t = c.di("quiero ver algo antiguo");
     let suyas = listas(&c, &t);
@@ -647,9 +661,9 @@ fn con_varias_delante_descargala_no_son_todas() {
     let mut c = charla();
     c.modelo.escrito([
         Dice::pide([
-            buscar("Marea Alta"),
-            buscar("La Niebla"),
-            buscar("El Muelle"),
+            pensada("Marea Alta"),
+            pensada("La Niebla"),
+            pensada("El Muelle"),
         ]),
         Dice::texto(""),
         Dice::texto("La Niebla es la del pueblo."),

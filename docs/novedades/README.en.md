@@ -4,6 +4,7 @@
 
 What changes in each one for whoever uses Undaload. The notes are in Spanish first and English below. The files are in [Releases](https://github.com/SwonDev/Undaload/releases).
 
+- [0.66.2](0.66.2.md)
 - [0.66.1](0.66.1.md)
 
 ## How they're written

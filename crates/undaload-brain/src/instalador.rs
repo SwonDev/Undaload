@@ -964,7 +964,14 @@ pub async fn instalar(
                 },
             });
         };
-        bajar_con(red, pieza, &destino, Paciencia::Toda, contar).await?;
+        let empezado = tamano(&parcial(&destino)) > 0;
+        match bajar_con(red, pieza, &destino, Paciencia::Toda, &contar).await {
+            // Lo que había a medias era de otro archivo, como el que se publicaba antes con ese nombre: se baja entero.
+            Err(Fallo::Alterado(_)) if empezado => {
+                bajar_con(red, pieza, &destino, Paciencia::Toda, &contar).await?;
+            }
+            otro => otro?,
+        }
         hechos += pieza.bytes;
         anotar_descarga(lugares, destino)?;
     }

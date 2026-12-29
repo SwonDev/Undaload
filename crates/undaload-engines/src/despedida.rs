@@ -132,7 +132,8 @@ pub fn mirar(l: &Lugares) -> Inventario {
         .map(|(que, ocupa)| Pieza { que, ocupa });
     hay.piezas.extend(con_algo);
 
-    let suyo_de_macos: Vec<PathBuf> = [APLICACION]
+    let nombres = [APLICACION];
+    let suyo_de_macos: Vec<PathBuf> = nombres
         .iter()
         .flat_map(|app| SITIOS.map(|donde| l.casa.join(donde.replace("{}", app))))
         .chain([l.casa.join("Library/Caches").join(PROGRAMA)])

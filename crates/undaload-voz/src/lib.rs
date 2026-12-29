@@ -23,7 +23,7 @@ mod texto;
 pub mod oidos {
     //! Lo que está pasando con el sonido del Mac, sin escuchar nada ni pedir permiso.
     pub(crate) use crate::mac::lo_que_tarda_en_salir;
-    pub use crate::mac::{efectos_de_interfaz, microfono_en_uso, sin_volumen, sonando_algo};
+    pub use crate::mac::{Estorba, efectos_de_interfaz, que_estorba, sin_volumen};
 }
 
 pub use altavoz::{Altavoz, Como, Cuando, Va, Volumen};

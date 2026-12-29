@@ -111,7 +111,23 @@ unsafe extern "C" {
     fn CFStringGetCString(texto: Ref, sale: *mut c_char, cabe: isize, clase: u32) -> u8;
     fn CFStringCreateWithCString(reserva: Ref, letras: *const c_char, clase: u32) -> Ref;
     fn CFPreferencesGetAppBooleanValue(clave: Ref, app: Ref, existe: *mut u8) -> u8;
+    fn CFURLCreateFromFileSystemRepresentation(
+        reserva: Ref,
+        ruta: *const u8,
+        mide: isize,
+        carpeta: u8,
+    ) -> Ref;
+    fn CFBundleCreate(reserva: Ref, donde: Ref) -> Ref;
+    fn CFBundleGetValueForInfoDictionaryKey(app: Ref, clave: Ref) -> Ref;
+    fn CFGetTypeID(cosa: Ref) -> usize;
+    fn CFStringGetTypeID() -> usize;
+    fn CFBooleanGetTypeID() -> usize;
+    fn CFBooleanGetValue(dato: Ref) -> u8;
     fn CFRelease(cosa: Ref);
+}
+
+unsafe extern "C" {
+    fn proc_pidpath(pid: i32, sale: *mut c_void, cabe: u32) -> i32;
 }
 
 const UTF8: u32 = 0x0800_0100;
@@ -206,8 +222,7 @@ pub(crate) fn descomprimir(m4a: &[u8], pistas: u32) -> Option<Vec<f32>> {
 /// «你好» en «nǐ hǎo», con el diccionario de macOS. Lo que no es chino se queda como está.
 pub(crate) fn a_pinyin(texto: &str) -> Option<String> {
     let letras = std::ffi::CString::new(texto).ok()?;
-    // SAFETY: `letras` acaba en cero y vive más que la llamada; el texto creado se suelta una vez, y el hueco mide lo
-    // que se dice: cada carácter ocupa cuatro octetos como mucho, y el cero del final.
+    // SAFETY: `letras` acaba en cero y vive más que la llamada; el texto creado se suelta una vez.
     unsafe {
         let suyo = CFStringCreateMutable(ptr::null(), 0);
         if suyo.is_null() {
@@ -215,17 +230,28 @@ pub(crate) fn a_pinyin(texto: &str) -> Option<String> {
         }
         CFStringAppendCString(suyo, letras.as_ptr(), UTF8);
         CFStringTransform(suyo, ptr::null_mut(), kCFStringTransformMandarinLatin, 0);
-        let cabe = CFStringGetLength(suyo) * 4 + 1;
-        let mut hueco = vec![0u8; cabe.max(1) as usize];
-        let bien = CFStringGetCString(suyo, hueco.as_mut_ptr().cast(), cabe, UTF8) != 0;
+        let pinyin = letras_de(suyo);
         CFRelease(suyo);
-        bien.then(|| {
-            CStr::from_bytes_until_nul(&hueco)
-                .ok()?
-                .to_str()
-                .ok()
-                .map(str::to_owned)
-        })?
+        pinyin
+    }
+}
+
+/// Lo que dice un texto de macOS.
+///
+/// # Safety
+///
+/// `texto` es un `CFString` vivo.
+unsafe fn letras_de(texto: Ref) -> Option<String> {
+    // SAFETY: lo asegura quien llama, y el hueco mide lo que se dice: cada carácter ocupa cuatro octetos como mucho, y el
+    // cero del final.
+    unsafe {
+        let cabe = CFStringGetLength(texto) * 4 + 1;
+        let mut hueco = vec![0u8; cabe.max(1) as usize];
+        if CFStringGetCString(texto, hueco.as_mut_ptr().cast(), cabe, UTF8) == 0 {
+            return None;
+        }
+        let letras = CStr::from_bytes_until_nul(&hueco).ok()?;
+        letras.to_str().ok().map(str::to_owned)
     }
 }
 
@@ -269,16 +295,203 @@ fn en_marcha(cual: &[u8; 4]) -> bool {
         .is_some_and(|s| s != 0)
 }
 
-/// Alguna app está usando el micrófono: una llamada, un dictado o una grabación. No escucha ni pide permiso.
-#[must_use]
-pub fn microfono_en_uso() -> bool {
-    en_marcha(b"dIn ")
+/// Por qué no es momento de sonar. Con el nombre de la app, si se sabe cuál es.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum Estorba {
+    /// El Mac está en silencio, o con el volumen a cero.
+    SinVolumen,
+    /// Alguna usa el micrófono: una llamada, un dictado o una grabación.
+    Microfono(Option<String>),
+    /// Por la salida de sonido ya va algo.
+    Suena(Option<String>),
+    /// La persona ha quitado los efectos de sonido de la interfaz en macOS.
+    SinEfectos,
 }
 
-/// Por la salida de sonido ya va algo, de la app que sea. Con lo nuestro sonando también dice que sí.
+/// Mira si ahora se puede sonar, y si no, por qué. No escucha ni pide permiso. Con `abierta`, la salida ya la tiene lo
+/// nuestro y no se mira quién más suena.
 #[must_use]
-pub fn sonando_algo() -> bool {
-    en_marcha(b"dOut")
+pub fn que_estorba(abierta: bool) -> Option<Estorba> {
+    if sin_volumen() {
+        return Some(Estorba::SinVolumen);
+    }
+    let (graban, suenan) = (en_marcha(b"dIn "), !abierta && en_marcha(b"dOut"));
+    if graban || suenan {
+        let estorba = match con_sonido() {
+            Some(apps) => quien_estorba(&apps, graban, suenan),
+            // Sin saber de quién es, se calla.
+            None if graban => Some(Estorba::Microfono(None)),
+            None => Some(Estorba::Suena(None)),
+        };
+        if estorba.is_some() {
+            return estorba;
+        }
+    }
+    (!efectos_de_interfaz()).then_some(Estorba::SinEfectos)
+}
+
+/// Un programa con el sonido abierto.
+#[derive(Clone, Debug, Default)]
+struct ConSonido {
+    nombre: Option<String>,
+    /// Vive en la barra de menús, sin icono en el Dock.
+    de_la_barra: bool,
+    graba: bool,
+    suena: bool,
+}
+
+impl ConSonido {
+    /// Un mezclador o un ecualizador: recoge lo que suena en el Mac y lo devuelve, así que tiene abiertas la entrada y la
+    /// salida a todas horas aunque no suene nada. Lo que de verdad suene es de otra app, que también sale en la lista.
+    /// Una llamada abre las dos igual, pero es de una app con ventana o de macOS.
+    fn solo_lo_pasa(&self) -> bool {
+        self.de_la_barra && self.graba && self.suena
+    }
+}
+
+fn quien_estorba(apps: &[ConSonido], graban: bool, suenan: bool) -> Option<Estorba> {
+    let quien = |hace: fn(&ConSonido) -> bool| {
+        let mut suyas = apps.iter().filter(|a| hace(a) && !a.solo_lo_pasa());
+        let una = suyas.next()?;
+        // Mejor una que se pueda nombrar.
+        Some(
+            una.nombre
+                .clone()
+                .or_else(|| suyas.find_map(|a| a.nombre.clone())),
+        )
+    };
+    let microfono = graban.then(|| quien(|a| a.graba)).flatten();
+    let suena = || suenan.then(|| quien(|a| a.suena)).flatten();
+    microfono
+        .map(Estorba::Microfono)
+        .or_else(|| suena().map(Estorba::Suena))
+}
+
+/// Los programas que tienen el sonido abierto ahora. Nada, si macOS no lo dice.
+fn con_sonido() -> Option<Vec<ConSonido>> {
+    /// `kAudioHardwarePropertyProcessObjectList`.
+    const PROGRAMAS: u32 = u32::from_be_bytes(*b"prs#");
+    /// Los que caben. Suele haber unas decenas.
+    const CABEN: usize = 1024;
+    let pregunta = Pregunta {
+        cual: PROGRAMAS,
+        donde: EN_GENERAL,
+        parte: 0,
+    };
+    let mut lista = vec![0u32; CABEN];
+    let mut mide = (CABEN * 4) as u32;
+    // SAFETY: `lista` tiene sitio para los octetos que se dicen en `mide`, y macOS apunta ahí cuántos ha escrito.
+    let estado = unsafe {
+        AudioObjectGetPropertyData(
+            EL_MAC,
+            &raw const pregunta,
+            0,
+            ptr::null(),
+            &raw mut mide,
+            lista.as_mut_ptr().cast(),
+        )
+    };
+    lista.truncate(mide as usize / 4);
+    if estado != 0 || lista.is_empty() {
+        return None;
+    }
+    let hace = |programa, cual| preguntar(programa, cual, EN_GENERAL).is_some_and(|s| s != 0);
+    // `kAudioProcessPropertyIsRunningInput`, `kAudioProcessPropertyIsRunningOutput` y `kAudioProcessPropertyPID`.
+    let abiertos = lista.into_iter().filter_map(|programa| {
+        let (graba, suena) = (hace(programa, b"piri"), hace(programa, b"piro"));
+        if !graba && !suena {
+            return None;
+        }
+        let app = preguntar(programa, b"ppid", EN_GENERAL)
+            .and_then(ruta_de)
+            .and_then(|r| la_app(&r).map(ficha));
+        let (nombre, de_la_barra) = app.unwrap_or_default();
+        Some(ConSonido {
+            nombre,
+            de_la_barra,
+            graba,
+            suena,
+        })
+    });
+    Some(abiertos.collect())
+}
+
+/// Dónde está el programa de ese proceso.
+fn ruta_de(pid: u32) -> Option<String> {
+    /// `PROC_PIDPATHINFO_MAXSIZE`.
+    const CABE: usize = 4096;
+    let mut hueco = vec![0u8; CABE];
+    // SAFETY: `hueco` mide lo que se dice.
+    let largo = unsafe {
+        proc_pidpath(
+            i32::try_from(pid).ok()?,
+            hueco.as_mut_ptr().cast(),
+            CABE as u32,
+        )
+    };
+    hueco.truncate(usize::try_from(largo).ok().filter(|l| *l > 0)?);
+    String::from_utf8(hueco).ok()
+}
+
+/// La app a la que pertenece ese programa. La de fuera: los navegadores suenan desde otra que llevan dentro.
+fn la_app(ruta: &str) -> Option<&str> {
+    const APP: &str = ".app";
+    ruta.find(".app/").map(|hasta| &ruta[..hasta + APP.len()])
+}
+
+/// Cómo se llama esa app, y si vive en la barra de menús.
+fn ficha(ruta: &str) -> (Option<String>, bool) {
+    let del_archivo = || {
+        let nombre = std::path::Path::new(ruta).file_stem()?;
+        Some(nombre.to_string_lossy().into_owned())
+    };
+    // SAFETY: las cadenas acaban en cero y la ruta mide lo que se dice. Lo que se crea aquí se suelta una vez; lo que da
+    // la ficha es suyo, se usa antes de soltarla y se comprueba de qué clase es.
+    unsafe {
+        let donde = CFURLCreateFromFileSystemRepresentation(
+            ptr::null(),
+            ruta.as_ptr(),
+            ruta.len() as isize,
+            1,
+        );
+        if donde.is_null() {
+            return (del_archivo(), false);
+        }
+        let app = CFBundleCreate(ptr::null(), donde);
+        CFRelease(donde);
+        if app.is_null() {
+            return (del_archivo(), false);
+        }
+        let dato = |clave: &CStr| {
+            let clave = CFStringCreateWithCString(ptr::null(), clave.as_ptr(), UTF8);
+            if clave.is_null() {
+                return ptr::null();
+            }
+            let dato = CFBundleGetValueForInfoDictionaryKey(app, clave);
+            CFRelease(clave);
+            dato
+        };
+        let texto = |clave: &CStr| {
+            let dato = dato(clave);
+            let vale = !dato.is_null() && CFGetTypeID(dato) == CFStringGetTypeID();
+            vale.then(|| letras_de(dato)).flatten()
+        };
+        let sin_dock = |clave: &CStr| {
+            let puesto = dato(clave);
+            if !puesto.is_null() && CFGetTypeID(puesto) == CFBooleanGetTypeID() {
+                return CFBooleanGetValue(puesto) != 0;
+            }
+            // Las más viejas lo ponen con letras.
+            texto(clave).is_some_and(|t| matches!(t.as_str(), "1" | "YES" | "true"))
+        };
+        let nombre = texto(c"CFBundleDisplayName")
+            .or_else(|| texto(c"CFBundleName"))
+            .filter(|n| !n.trim().is_empty())
+            .or_else(del_archivo);
+        let de_la_barra = sin_dock(c"LSUIElement") || sin_dock(c"LSBackgroundOnly");
+        CFRelease(app);
+        (nombre, de_la_barra)
+    }
 }
 
 /// El Mac está en silencio: el altavoz, o lo que haya conectado, mudo o con el volumen a cero. Si no sabe decirlo, no.
@@ -381,6 +594,119 @@ mod tests {
     fn pasa_a_pinyin() {
         assert_eq!(a_pinyin("你好").expect("macOS lo sabe"), "nǐ hǎo");
         assert_eq!(a_pinyin("Undaload").expect("se queda igual"), "Undaload");
+    }
+
+    fn app(nombre: &str, graba: bool, suena: bool) -> ConSonido {
+        ConSonido {
+            nombre: Some(nombre.to_owned()),
+            graba,
+            suena,
+            ..ConSonido::default()
+        }
+    }
+
+    fn de_la_barra(nombre: &str, graba: bool, suena: bool) -> ConSonido {
+        ConSonido {
+            de_la_barra: true,
+            ..app(nombre, graba, suena)
+        }
+    }
+
+    #[test]
+    fn un_mezclador_abierto_sin_sonar_no_la_calla() {
+        let mezclador = de_la_barra("Mezclador", true, true);
+        let solo = [mezclador.clone()];
+        assert_eq!(quien_estorba(&solo, true, true), None);
+        let con_musica = [mezclador.clone(), app("Música", false, true)];
+        assert_eq!(
+            quien_estorba(&con_musica, true, true),
+            Some(Estorba::Suena(Some("Música".into()))),
+            "la música de verdad la sigue callando"
+        );
+        let con_dictado = [mezclador, de_la_barra("Dictado", true, false)];
+        assert_eq!(
+            quien_estorba(&con_dictado, true, true),
+            Some(Estorba::Microfono(Some("Dictado".into())))
+        );
+    }
+
+    #[test]
+    fn en_una_llamada_calla_dure_lo_que_dure() {
+        let llamada = [app("FaceTime", true, true)];
+        assert_eq!(
+            quien_estorba(&llamada, true, true),
+            Some(Estorba::Microfono(Some("FaceTime".into())))
+        );
+        // La de macOS no es de ninguna app.
+        let sin_nombre = [ConSonido {
+            nombre: None,
+            ..app("", true, true)
+        }];
+        assert_eq!(
+            quien_estorba(&sin_nombre, true, true),
+            Some(Estorba::Microfono(None))
+        );
+    }
+
+    #[test]
+    fn lo_que_suena_desde_la_barra_tambien_la_calla() {
+        let lluvia = [de_la_barra("Lluvia", false, true)];
+        assert_eq!(
+            quien_estorba(&lluvia, false, true),
+            Some(Estorba::Suena(Some("Lluvia".into())))
+        );
+        assert_eq!(
+            quien_estorba(&lluvia, false, false),
+            None,
+            "con lo nuestro sonando no se mira"
+        );
+    }
+
+    #[test]
+    fn la_app_es_la_de_fuera() {
+        let dentro =
+            "/Applications/Un Navegador.app/Contents/Helpers/Ayuda.app/Contents/MacOS/Ayuda";
+        assert_eq!(la_app(dentro), Some("/Applications/Un Navegador.app"));
+        assert_eq!(la_app("/usr/libexec/avconferenced"), None);
+    }
+
+    #[test]
+    fn la_ficha_dice_el_nombre_y_si_vive_en_la_barra() {
+        let casa = std::env::temp_dir().join(format!("undaload-ficha-{}", std::process::id()));
+        let hacer = |nombre: &str, mas: &str| {
+            let app = casa.join(format!("{nombre}.app"));
+            std::fs::create_dir_all(app.join("Contents")).expect("carpeta de pruebas");
+            let ficha = format!(
+                "<?xml version=\"1.0\" encoding=\"UTF-8\"?><plist version=\"1.0\"><dict>{mas}</dict></plist>"
+            );
+            std::fs::write(app.join("Contents/Info.plist"), ficha).expect("ficha de pruebas");
+            super::ficha(app.to_str().expect("ruta de pruebas"))
+        };
+        let barra = hacer(
+            "uno",
+            "<key>CFBundleName</key><string>Mezclador</string><key>LSUIElement</key><true/>",
+        );
+        let vieja = hacer("dos", "<key>LSUIElement</key><string>1</string>");
+        let normal = hacer(
+            "tres",
+            "<key>CFBundleDisplayName</key><string>Música</string>",
+        );
+        std::fs::remove_dir_all(&casa).expect("se recoge lo de la prueba");
+        assert_eq!(barra, (Some("Mezclador".into()), true));
+        assert_eq!(vieja, (Some("dos".into()), true));
+        assert_eq!(normal, (Some("Música".into()), false));
+    }
+
+    #[test]
+    #[ignore = "para mirar a mano quién tiene el sonido abierto en este Mac"]
+    fn quien_tiene_el_sonido_abierto() {
+        // La primera vez macOS tarda más.
+        for _ in 0..2 {
+            let estorba = que_estorba(false);
+            let antes = Instant::now();
+            let apps = con_sonido();
+            println!("{estorba:?}. {apps:?} en {:?}", antes.elapsed());
+        }
     }
 
     #[test]

@@ -278,7 +278,7 @@ pub fn aparte() -> Result<Vec<Ficha>, String> {
             "Nanbeige4.3 3B",
             t!("Nanbeige4.3 3B sin censura"),
             t!("Modelo de Undine en los Mac con menos memoria"),
-            "https://huggingface.co/hletrd/Nanbeige4.3-3B-Uncensored-GGUF",
+            "https://huggingface.co/barozp/Nanbeige4.3-3B-Uncensored-GGUF",
         ),
         modelo(
             "DFlash 2",

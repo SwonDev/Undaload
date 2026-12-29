@@ -30,13 +30,23 @@ SC117 = ("SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF", "6e9fe5b00021fe8b28d062
 # El de antes: lo último a lo que se cae, y para quien ya lo tenga.
 ATOMIC = ("AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF", "49f35b4c7e2180028143ce868754e005f9912439")
 # El de los Mac donde no va el grande: un solo archivo.
-PEQUENO = ("hletrd/Nanbeige4.3-3B-Uncensored-GGUF", "c1143656c1bd4c82f5209e5bcba4d7c9d3d6f231")
+PEQUENO = ("barozp/Nanbeige4.3-3B-Uncensored-GGUF", "94df8cf09d5d5f693c495c63ab5191dd0724bbba")
 PEQUENO_ARCHIVO = ("Nanbeige4.3-3B-Q4_K_M", "Nanbeige4.3-3B-Uncensored-Q4_K_M.gguf")
+# El que se bajaba hasta la 0.66.1, que su autor cerró: a quien lo tenga le sigue valiendo.
+PEQUENO_DE_ANTES = {"bytes": 2574808416, "sha256": "897d21c879530e175e24612be6865bb6be1482ff79c1f5ae12a45797495c1267"}
 # Otros sitios con archivos de la misma huella, por si los quitan del suyo. El nombre puede ser otro.
 ESPEJOS = [
     ("RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF", "103b1535d2fa4955009bd320c5c9477213f2a278"),
     ("AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF", "508c90c063883af276abe2906519491f701cc242"),
     ("Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF", "240c111734d7eb0027e791b995768fcdcaa63c9b"),
+    ("Hilario94/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF", "819f607b9a4dc4f59bdadcd1d0f3264e4bac6214"),
+    ("Maxens404/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF", "2a647f015bf7cce897464fccee94a54b8f059ee0"),
+    ("OSMIA/OSM-IA-Nanbeige4.3-3B-Uncensored-GGUF", "5e083e5ab7fd6b0b1e4642a011fb2e5f98687f03"),
+]
+# Lo mismo con el borrador: su carpeta en cada sitio.
+ESPEJOS_BORRADOR = [
+    ("CanadaApollo6/Qwen4-35B-A3B-Dflash2", "7f35bcc175de7a660f01f55d0d74a81d924c8d3d", ""),
+    ("AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF", "04808b9a4fb979cf9c23417b72b8725854fadd4b", "dflash2/"),
 ]
 BORRADOR = ("RadixArk/Qwen4-35B-A3B-Dflash2", "162f0a55c9d0649a91eaf7d4514df15f6c5c95c8")
 # De menos a más.
@@ -84,6 +94,19 @@ def espejos():
                 # Uno por sitio: el mismo archivo puede estar allí con varios nombres.
                 donde.setdefault(archivo["lfs"]["oid"], {}).setdefault(repo, url)
     return donde
+
+
+def espejos_del_borrador(piezas):
+    """Los sitios que tienen los mismos archivos. El que no va por LFS se compara entero."""
+    for repo, revision, carpeta in ESPEJOS_BORRADOR:
+        publicados = archivos(repo, revision)
+        for pieza in piezas:
+            suyo = publicados[carpeta + pieza["archivo"]]
+            url = f"https://huggingface.co/{repo}/resolve/{revision}/{carpeta}{pieza['archivo']}"
+            huella = suyo["lfs"]["oid"] if "lfs" in suyo else hashlib.sha256(pedir(url)).hexdigest()
+            if (suyo["size"], huella) != (pieza["bytes"], pieza["sha256"]):
+                raise SystemExit(f"No es el mismo archivo: {url}")
+            pieza.setdefault("espejos", []).append(url)
 
 
 class Cabecera:
@@ -192,7 +215,8 @@ def pequeno():
     archivo = archivos(repo, revision)[nombre]
     url = f"https://huggingface.co/{repo}/resolve/{revision}/{nombre}"
     tensores, _ = Cabecera(url).tensores(archivo["size"])
-    trozo = {"archivo": nombre, "bytes": archivo["size"], "sha256": archivo["lfs"]["oid"]}
+    trozo = {"archivo": nombre, "bytes": archivo["size"], "sha256": archivo["lfs"]["oid"],
+             "tambien": [PEQUENO_DE_ANTES]}
     resto = sum(ocupa for _, ocupa in tensores)
     una = {**origen(PEQUENO), "sigla": sigla, "reserva": False, "trozos": [trozo],
            "expertos": 0, "expertos_mtp": 0, "tabla": 0, "resto": resto}
@@ -215,6 +239,7 @@ def generar():
         {"archivo": "model.safetensors", "bytes": borrador["model.safetensors"]["size"],
          "sha256": borrador["model.safetensors"]["lfs"]["oid"]},
     ]
+    espejos_del_borrador(piezas)
     datos = {
         "pesos": {"nombre": "Qwen4 35B", "version": dia_de(*ABIRAY), "cuantizaciones": lista},
         "borrador": {"repo": BORRADOR[0], "revision": BORRADOR[1], "version": dia_de(*BORRADOR),

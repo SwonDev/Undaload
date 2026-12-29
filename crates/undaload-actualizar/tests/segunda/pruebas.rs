@@ -449,6 +449,12 @@ fn grave_2_a_la_instalada_no_se_le_cuela_otra() {
         suya.expect("huella").to_owned()
     };
     let poner = |firma: &str, version: &str| {
+        // Sin apuntar que se ha pedido no se llega a mirar la app, y todo saldría con 3 por eso.
+        let pedida = serde_json::json!({ "entrega": {
+            "de": "0.1.0", "a": version, "via": "al-cerrar", "huella": "a".repeat(64),
+        }});
+        fs::write(b.dato(REGISTRO), pedida.to_string()).expect("se apunta");
+        let _ = fs::remove_file(b.dato("diario.txt"));
         let mut orden = Command::new(b.app().join("Contents/MacOS/prueba"))
             .args(["--poner-1", firma, "--apply-update", "--wait", "0"])
             .arg("--dest")
@@ -469,16 +475,22 @@ fn grave_2_a_la_instalada_no_se_le_cuela_otra() {
         b.acaba(&mut orden);
         orden.wait().expect("fin").code()
     };
+    let por = |motivo: &str| {
+        let dicho = fs::read_to_string(b.dato("diario.txt")).unwrap_or_default();
+        assert!(dicho.contains(motivo), "no es por «{motivo}»: {dicho}");
+    };
     let de_nuevo = || {
         let _ = fs::remove_dir_all(&preparada);
         fabricar(&nueva, "0.2.0", "bien");
     };
     // Auténtica, pero no la que pasó el ensayo.
     assert_eq!(poner(&"0".repeat(40), "0.2.0"), Some(3));
+    por("no es lo que pasó el ensayo");
     assert_eq!(b.version(), "0.1.0");
     // Con otro número del que se dice.
     de_nuevo();
     assert_eq!(poner(&huella(&nueva), "0.3.0"), Some(3));
+    por("no es la versión que se esperaba");
     assert_eq!(b.version(), "0.1.0");
     // De otro, y él dice su huella.
     de_nuevo();
@@ -486,6 +498,7 @@ fn grave_2_a_la_instalada_no_se_le_cuela_otra() {
     fs::remove_dir_all(&nueva).expect("fuera");
     fs::rename(&otra, &nueva).expect("se pone");
     assert_eq!(poner(&huella(&nueva), "0.2.0"), Some(3));
+    por("lo preparado no vale");
     assert_eq!(b.version(), "0.1.0");
     // Un enlace a una auténtica que está en otro sitio: lo que se pondría es el enlace.
     de_nuevo();

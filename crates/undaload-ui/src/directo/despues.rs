@@ -3,6 +3,7 @@
 //! Aquí solo se mira lo que consta, y se le dice al modelo una vez. Si ayuda, lo ofrece él en una frase; si no, no dice nada.
 
 use std::sync::Arc;
+use std::time::{Duration, Instant};
 
 use undaload_sources::category::Category;
 use undaload_sources::idioma::Lengua;
@@ -11,7 +12,7 @@ use super::{manos, sigue_con_lo_tarde};
 use crate::descarga;
 use crate::entera::ObraEntera;
 use crate::hallado::{self, ParaBajar};
-use crate::state::{Fila, Resultado, State, Verificacion};
+use crate::state::{Fila, Mensaje, Resultado, Rol, State, Verificacion};
 use crate::unico::{Pedida, campos};
 
 /// Algo que se ha puesto a descargar hablando, y aún no ha llegado.
@@ -35,6 +36,12 @@ pub(super) struct EnCuanto {
     /// Si es de un enlace, lo que había en Descargas antes de ponerlo.
     habia: Vec<String>,
     para: String,
+    /// Si es de un enlace, cuál es en Descargas.
+    fila: Option<String>,
+    /// Ya se ha visto en Descargas.
+    vista: bool,
+    /// Desde cuándo no está.
+    falta: Option<Instant>,
 }
 
 pub(super) fn las_que_hay(s: &State) -> Vec<String> {
@@ -52,6 +59,9 @@ pub(super) fn apuntar(s: &mut State, ids: &[String], para: &str) {
             copia: Some(p.copia.clone()),
             habia: Vec::new(),
             para: para.to_owned(),
+            fila: None,
+            vista: false,
+            falta: None,
         })
         .collect();
     s.directo.en_cuanto.extend(nuevas);
@@ -66,7 +76,60 @@ pub(super) fn apuntar_enlace(s: &mut State, enlace: &str, habia: Vec<String>, pa
         copia: None,
         habia,
         para: para.trim().to_owned(),
+        fila: None,
+        vista: false,
+        falta: None,
     });
+}
+
+/// Lo que se esperaba ya no está en Descargas: se deja de esperar y se dice, sin pedirle nada al modelo. Al pasar de prepararse a bajar puede
+/// faltar un momento, y eso no es haberla quitado.
+pub(super) fn ya_no_se_espera(s: &mut State) -> bool {
+    const UN_MOMENTO: Duration = Duration::from_millis(if cfg!(test) { 100 } else { 4_000 });
+    if s.directo.en_cuanto.is_empty() {
+        return false;
+    }
+    let mut esperan = std::mem::take(&mut s.directo.en_cuanto);
+    for e in &mut esperan {
+        let esta = if let Some(c) = &e.copia {
+            s.descarga_de(c).is_some() || s.altas.contains_key(&c.clave())
+        } else {
+            if e.fila.is_none() {
+                e.fila = las_que_hay(s).into_iter().find(|f| !e.habia.contains(f));
+            }
+            let suya = e.fila.as_ref();
+            suya.is_some_and(|f| s.fila_por_id(f).is_some() || s.altas.contains_key(f))
+        };
+        e.vista |= esta;
+        e.falta = if esta || !e.vista {
+            None
+        } else {
+            e.falta.or_else(|| Some(Instant::now()))
+        };
+    }
+    // Hablando de otra cosa no se corta: se dice al acabar.
+    if s.directo.va.is_some() || s.pensando {
+        s.directo.en_cuanto = esperan;
+        return false;
+    }
+    let se_ha_ido = |e: &EnCuanto| e.falta.is_some_and(|d| d.elapsed() >= UN_MOMENTO);
+    let (idas, quedan): (Vec<EnCuanto>, Vec<EnCuanto>) = esperan.into_iter().partition(se_ha_ido);
+    s.directo.en_cuanto = quedan;
+    for e in &idas {
+        let dice = match &e.copia {
+            Some(c) => tf!(
+                "«{}» ya no está en Descargas, así que no la espero más.",
+                crate::obra::de_resultado(c)
+            ),
+            None => t!("Esa descarga ya no está, así que no la espero más.").to_owned(),
+        };
+        s.mensajes.push(Mensaje::nuevo(Rol::Asistente, dice));
+        s.directo.contestado.push(format!(
+            "{} is not in Downloads any more: it was taken away before it was ready. What they wanted it for is over. Do not look for it, wait for it or download it again unless they ask.",
+            e.id
+        ));
+    }
+    !idas.is_empty()
 }
 
 /// Ha llegado algo que quería para ya: se le dice al modelo, y él sigue con ello.
@@ -138,6 +201,12 @@ pub(super) fn cambiar_las_paradas(s: &mut State) -> bool {
     }
     let gente = otra.hit.seeders.unwrap_or(1);
     let id = s.directo.puestas[n].id.clone();
+    // Lo que la esperaba espera ahora a la nueva.
+    for e in &mut s.directo.en_cuanto {
+        if let Some(c) = e.copia.as_mut().filter(|c| c.clave() == vieja) {
+            c.clone_from(&otra);
+        }
+    }
     s.directo.puestas[n].copia = otra;
     s.directo.tarde.push(format!(
         "Nobody was sharing {id}, so the app has changed it by itself for another copy of the same, with {gente} people and in the same language. Tell them in one sentence."

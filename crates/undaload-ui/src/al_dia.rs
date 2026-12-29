@@ -1090,6 +1090,11 @@ mod pruebas {
         let novedades = undaload_actualizar::novedades_de(VERSION);
         assert_eq!(novedades.len(), undaload_actualizar::POR_VERSION);
         for n in novedades {
+            // Lo que es un arreglo va sin botón: no hay adónde ir a probarlo.
+            if n.probar.is_empty() {
+                assert!(crate::vista::hay_dibujo(&n.dibujo), "{}", n.dibujo);
+                continue;
+            }
             let mut s = State::default();
             let abrir = probar(&n.probar).unwrap_or_else(|| panic!("{}", n.probar));
             abrir(&mut s, &mut Tx::default());

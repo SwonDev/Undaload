@@ -14,7 +14,7 @@ use std::time::{Duration, Instant};
 
 use crate::guion::{Silaba, de_las_notas};
 use crate::mac::{Formato, Huecos, Sello, descomprimir};
-use crate::oidos;
+use crate::oidos::{self, Estorba};
 use crate::reloj::Reloj;
 use crate::{Animo, Frase, Idioma, Medida, RITMO, Sonido, TOPE, Voz, perla};
 
@@ -98,6 +98,8 @@ enum Encargo {
         como: Como,
     },
     Calla(Que),
+    /// Que mire si ahora podría sonar.
+    Mira,
 }
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
@@ -117,6 +119,8 @@ pub struct Altavoz {
     /// El número de la última frase encargada.
     frases: Arc<AtomicU64>,
     reloj: Arc<Reloj>,
+    /// Lo que estorbaba la última vez que se miró.
+    estorba: Arc<Mutex<Option<Estorba>>>,
     /// No hace sonar nada.
     mudo: bool,
 }
@@ -187,6 +191,20 @@ impl Altavoz {
         self.avisar(Encargo::Calla(Que::Todo));
     }
 
+    /// Mira, en su hilo, si ahora podría sonar. Lo que vea lo dice [`Self::que_estorba`].
+    pub fn mirar(&self) {
+        self.encargar(Encargo::Mira);
+    }
+
+    /// Lo que no la dejaba sonar la última vez que se le mandó [mirar](Self::mirar).
+    #[must_use]
+    pub fn que_estorba(&self) -> Option<Estorba> {
+        self.estorba
+            .lock()
+            .unwrap_or_else(PoisonError::into_inner)
+            .clone()
+    }
+
     /// Hay algo sonando, o a punto.
     #[must_use]
     pub fn en_marcha(&self) -> bool {
@@ -220,10 +238,10 @@ impl Altavoz {
         // Recién hecho: tiene quien lo recoja.
         let _ = deja.send(devuelto);
         let (buzon, tomas) = (Arc::clone(&self.buzon), Arc::clone(&self.tomas));
-        let reloj = Arc::clone(&self.reloj);
+        let (reloj, visto) = (Arc::clone(&self.reloj), Arc::clone(&self.estorba));
         let hilo = thread::Builder::new()
             .name("undaload-altavoz".into())
-            .spawn(move || atender(&recoge, &buzon, &tomas, &reloj));
+            .spawn(move || atender(&recoge, &buzon, &tomas, &reloj, &visto));
         // Sin sitio para un hilo más, se queda sin sonar y ya.
         *sitio = hilo.is_ok().then_some(deja);
     }
@@ -260,6 +278,7 @@ fn atender(
     buzon: &Buzon,
     tomas: &Mutex<HashMap<Sonido, usize>>,
     reloj: &Arc<Reloj>,
+    visto: &Mutex<Option<Estorba>>,
 ) {
     let mezcla = Arc::new(Mutex::new(Mezcla::con(Arc::clone(reloj))));
     let mut salida = None;
@@ -275,11 +294,18 @@ fn atender(
             Ok(encargo) => {
                 espera = RATO;
                 semilla = semilla.wrapping_mul(0x5851_F42D_4C95_7F2D).wrapping_add(1);
-                let estorba = |cuando| cuando == Cuando::SiNoEstorba && estorba(salida.is_some());
+                let estorba = |cuando| {
+                    cuando == Cuando::SiNoEstorba && oidos::que_estorba(salida.is_some()).is_some()
+                };
                 let nuevo = match encargo {
                     Encargo::Calla(que) => {
                         cerrojo(&mezcla).callar(que);
                         boca = Boca::Callada;
+                        continue;
+                    }
+                    Encargo::Mira => {
+                        let hay = oidos::que_estorba(salida.is_some());
+                        *visto.lock().unwrap_or_else(PoisonError::into_inner) = hay;
                         continue;
                     }
                     Encargo::Prepara(Some(idioma)) => {
@@ -416,14 +442,6 @@ fn decir(
 /// Lo que dura, en segundos, una pista.
 fn dura(una: &[f32]) -> f32 {
     una.len() as f32 / RITMO as f32
-}
-
-/// ¿Hay alguien hablando por el micrófono, u otra app sonando? Con la salida abierta lo que se oye es lo nuestro.
-fn estorba(abierta: bool) -> bool {
-    oidos::sin_volumen()
-        || oidos::microfono_en_uso()
-        || (!abierta && oidos::sonando_algo())
-        || !oidos::efectos_de_interfaz()
 }
 
 fn cerrojo(mezcla: &Mutex<Mezcla>) -> std::sync::MutexGuard<'_, Mezcla> {

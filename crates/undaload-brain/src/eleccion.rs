@@ -1058,6 +1058,11 @@ pub(crate) mod tests {
         };
         assert!(huella(&q.revision, 40) && huella(&q.trozos[0].sha256, 64));
         assert_eq!((q.trozos.len(), q.expertos, q.tabla), (1, 0, 0));
+        // De estos no hay otro que poner en su lugar: si los quitan de un sitio, tienen que estar en otro.
+        let con_espejo = |a: &Archivo| a.espejos.iter().any(|e| !e.contains(&q.repo));
+        assert!(con_espejo(&q.trozos[0]) && c.borrador.piezas.iter().all(con_espejo));
+        // A quien ya tenga el de antes le sigue valiendo.
+        assert!(q.trozos[0].tambien[0].sha256.starts_with("897d21c87953"));
         assert!((q.resto..q.resto + 32 * MIB).contains(&q.trozos[0].bytes));
         // Las que se nombran por su sitio en la lista.
         for (c, sigla) in [

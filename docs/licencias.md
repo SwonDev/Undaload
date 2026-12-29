@@ -51,7 +51,7 @@ No van en el repositorio ni en la app. Undaload los baja de su sitio oficial cua
 | [i2pd](https://github.com/PurpleI2P/i2pd) | Entra en I2P para los torrents de esa red | BSD-3-Clause |
 | [Splash](https://github.com/incoai/splash) | Motor de Undine | Apache-2.0 |
 | [Qwen4 35B sin censura](https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF) | Modelo de Undine | Apache-2.0 |
-| [Nanbeige4.3 3B sin censura](https://huggingface.co/hletrd/Nanbeige4.3-3B-Uncensored-GGUF) | Modelo de Undine en los Mac con menos memoria | Apache-2.0 |
+| [Nanbeige4.3 3B sin censura](https://huggingface.co/barozp/Nanbeige4.3-3B-Uncensored-GGUF) | Modelo de Undine en los Mac con menos memoria | Apache-2.0 |
 | [Qwen4 35B DFlash 2](https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2) | Acelera a Undine | Apache-2.0 |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | Motor del orden por significado | MIT |
 | [EmbeddingGemma 2](https://huggingface.co/ggml-org/embeddinggemma-2-GGUF) | Modelo del orden por significado | Apache-2.0 |

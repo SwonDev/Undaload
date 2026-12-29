@@ -4,6 +4,7 @@
 
 Qué nota quien usa Undaload en cada una. Los archivos están en [Releases](https://github.com/SwonDev/Undaload/releases).
 
+- [0.66.2](0.66.2.md)
 - [0.66.1](0.66.1.md)
 
 ## Cómo se escriben

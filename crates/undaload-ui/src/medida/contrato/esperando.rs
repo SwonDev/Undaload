@@ -175,7 +175,7 @@ fn lo_que_ya_se_sabe_no_espera_al_permiso() {
         Dice::texto("Tienes una descarga."),
     ]);
     let desde = c.s.mensajes.len();
-    c.escribe("¿qué tengo bajando? y abre Zeta");
+    c.escribe("enséñame las descargas y abre Zeta");
     assert!(hasta_que_se_suelte(&mut c));
     let leido = c.leido(desde);
     assert!(leido.contains("Tienes una descarga."), "{leido}");
@@ -200,7 +200,7 @@ fn con_un_permiso_pendiente_lo_cuenta_una_vez() {
         Dice::texto("Ya está: la foto espera tu respuesta."),
     ]);
     let desde = c.s.mensajes.len();
-    c.escribe("¿qué tengo bajando? y abre Zeta");
+    c.escribe("enséñame las descargas y abre Zeta");
     assert!(hasta_que_se_suelte(&mut c));
     let leido = c.leido(desde);
     assert!(crate::agente::espera_permiso(&c.s), "{leido}");

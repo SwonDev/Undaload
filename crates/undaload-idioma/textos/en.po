@@ -532,6 +532,18 @@ msgstr "Look at your shortcuts"
 msgid "Mirar {aqui}"
 msgstr "Look in {aqui}"
 
+#: ui/directo.rs
+msgid "Estoy mirando lo mismo y no sale nada nuevo, así que paro. ¿Cómo quieres que siga?"
+msgstr "I keep looking at the same things and nothing new comes up, so I am stopping. How do you want me to go on?"
+
+#: ui/directo/despues.rs
+msgid "«{}» ya no está en Descargas, así que no la espero más."
+msgstr "“{}” is no longer in Downloads, so I’m not waiting for it any more."
+
+#: ui/directo/despues.rs
+msgid "Esa descarga ya no está, así que no la espero más."
+msgstr "That download is gone, so I’m not waiting for it any more."
+
 #: ui/directo/sitio.rs
 msgid "Miro qué hay dentro"
 msgstr "Looking at what is inside"
@@ -5256,6 +5268,42 @@ msgstr "Voice volume"
 #: ui/vista/ajustes.rs
 msgid "Voz y sonidos creados con IA"
 msgstr "Voice and sounds created with AI"
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque {app} está usando el altavoz."
+msgstr "Silent for now: {app} is using the speakers."
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque {app} está usando el micrófono."
+msgstr "Silent for now: {app} is using the microphone."
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque otra app está usando el altavoz."
+msgstr "Silent for now: another app is using the speakers."
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque otra app está usando el micrófono."
+msgstr "Silent for now: another app is using the microphone."
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque el Mac está en silencio."
+msgstr "Silent for now: your Mac is muted."
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque los efectos de sonido de la interfaz están apagados en Ajustes del Sistema."
+msgstr "Silent for now: user interface sound effects are off in System Settings."
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque está puesto el modo tranquilo."
+msgstr "Silent for now: Quiet Mode is on."
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque tienes algo puesto en Undaload."
+msgstr "Silent for now: something is playing in Undaload."
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque es de noche: vuelve a sonar a las 8."
+msgstr "Silent for now: it’s night. Sound returns at 8 a.m."
 
 #: ui/vista/ajustes.rs
 msgid "Oír la música del principio"
@@ -62755,6 +62803,10 @@ msgid "Con una VPN o un proxy elegidos, no se abre nada en tu router: enseñarí
 msgstr "With a VPN or proxy chosen, nothing is opened on your router: it would reveal the address you want to hide. If your VPN gives you a port, enter it in “Listening port”."
 
 #: ui/modelo.rs
+msgid "Quien publicaba el modelo de Undine lo ha retirado. No es cosa tuya, y todo lo demás funciona sin ella. La app lo volverá a intentar sola con la próxima versión."
+msgstr "The publisher of Undine’s model has taken it down. It’s nothing you did, and everything else works without her. The app will try again by itself with the next version."
+
+#: ui/modelo.rs
 msgid "Undine está instalada, pero en este Mac no contesta bien."
 msgstr "Undine is installed, but she doesn’t answer properly on this Mac."
 
@@ -63802,6 +63854,36 @@ msgstr "{n} downloads left today"
 #: ui/vista/cuentas.rs
 msgid "series episodios"
 msgstr "series episodes"
+
+#: actualizar/novedades.json
+#, frase
+msgid "Undine, también con 8 GB"
+msgstr "Undine, on 8 GB Macs too"
+
+#: actualizar/novedades.json
+#, frase
+msgid "Su modelo para los Mac con menos memoria ya no se podía bajar. Ahora sale de dos sitios, por si uno falla."
+msgstr "Her model for Macs with less memory could no longer be downloaded. Now it comes from two places, in case one fails."
+
+#: actualizar/novedades.json
+#, frase
+msgid "Undine no espera en vano"
+msgstr "Undine won’t wait for nothing"
+
+#: actualizar/novedades.json
+#, frase
+msgid "¿Quitas una descarga que estaba esperando? Lo deja. ¿Algo le sale igual varias veces? Para y te pregunta."
+msgstr "Removed a download she was waiting for? She lets it go. Same result over and over? She stops and asks you."
+
+#: actualizar/novedades.json
+#, frase
+msgid "Ya no se calla porque sí"
+msgstr "No more going quiet"
+
+#: actualizar/novedades.json
+#, frase
+msgid "Si otra app tiene el altavoz abierto sin que suene nada, Undine habla igual."
+msgstr "If another app has the speaker open but nothing is playing, Undine talks anyway."
 
 #: actualizar/novedades.json
 #, frase

@@ -5395,6 +5395,11 @@ pub fn poll(s: &mut State, ahora: f64, tx: &mut Tx) -> bool {
         tx.wake_after(Duration::from_millis(16));
     }
     crate::sonidos::atender(s, ahora, visible);
+    let (calla, otra) = crate::sonidos::mirar_por_que_calla(s, ahora, visible);
+    cambio |= calla;
+    if let Some(falta) = otra {
+        tx.wake_after(falta);
+    }
     cambio |= crate::vista::tinta::latir();
     // Otra ventana la tapa menos por una rendija: macOS la da por visible y pintaría la app entera por cada cifra que
     // cambia. Se pinta una vez al destaparla.

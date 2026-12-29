@@ -31,7 +31,7 @@ use crate::hallado::{self, ParaBajar};
 use crate::hueco;
 use crate::icons;
 use crate::menus::{self, Sobre};
-use crate::modelo::Modelo;
+use crate::modelo::{Modelo, RETIRADO};
 use crate::rondas::Rondas;
 use crate::runtime;
 use crate::state::{
@@ -413,6 +413,11 @@ pub(crate) fn anuncio(s: &State) -> (String, String, Option<Paso>) {
                     s.ir_a(Pantalla::Buscar)
                 })
             }),
+        ),
+        Modelo::Fallo(motivo) if *motivo == *RETIRADO => (
+            t!("La instalación se ha parado").to_owned(),
+            motivo.clone(),
+            Some((t!("Reintentar"), true, runtime::instalar_modelo)),
         ),
         Modelo::Fallo(motivo) => (
             t!("La instalación se ha parado").to_owned(),

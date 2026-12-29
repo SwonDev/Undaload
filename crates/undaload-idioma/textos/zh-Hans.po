@@ -532,6 +532,18 @@ msgstr "查看你的快捷指令"
 msgid "Mirar {aqui}"
 msgstr "查看{aqui}"
 
+#: ui/directo.rs
+msgid "Estoy mirando lo mismo y no sale nada nuevo, así que paro. ¿Cómo quieres que siga?"
+msgstr "我一直在看同样的内容，没有新的发现，所以先停下来。你想让我怎么继续？"
+
+#: ui/directo/despues.rs
+msgid "«{}» ya no está en Descargas, así que no la espero más."
+msgstr "“{}”已不在下载中，我不再等它了。"
+
+#: ui/directo/despues.rs
+msgid "Esa descarga ya no está, así que no la espero más."
+msgstr "那个下载已经没有了，我不再等它了。"
+
 #: ui/directo/sitio.rs
 msgid "Miro qué hay dentro"
 msgstr "正在查看里面有什么"
@@ -5256,6 +5268,42 @@ msgstr "语音音量"
 #: ui/vista/ajustes.rs
 msgid "Voz y sonidos creados con IA"
 msgstr "语音和音效由 AI 生成"
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque {app} está usando el altavoz."
+msgstr "现在不出声：{app} 正在使用扬声器。"
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque {app} está usando el micrófono."
+msgstr "现在不出声：{app} 正在使用麦克风。"
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque otra app está usando el altavoz."
+msgstr "现在不出声：其他 App 正在使用扬声器。"
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque otra app está usando el micrófono."
+msgstr "现在不出声：其他 App 正在使用麦克风。"
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque el Mac está en silencio."
+msgstr "现在不出声：Mac 已静音。"
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque los efectos de sonido de la interfaz están apagados en Ajustes del Sistema."
+msgstr "现在不出声：系统设置中已关闭用户界面声音效果。"
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque está puesto el modo tranquilo."
+msgstr "现在不出声：安静模式已开启。"
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque tienes algo puesto en Undaload."
+msgstr "现在不出声：Undaload 正在播放内容。"
+
+#: ui/sonidos.rs
+msgid "Ahora calla porque es de noche: vuelve a sonar a las 8."
+msgstr "现在不出声：已是夜间，早上 8 点恢复。"
 
 #: ui/vista/ajustes.rs
 msgid "Oír la música del principio"
@@ -62763,6 +62811,10 @@ msgid "Con una VPN o un proxy elegidos, no se abre nada en tu router: enseñarí
 msgstr "选择了 VPN 或代理时，不会在路由器上打开任何端口：那会暴露你想隐藏的地址。如果 VPN 给了你一个端口，请填到“监听端口”中。"
 
 #: ui/modelo.rs
+msgid "Quien publicaba el modelo de Undine lo ha retirado. No es cosa tuya, y todo lo demás funciona sin ella. La app lo volverá a intentar sola con la próxima versión."
+msgstr "Undine 使用的模型已被发布者撤下。这不是你的问题，其他功能都能照常使用。应用会在下个版本自动重试。"
+
+#: ui/modelo.rs
 msgid "Undine está instalada, pero en este Mac no contesta bien."
 msgstr "Undine 已安装，但在这台 Mac 上无法正常回答。"
 
@@ -63802,6 +63854,36 @@ msgstr "今天还剩 {n} 次下载"
 #: ui/vista/cuentas.rs
 msgid "series episodios"
 msgstr "剧集 单集"
+
+#: actualizar/novedades.json
+#, frase
+msgid "Undine, también con 8 GB"
+msgstr "8 GB 的 Mac 也有 Undine"
+
+#: actualizar/novedades.json
+#, frase
+msgid "Su modelo para los Mac con menos memoria ya no se podía bajar. Ahora sale de dos sitios, por si uno falla."
+msgstr "给内存较小的 Mac 用的模型之前无法下载。现在有两个下载来源，一个失效还有另一个。"
+
+#: actualizar/novedades.json
+#, frase
+msgid "Undine no espera en vano"
+msgstr "Undine 不再白等"
+
+#: actualizar/novedades.json
+#, frase
+msgid "¿Quitas una descarga que estaba esperando? Lo deja. ¿Algo le sale igual varias veces? Para y te pregunta."
+msgstr "你移除了她在等的下载？她就不等了。同一件事几次都没进展？她会停下来问你。"
+
+#: actualizar/novedades.json
+#, frase
+msgid "Ya no se calla porque sí"
+msgstr "不再无故安静"
+
+#: actualizar/novedades.json
+#, frase
+msgid "Si otra app tiene el altavoz abierto sin que suene nada, Undine habla igual."
+msgstr "别的应用占着扬声器却没有声音时，Undine 照样说话。"
 
 #: actualizar/novedades.json
 #, frase

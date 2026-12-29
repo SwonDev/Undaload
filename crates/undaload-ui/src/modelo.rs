@@ -86,6 +86,8 @@ impl Ritmos {
 }
 textos! { const CAMBIO_LA_RED: &str = t!("Has cambiado de red mientras contestaba. Vuelve a preguntármelo."); }
 textos! { const NO_PASA: &str = t!("Undine está instalada, pero en este Mac no contesta bien."); }
+textos! { /// Ya no está en ninguno de sus sitios, y no hay otro que poner en su lugar.
+pub(crate) const RETIRADO: &str = t!("Quien publicaba el modelo de Undine lo ha retirado. No es cosa tuya, y todo lo demás funciona sin ella. La app lo volverá a intentar sola con la próxima versión."); }
 /// Cada cuánto se cuenta el avance de la descarga.
 const RITMO_AVISOS: Duration = Duration::from_millis(250);
 
@@ -1424,6 +1426,10 @@ impl Propio {
                 return Ok(());
             }
             Err(Fallo::Impedimento(i)) => Modelo::Impedido(i.mensaje()),
+            // Con otro instalado se sigue con él, y basta con decir cuál no se ha podido traer.
+            Err(Fallo::Retirado(_)) if self.vigente().is_none() => {
+                Modelo::Fallo((*RETIRADO).to_owned())
+            }
             Err(fallo) => Modelo::Fallo(fallo.mensaje()),
         };
         match motivo {

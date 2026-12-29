@@ -233,6 +233,7 @@ pub const ARCHIVOS: &[(&str, Viaja)] = &[
     ("musica-originales", No(DeEsteMac)),
     ("manos-en-uso", No(DeEsteMac)),
     ("en-uso/por-abrir.json", No(DeEsteMac)),
+    ("piezas.json", No(SeRehace)),
     ("navegador", No(DeEsteMac)),
     ("fuera", No(DeEsteMac)),
     ("tor", No(DeEsteMac)),

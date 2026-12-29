@@ -1472,6 +1472,7 @@ fn con_la_voz(s: &State, l: &Lienzo) -> Ajuste {
             .w_full()
             .gap(8.0)
             .pb(10.0)
+            .children(crate::sonidos::por_que_calla(s).map(|por| explicacion(l, &por).w_full()))
             .children(volumen)
             .child(aviso),
     ))

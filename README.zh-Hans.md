@@ -155,7 +155,6 @@ Undaload 看着标题画出封面。你能猜出几个？
 - **Undaload：** 搭载 Apple 芯片的 Mac，macOS 13 或更高版本。在应用里看视频需要 macOS 14。
 - **第一次打开时**，会再下载一些它要用到的程序。开始之前会告诉你有多大。
 - **和 Undine 聊天**，需要 macOS 13.3 或更高版本。应用会按你的 Mac 选择模型，然后自动下载：25 到 29 GB；内存较小的 Mac 是 2.6 GB，这个模型更小，也更容易出错。另外还要留出 10 GB 空间。现在不方便？点“以后再说”。[你的 Mac 用哪个（英文）](docs/instalar.en.md#undine)
-- **目前，内存较小的 Mac 无法下载 Undine 的模型。** 0.66.2 会解决。其他功能都正常。
 
 <h2 id="trust">用之前，你可能想问</h2>
 
@@ -228,7 +227,7 @@ scripts/check.sh
 </details>
 
 - **代码在哪里：** 界面和 Undine 在 [`undaload-ui`](crates/undaload-ui)；搜索来源，每个一个文件，在 [`undaload-sources`](crates/undaload-sources/src/adaptadores)；下载和杀毒在 [`undaload-engines`](crates/undaload-engines)；助手在 [`undaload-brain`](crates/undaload-brain)。[代码地图（英文）](docs/arquitectura.en.md)。
-- **Undine 的模型：** [Qwen4 35B A3B](https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF)；内存较小的 Mac 用 [Nanbeige4.3 3B](https://huggingface.co/hletrd/Nanbeige4.3-3B-Uncensored-GGUF)。两者都是无审查版本，采用 Apache 2.0 许可证。[“无审查”是什么意思，界限由谁来定（英文）](docs/preguntas.en.md#assistant)。
+- **Undine 的模型：** [Qwen4 35B A3B](https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF)；内存较小的 Mac 用 [Nanbeige4.3 3B](https://huggingface.co/barozp/Nanbeige4.3-3B-Uncensored-GGUF)。两者都是无审查版本，采用 Apache 2.0 许可证。[“无审查”是什么意思，界限由谁来定（英文）](docs/preguntas.en.md#assistant)。
 - **它下载的程序**，如 mpv、ClamAV、aMule 和 yt-dlp，都是别人的作品，各有[自己的许可证](docs/licencias.md)。使用前会核对指纹或作者的签名：[每个程序从哪里来（英文）](docs/privacidad.en.md#what-gets-downloaded)。
 - **更新**有两重签名。应用会核对两个签名，用你数据的副本试运行新版本；如果打不开，就退回旧版本。[能做到什么程度（英文）](.github/SECURITY.md#how-far-updates-go)。
 - **参与：** 修好了错误并附有测试，直接提交即可。大的想法或翻译，[请先讨论](.github/CONTRIBUTING.en.md)，用西班牙语或英语。

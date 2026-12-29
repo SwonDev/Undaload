@@ -153,7 +153,6 @@ The warning doesn’t mean Apple found something bad. It means Apple hasn’t lo
 - **For Undaload:** an Apple Silicon Mac with macOS 13 or later. To play videos inside the app, macOS 14.
 - **On first launch:** a download of about 750 MB for the helper programs it relies on. They take up 950 MB, and it tells you before it starts.
 - **To chat with Undine:** macOS 13.3 or later. The app picks a model to suit your Mac, then downloads it by itself: 25 to 29 GB, or 2.6 GB if your Mac has less memory. That one is smaller and gets more things wrong. You’ll need another 10 GB free. Not a good moment? Click “Leave it for later”. [Which one your Mac gets](docs/instalar.en.md#undine)
-- **Right now, Undine’s model can’t be downloaded on Macs with less memory.** That’s coming in 0.66.2. Everything else works.
 
 <h2 id="trust">Before you trust it</h2>
 
@@ -226,7 +225,7 @@ With [rustup](https://rustup.rs), the repository picks the right toolchain, Rust
 </details>
 
 - **Finding your way around:** the interface and Undine are in [`undaload-ui`](crates/undaload-ui); the sources it searches, one per file, in [`undaload-sources`](crates/undaload-sources/src/adaptadores); downloads and antivirus in [`undaload-engines`](crates/undaload-engines); the assistant in [`undaload-brain`](crates/undaload-brain). [A map of the code](docs/arquitectura.en.md).
-- **Undine’s model:** [Qwen4 35B A3B](https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF) or, on Macs with less memory, [Nanbeige4.3 3B](https://huggingface.co/hletrd/Nanbeige4.3-3B-Uncensored-GGUF). Both are uncensored versions, licensed under Apache 2.0. [What “uncensored” means, and what sets the limits](docs/preguntas.en.md#assistant).
+- **Undine’s model:** [Qwen4 35B A3B](https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF) or, on Macs with less memory, [Nanbeige4.3 3B](https://huggingface.co/barozp/Nanbeige4.3-3B-Uncensored-GGUF). Both are uncensored versions, licensed under Apache 2.0. [What “uncensored” means, and what sets the limits](docs/preguntas.en.md#assistant).
 - **Helper programs** such as mpv, ClamAV, aMule and yt-dlp belong to other people, under their own licenses ([full list](docs/licencias.md), in Spanish). Undaload checks each one’s fingerprint or its author’s signature before using it: [where each one comes from](docs/privacidad.en.md#what-gets-downloaded).
 - **Updates** are signed twice. The app checks both signatures, tries the new version on a copy of your data and, if it won’t start, goes back to the old one. [How far that goes](.github/SECURITY.md#how-far-updates-go).
 - **Contributing:** if you’ve fixed a bug and have a test for it, open a pull request. For big ideas and translations, [open an issue first](.github/CONTRIBUTING.en.md). English is fine everywhere.

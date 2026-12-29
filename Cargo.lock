@@ -9741,7 +9741,7 @@ dependencies = [
 
 [[package]]
 name = "undaload"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "reqwest",
  "rune",
@@ -9761,7 +9761,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-actualizar"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "rune-core",
  "rune-update",
@@ -9773,14 +9773,14 @@ dependencies = [
 
 [[package]]
 name = "undaload-agua"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "undaload-encierro",
 ]
 
 [[package]]
 name = "undaload-brain"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "regex",
  "reqwest",
@@ -9797,7 +9797,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-casa"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "base64 0.23.1",
  "bytes",
@@ -9830,7 +9830,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-compartir"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "arti-client",
  "base64 0.23.1",
@@ -9863,7 +9863,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-cuenta"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "rune-objc",
  "serde",
@@ -9875,14 +9875,14 @@ dependencies = [
 
 [[package]]
 name = "undaload-encierro"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "libc",
 ]
 
 [[package]]
 name = "undaload-engines"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "aes 0.9.4",
  "anyhow",
@@ -9936,7 +9936,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-enlace"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "aws-lc-rs",
  "base64 0.22.1",
@@ -9957,7 +9957,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-estampas"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "rune-objc",
  "rune-svg",
@@ -9967,7 +9967,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-etiquetas"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "lofty",
  "quick-xml 0.43.0",
@@ -9977,7 +9977,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-extensiones"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "libc",
  "serde",
@@ -9990,7 +9990,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-idioma"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "undaload-encierro",
  "undaload-idioma-macros",
@@ -9998,7 +9998,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-idioma-macros"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -10007,7 +10007,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-lectura"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "calamine",
  "cfb 0.17.0",
@@ -10035,7 +10035,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-manos"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "core-foundation 0.10.1",
  "undaload-encierro",
@@ -10044,7 +10044,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-melodia"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "flate2",
  "iz80",
@@ -10063,7 +10063,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-navega"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "idna",
  "libc",
@@ -10079,7 +10079,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-navegador"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "serde_json",
  "undaload-encierro",
@@ -10087,7 +10087,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-ojos"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "base64 0.23.1",
  "libc",
@@ -10102,7 +10102,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-piezas"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "rune-update",
  "serde",
@@ -10113,7 +10113,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-publicar"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "reqwest",
  "rune",
@@ -10129,7 +10129,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-reproductor"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "rune",
  "rune-objc",
@@ -10142,7 +10142,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-sistema"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "libc",
  "undaload-encierro",
@@ -10151,7 +10151,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-sources"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "arti-client",
  "async-trait",
@@ -10189,7 +10189,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-taller"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "brotli-decompressor",
  "libc",
@@ -10211,7 +10211,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-ui"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "async-trait",
  "base64 0.23.1",
@@ -10257,7 +10257,7 @@ dependencies = [
 
 [[package]]
 name = "undaload-voz"
-version = "0.66.1"
+version = "0.66.2"
 dependencies = [
  "undaload-encierro",
 ]

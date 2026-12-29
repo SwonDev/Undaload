@@ -563,11 +563,17 @@ fn empezar(s: &mut State, dia: Dia, tx: &mut Tx) -> bool {
     true
 }
 
-fn cielo(sitios: &Sitios) -> Option<Cielo> {
+fn cielo(sitios: &Sitios, dia: Dia) -> Option<Cielo> {
+    /// Lo que pisan los camellos y la tarta, desde el pie del panel: a la altura del agua los taparía el buscador.
+    const SUELO: f32 = 56.0;
+    let panel @ [_, y, _, h] = sitios.panel?;
     Some(Cielo {
         ventana: sitios.ventana,
-        panel: sitios.panel?,
-        mar: sitios.mar,
+        panel,
+        mar: match dia {
+            Dia::AnoNuevo(_) => sitios.mar,
+            _ => sitios.mar.max(y + h - SUELO),
+        },
         cristal: sitios.cristal,
         ella: sitios.ella,
         lado: PUNTO,
@@ -589,7 +595,7 @@ fn seguir(s: &mut State, ahora: f64, visible: bool, tx: &mut Tx) -> bool {
     if curso.efecto.is_none() {
         // Hasta que ella está puesta no se sabe dónde va cada cosa.
         let puesta = c.sitios.get().ella.is_some() || curso.t > 0.3;
-        if let Some(cielo) = cielo(&c.sitios.get()).filter(|_| puesta) {
+        if let Some(cielo) = cielo(&c.sitios.get(), curso.dia).filter(|_| puesta) {
             curso.efecto = Some(Efecto::nuevo(cielo, curso.dia, curso.quieto));
             curso.t = 0.0;
             nuevos = true;

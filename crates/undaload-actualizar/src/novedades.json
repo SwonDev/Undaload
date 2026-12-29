@@ -1,5 +1,28 @@
 [
   {
+    "version": "0.66.2",
+    "novedades": [
+      {
+        "titulo": "Undine, también con 8 GB",
+        "texto": "Su modelo para los Mac con menos memoria ya no se podía bajar. Ahora sale de dos sitios, por si uno falla.",
+        "dibujo": "carpeta",
+        "probar": ""
+      },
+      {
+        "titulo": "Undine no espera en vano",
+        "texto": "¿Quitas una descarga que estaba esperando? Lo deja. ¿Algo le sale igual varias veces? Para y te pregunta.",
+        "dibujo": "aviso",
+        "probar": ""
+      },
+      {
+        "titulo": "Ya no se calla porque sí",
+        "texto": "Si otra app tiene el altavoz abierto sin que suene nada, Undine habla igual.",
+        "dibujo": "voz",
+        "probar": "voz"
+      }
+    ]
+  },
+  {
     "version": "0.66.1",
     "novedades": [
       {

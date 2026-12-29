@@ -106,7 +106,7 @@ None of this is inside the app or in this repository: each Mac downloads it from
 
 | When | What | Where from | What's checked |
 |---|---|---|---|
-| When you close the welcome screen, after the programs above and without you asking. It doesn't start if there's no room, and it waits on a low battery or limited data. “Leave it for later” stops it | Undine's model: 25 to 29 GB, or 2.6 GB on Macs with less memory | `huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF` or `huggingface.co/hletrd/Nanbeige4.3-3B-Uncensored-GGUF` | Fixed fingerprint |
+| When you close the welcome screen, after the programs above and without you asking. It doesn't start if there's no room, and it waits on a low battery or limited data. “Leave it for later” stops it | Undine's model: 25 to 29 GB, or 2.6 GB on Macs with less memory | `huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF` or `huggingface.co/barozp/Nanbeige4.3-3B-Uncensored-GGUF` and, if it’s missing there, `huggingface.co/OSMIA/OSM-IA-Nanbeige4.3-3B-Uncensored-GGUF` | Fixed fingerprint |
 | Same, on an M3 or later with macOS 26.4 | Splash, which runs it, and a small model that speeds it up. On other Macs, llama.cpp does the job | `github.com/incoai/splash` and `huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2` | Fixed fingerprint |
 | You download the first video from a website | yt-dlp | `github.com/yt-dlp/yt-dlp` | Fixed fingerprint, or the author's signature for versions they release |
 | Same | Deno | `github.com/denoland/deno` | Fixed fingerprint and author's signature |

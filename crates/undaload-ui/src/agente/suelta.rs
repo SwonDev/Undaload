@@ -502,7 +502,7 @@ mod pruebas {
             ("ajustar", r#"{"ajuste":"busqueda_privada","puesto":false}"#),
             ("menu", r#"{"orden":"al-acabar-apagar"}"#),
             ("hacer", r#"{"id":"d1","pasos":["papelera"]}"#),
-            ("hacer", r#"{"id":"d1","pasos":["ver","abrir"]}"#),
+            ("hacer", r#"{"id":"d1","pasos":["abrir"]}"#),
             ("archivos", r#"{"que":"ver","carpeta":"~/Documents"}"#),
             ("biblioteca", r#"{"que":"vaciar_papelera"}"#),
         ] {

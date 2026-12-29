@@ -523,10 +523,17 @@ pub(crate) fn parar(s: &mut State) -> bool {
         return false;
     }
     if let Some(Que::Pregunta(i)) = cual {
-        s.hueco.paradas.push(i);
+        apuntar_parada(s, i);
     }
     s.anuncios.push(t!("Undine se ha parado").to_owned());
     true
+}
+
+/// Esa pregunta la ha parado la persona: si se queda sin contestar, debajo pone «Parado».
+pub(crate) fn apuntar_parada(s: &mut State, pregunta: usize) {
+    if !s.hueco.paradas.contains(&pregunta) {
+        s.hueco.paradas.push(pregunta);
+    }
 }
 
 /// Desde ahora piensa: al rato sale con qué pararlo.

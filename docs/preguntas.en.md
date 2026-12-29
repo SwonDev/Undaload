@@ -50,7 +50,7 @@ From your phone, on your home Wi-Fi, you can open the page the app itself serves
 
 On disk, 325 MB for the app and 950 MB for the programs it downloads the first time.
 
-As for memory, the app uses about 275 MB on screen and idle. That was measured on a 24 GB Mac; on an 8 GB one it may differ, because macOS shares memory out differently. The rest are separate programs, and they only add to it while they work:
+As for memory, the app uses about 170 MB idle when newly installed on an 8 GB Mac, and about 400 on a 24 GB one after months of use. It goes up when it's busy: we've seen close to 600 there. The rest are separate programs, and they only add to it while they work:
 
 - **The antivirus**, between 1.3 and 1.7 GB while it checks a file. If the Mac is short of memory, it closes as soon as it's done.
 - **The part that sorts results**, about 230 MB. It closes after five minutes without use.
@@ -63,7 +63,7 @@ Undine is the assistant: talk to her in your own words, and she searches, downlo
 **The app picks the model that runs best on your Mac.** [Which one you get and how much space it takes](instalar.en.md#undine). Both run on your Mac, and their fingerprint is checked when they're downloaded:
 
 - **The large one is Qwen4 35B A3B**, in an uncensored version by [Abiray on Hugging Face](https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF), under the Apache 2.0 license.
-- **The small one, for Macs with less memory, is Nanbeige4.3 3B**, in an uncensored version by [hletrd on Hugging Face](https://huggingface.co/hletrd/Nanbeige4.3-3B-Uncensored-GGUF), under the Apache 2.0 license. It understands less and gets more things wrong.
+- **The small one, for Macs with less memory, is Nanbeige4.3 3B**, in an uncensored version by [barozp on Hugging Face](https://huggingface.co/barozp/Nanbeige4.3-3B-Uncensored-GGUF), under the Apache 2.0 license. If it’s missing there, the same file comes from [OSMIA](https://huggingface.co/OSMIA/OSM-IA-Nanbeige4.3-3B-Uncensored-GGUF). It understands less and gets more things wrong.
 
 If another program on your Mac is already running a model that's just as good, the app uses that one and doesn't download its own.
 

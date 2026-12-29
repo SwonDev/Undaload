@@ -106,7 +106,7 @@ Nada de esto va dentro de la app ni en este repositorio: cada Mac lo baja de don
 
 | Cuándo | Qué | De dónde | Qué se comprueba |
 |---|---|---|---|
-| Al cerrar la bienvenida, después de lo anterior y sin que lo pidas. No empieza si falta sitio, y espera con poca batería o con datos limitados. Se para con «Dejarlo para luego» | El modelo de Undine: de 25 a 29 GB, o 2,6 en los Mac con menos memoria | `huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF` o `huggingface.co/hletrd/Nanbeige4.3-3B-Uncensored-GGUF` | Huella fija |
+| Al cerrar la bienvenida, después de lo anterior y sin que lo pidas. No empieza si falta sitio, y espera con poca batería o con datos limitados. Se para con «Dejarlo para luego» | El modelo de Undine: de 25 a 29 GB, o 2,6 en los Mac con menos memoria | `huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF` o `huggingface.co/barozp/Nanbeige4.3-3B-Uncensored-GGUF` y, si ahí falta, `huggingface.co/OSMIA/OSM-IA-Nanbeige4.3-3B-Uncensored-GGUF` | Huella fija |
 | Lo mismo, con un M3 o posterior y macOS 26.4 | Splash, que lo hace funcionar, y un modelo pequeño que lo acelera. En los demás Mac lo hace llama.cpp | `github.com/incoai/splash` y `huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2` | Huella fija |
 | Bajas el primer vídeo de una web | yt-dlp | `github.com/yt-dlp/yt-dlp` | Huella fija, o firma del autor en las versiones que saca él |
 | Lo mismo | Deno | `github.com/denoland/deno` | Huella fija y firma del autor |

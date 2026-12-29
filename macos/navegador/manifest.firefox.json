@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Undaload",
-  "version": "0.66.1",
+  "version": "0.66.2",
   "description": "__MSG_descripcion__",
   "default_locale": "es",
   "icons": {

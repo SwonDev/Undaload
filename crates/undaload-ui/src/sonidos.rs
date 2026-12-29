@@ -3,8 +3,10 @@
 
 use std::collections::VecDeque;
 use std::sync::Arc;
+use std::time::Duration;
 
 use undaload_sources::red_privada::EstadoTor;
+use undaload_voz::oidos::Estorba;
 use undaload_voz::{
     Altavoz, Animo, Charla, Como, Cuando, Escrito, Gesto, Idioma, Medida, Motivo, Ratos, Seguida,
     Silaba, Sonido, TOPE, Volumen,
@@ -48,6 +50,21 @@ pub struct Sonidos {
     entradilla: bool,
     /// La persona ya ha pulsado algo desde que se abrió la app: antes no suena nada, para no hablarle de golpe.
     despierta: bool,
+    /// Por qué no sonaría nada ahora. Solo se mira con Ajustes delante.
+    calla: Option<Calla>,
+    /// Cuándo toca volver a mirarlo.
+    otra_mirada: f64,
+}
+
+/// Por qué no suena nada en este momento.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub(crate) enum Calla {
+    Tranquilo,
+    /// Se está viendo u oyendo algo en la app.
+    Viendo,
+    /// Es cosa del Mac o de otra app.
+    Fuera(Estorba),
+    DeNoche,
 }
 
 /// Qué se prueba en Ajustes.
@@ -267,6 +284,73 @@ fn en_silencio(s: &State) -> bool {
     s.tranquilo || viendo || !s.cine.otras.is_empty()
 }
 
+fn es_de_noche() -> bool {
+    !(DE_DIA..DE_NOCHE).contains(&crate::formato::hora_del_dia())
+}
+
+/// Con Ajustes delante, mira cada poco por qué no sonaría nada ahora, para contarlo ahí. Dice si ha cambiado y, si acaba
+/// de mirar, cuánto falta para volver.
+pub(crate) fn mirar_por_que_calla(
+    s: &mut State,
+    ahora: f64,
+    visible: bool,
+) -> (bool, Option<Duration>) {
+    /// Lo que tarda en contestar el altavoz, de sobra.
+    const CONTESTA: f64 = 0.5;
+    const CADA: f64 = 3.0;
+    if !visible || s.pantalla != Pantalla::Ajustes || !crate::sistema::con_ventana() {
+        return (false, None);
+    }
+    let calla = if s.tranquilo {
+        Some(Calla::Tranquilo)
+    } else if en_silencio(s) {
+        Some(Calla::Viendo)
+    } else {
+        let fuera = s.sonidos.altavoz.que_estorba().map(Calla::Fuera);
+        fuera.or_else(|| es_de_noche().then_some(Calla::DeNoche))
+    };
+    let cambia = s.sonidos.calla != calla;
+    s.sonidos.calla = calla;
+    if ahora < s.sonidos.otra_mirada {
+        return (cambia, None);
+    }
+    // Una vuelta para mirar y otra para recoger lo visto.
+    let nueva = ahora - s.sonidos.otra_mirada > CADA;
+    let falta = if nueva { CONTESTA } else { CADA };
+    s.sonidos.altavoz.mirar();
+    s.sonidos.otra_mirada = ahora + falta;
+    (cambia, Some(Duration::from_secs_f64(falta + 0.05)))
+}
+
+/// Por qué no suena nada ahora, para contarlo en Ajustes. Nada, si puede sonar o está todo apagado.
+pub(crate) fn por_que_calla(s: &State) -> Option<String> {
+    if !s.preferencias.sonidos && !s.preferencias.habla_undine() {
+        return None;
+    }
+    let sin_nombre = match s.sonidos.calla.as_ref()? {
+        Calla::Fuera(Estorba::Suena(Some(app))) => {
+            return Some(tf!("Ahora calla porque {app} está usando el altavoz."));
+        }
+        Calla::Fuera(Estorba::Microfono(Some(app))) => {
+            return Some(tf!("Ahora calla porque {app} está usando el micrófono."));
+        }
+        Calla::Fuera(Estorba::Suena(None)) => {
+            t!("Ahora calla porque otra app está usando el altavoz.")
+        }
+        Calla::Fuera(Estorba::Microfono(None)) => {
+            t!("Ahora calla porque otra app está usando el micrófono.")
+        }
+        Calla::Fuera(Estorba::SinVolumen) => t!("Ahora calla porque el Mac está en silencio."),
+        Calla::Fuera(Estorba::SinEfectos) => t!(
+            "Ahora calla porque los efectos de sonido de la interfaz están apagados en Ajustes del Sistema."
+        ),
+        Calla::Tranquilo => t!("Ahora calla porque está puesto el modo tranquilo."),
+        Calla::Viendo => t!("Ahora calla porque tienes algo puesto en Undaload."),
+        Calla::DeNoche => t!("Ahora calla porque es de noche: vuelve a sonar a las 8."),
+    };
+    Some(sin_nombre.to_owned())
+}
+
 /// En cada vuelta: mira qué ha cambiado y hace sonar lo que toca.
 pub(crate) fn atender(s: &mut State, ahora: f64, visible: bool) {
     let nuevo = Antes::de(s);
@@ -303,8 +387,7 @@ pub(crate) fn atender(s: &mut State, ahora: f64, visible: bool) {
         s.sonidos.tocada_en = Some(ahora);
     }
     cortar(s, &antes);
-    let hora = crate::formato::hora_del_dia();
-    let de_noche = !(DE_DIA..DE_NOCHE).contains(&hora);
+    let de_noche = es_de_noche();
     if en_silencio(s) {
         s.sonidos.silencio();
         s.sonidos.por_mirar = Some(s.mensajes.len());
@@ -636,6 +719,24 @@ mod tests {
         assert!(!p.sonidos && p.habla_undine());
         p.undine = false;
         assert!(!p.habla_undine(), "sin Undine no hay voz");
+    }
+
+    #[test]
+    fn ajustes_dice_por_que_calla_y_que_app_es() {
+        let mut s = State::default();
+        assert_eq!(por_que_calla(&s), None, "si puede sonar no se cuenta nada");
+        s.sonidos.calla = Some(Calla::Fuera(Estorba::Suena(Some("Música".into()))));
+        assert_eq!(
+            por_que_calla(&s).as_deref(),
+            Some("Ahora calla porque Música está usando el altavoz.")
+        );
+        s.sonidos.calla = Some(Calla::Fuera(Estorba::Microfono(None)));
+        assert_eq!(
+            por_que_calla(&s).as_deref(),
+            Some("Ahora calla porque otra app está usando el micrófono.")
+        );
+        s.preferencias.elegir_sonidos(false, false);
+        assert_eq!(por_que_calla(&s), None, "apagado del todo, no hace falta");
     }
 
     #[test]

@@ -153,7 +153,6 @@ El aviso no quiere decir que Apple haya encontrado algo malo, sino que no la ha 
 - **Undaload:** un Mac con Apple Silicon y macOS 13 o posterior. Para ver los vídeos dentro de la app, macOS 14.
 - **El primer día** baja unos 750 MB de programas que usa por dentro, y ocupan 950 MB. Te lo dice antes.
 - **Para charlar con Undine**, macOS 13.3 o posterior. La app elige el modelo según tu Mac y lo baja sola después: de 25 a 29 GB, o 2,6 si tiene menos memoria. Ese es más pequeño y se equivoca más. Hacen falta otros 10 GB libres. Si ahora no te viene bien, pulsa «Dejarlo para luego». [Cuál le toca al tuyo](docs/instalar.md#undine)
-- **Hoy, en los Mac con menos memoria, el modelo de Undine no se puede bajar.** Llega con la 0.66.2. Lo demás funciona.
 
 <h2 id="de-fiar">Antes de fiarte</h2>
 
@@ -226,7 +225,7 @@ Con [rustup](https://rustup.rs), el propio repositorio elige la versión: Rust 1
 </details>
 
 - **Dónde está cada cosa:** las pantallas y Undine, en [`undaload-ui`](crates/undaload-ui); los sitios donde busca, uno por archivo, en [`undaload-sources`](crates/undaload-sources/src/adaptadores); las descargas y el antivirus, en [`undaload-engines`](crates/undaload-engines); el asistente, en [`undaload-brain`](crates/undaload-brain). [El mapa entero](docs/arquitectura.md).
-- **El modelo de Undine:** [Qwen4 35B A3B](https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF) o, en los Mac con menos memoria, [Nanbeige4.3 3B](https://huggingface.co/hletrd/Nanbeige4.3-3B-Uncensored-GGUF). Los dos, sin censura y con licencia Apache 2.0. [Qué quiere decir «sin censura» y quién pone los límites](docs/preguntas.md#asistente).
+- **El modelo de Undine:** [Qwen4 35B A3B](https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF) o, en los Mac con menos memoria, [Nanbeige4.3 3B](https://huggingface.co/barozp/Nanbeige4.3-3B-Uncensored-GGUF). Los dos, sin censura y con licencia Apache 2.0. [Qué quiere decir «sin censura» y quién pone los límites](docs/preguntas.md#asistente).
 - **Los programas que baja,** como mpv, ClamAV, aMule o yt-dlp, son de otros, y cada uno lleva [su licencia](docs/licencias.md). Antes de usarlos comprueba su huella o la firma de su autor: [de dónde sale cada uno](docs/privacidad.md#lo-que-se-descarga).
 - **Las actualizaciones** van firmadas por partida doble. La app comprueba las dos firmas, prueba la versión nueva con una copia de tus datos y, si no arranca, vuelve a la de antes. [Hasta dónde llega esto](.github/SECURITY.md#hasta-dónde-llega-la-actualización).
 - **Cómo ayudar:** un arreglo con su prueba se manda directamente. Una idea grande o una traducción [se hablan antes](.github/CONTRIBUTING.md), en español o en inglés.

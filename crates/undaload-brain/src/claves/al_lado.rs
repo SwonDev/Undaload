@@ -393,7 +393,10 @@ pub(super) fn buscar(texto: &str, palabras: &[Suelta<'_>], quitar: &mut Vec<(usi
     let equivocado = NO_ERA_AQUI.iter().any(|n| llano.contains(n)) || !quitar.is_empty();
     for (n, p) in palabras.iter().enumerate() {
         for (desde, suya, pegado) in valores(p) {
-            let antes = la_frase(&palabras[..n]);
+            // Lo que se dijo de una que ya se ha quitado no es de esta: «la del router es Tal y la del trastero Cual».
+            let quitada = |q: &Suelta<'_>| quitar.iter().any(|(d, h)| q.desde < *h && *d < q.hasta);
+            let sigue = palabras[..n].iter().rposition(quitada).map_or(0, |i| i + 1);
+            let antes = la_frase(&palabras[sigue..n]);
             let nombra = antes.iter().any(se_llama)
                 || SE_LLAMA_EN_CHINO.iter().any(|c| pegado.contains(c))
                 || antes

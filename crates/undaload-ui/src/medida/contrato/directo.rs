@@ -753,6 +753,27 @@ fn mientras_trabaja_se_puede_parar() {
     bien_formada(&c);
 }
 
+/// Si la para ella mientras piensa, con el botón o con Escape, debajo pone «Parado»: «Se quedó a medias» parece un corte.
+#[test]
+fn la_que_para_ella_pone_parado() {
+    for con_escape in [false, true] {
+        let mut c = charla();
+        c.modelo.asi(Mal::Tarda, "Hola.");
+        c.escribe("¿qué tal?");
+        assert!(c.s.pensando, "Escape: {con_escape}");
+        let suya = c.s.mensajes.iter().rposition(|m| m.rol == Rol::Usuario);
+        let suya = suya.expect("la pregunta");
+        assert!(if con_escape {
+            crate::agente::parar_lo_que_hace(&mut c.s)
+        } else {
+            crate::hueco::parar(&mut c.s)
+        });
+        assert!(crate::hueco::a_medias(&c.s, suya), "Escape: {con_escape}");
+        let pone = crate::hueco::como_quedo(&c.s, suya);
+        assert_eq!(pone, "Parado", "Escape: {con_escape}");
+    }
+}
+
 /// Todo lo que se ve en Descargas lo sabe él, también lo que aún no arranca: «Descargas está vacío» con una esperando gente no es verdad.
 #[test]
 fn sabe_lo_que_hay_en_descargas_en_cualquier_estado() {
@@ -920,6 +941,45 @@ fn lo_que_se_ensena_lleva_su_puesto_y_no_un_numero_de_toda_la_charla() {
     let t = c.di("la primera");
     assert_eq!(t.puestas.len(), 1, "{:?}", t.puestas);
     assert!(t.puestas[0].contains("Niebla"), "{:?}", t.puestas);
+}
+
+/// Con tres delante, «descárgala» es la que ha entendido, y una fila que no existe no baja ninguna otra.
+#[test]
+fn con_varias_delante_se_baja_esa_y_una_que_no_existe_no_baja_nada() {
+    let de = |titulo: &str, ano: u16| {
+        let pide = json!({"titulo": titulo, "tipo": "pelicula", "ano": ano});
+        ("buscar", pide)
+    };
+    let mut c = charla();
+    c.modelo.escrito([
+        Dice::pide([
+            de("Marea Alta", 1948),
+            de("La Niebla", 1955),
+            de("El Muelle", 1960),
+        ]),
+        Dice::texto("Tienes tres."),
+    ]);
+    c.di("quiero ver algo antiguo");
+    let leido = le_ha_llegado(&c);
+    let suya = leido
+        .lines()
+        .find(|l| l.contains("La Niebla") && l.contains("] "))
+        .and_then(|l| l.split(['[', ']']).nth(1))
+        .unwrap_or_else(|| panic!("la ha leído: {leido}"));
+    c.modelo.escrito([
+        pide("bajar", json!({"ids": ["r99"]})),
+        Dice::texto("Esa no está."),
+    ]);
+    let t = c.di("descárgala");
+    assert!(t.puestas.is_empty(), "{:?}", t.puestas);
+    c.modelo
+        .escrito([pide("bajar", json!({"ids": [suya]})), Dice::texto("Va.")]);
+    let t = c.di("descarga la del pueblo tapado");
+    assert!(
+        matches!(&t.puestas[..], [una] if una.starts_with("La Niebla")),
+        "{:?}",
+        t.puestas
+    );
 }
 
 /// Lo que va probando se lee en una línea y no se queda: en la charla está lo primero que contesta y el resultado.
@@ -1153,6 +1213,67 @@ fn lo_que_se_escribe_mientras_llega_el_modelo_se_contesta_al_llegar() {
         assert!(c.s.preferencias.por_contestar.is_empty());
         bien_formada(&c);
     }
+}
+
+/// «Bájame esa y pónmela en cuanto se pueda ver», y quita la descarga a mano: deja de esperarla, lo dice una vez y no le pregunta nada al
+/// modelo. Se quedaba casi tres minutos mirando carpetas.
+#[test]
+fn si_quita_lo_que_espera_deja_de_esperarlo() {
+    let mut c = charla();
+    c.modelo.escrito([
+        Dice::pide([peli("Marea Baja")]),
+        pide(
+            "bajar",
+            json!({"ids": ["r1"], "para_que": "verla en cuanto se pueda"}),
+        ),
+        Dice::texto("Te la pongo en cuanto se pueda ver."),
+    ]);
+    c.di("bájame Marea Baja y pónmela en cuanto se pueda ver");
+    for _ in 0..30 {
+        c.vuelta();
+    }
+    let (desde, veces) = (c.s.mensajes.len(), c.modelo.veces());
+    assert!(!c.leido(0).contains("no la espero"), "aún está");
+    c.s.altas.clear();
+    c.s.transferencias.clear();
+    let empieza = Instant::now();
+    while empieza.elapsed() < Duration::from_millis(600) {
+        c.vuelta();
+    }
+    let leido = c.leido(desde);
+    assert_eq!(leido.matches("no la espero más").count(), 1, "{leido}");
+    assert_eq!(c.modelo.veces(), veces, "no hace falta el modelo");
+}
+
+/// Mira lo mismo una y otra vez sin que haya nada nuevo: se le dice que pare y, si sigue, para la app y pregunta.
+#[test]
+fn mirar_lo_mismo_sin_nada_nuevo_para_y_pregunta() {
+    let mira = || pide("descargas", json!({}));
+    let otra = || pide("averiguar", json!({"que": "Marea Baja"}));
+    let mut c = charla();
+    // Con otra cosa en medio no es la misma llamada seguida, y aun así da vueltas.
+    c.modelo.escrito([
+        mira(),
+        otra(),
+        mira(),
+        otra(),
+        mira(),
+        otra(),
+        mira(),
+        Dice::texto("De más."),
+    ]);
+    let t = c.di("¿dónde está?");
+    let leido = c.leido(t.desde);
+    assert!(leido.contains("¿Cómo quieres que siga?"), "{leido}");
+    assert!(!leido.contains("De más."), "{leido}");
+    assert_eq!(t.al_modelo, 5, "a la tercera que mira, para");
+    bien_formada(&c);
+    // Con una vez de más y respuesta, no se mete nadie.
+    let mut c = charla();
+    c.modelo
+        .escrito([mira(), otra(), mira(), Dice::texto("No hay nada bajando.")]);
+    let t = c.di("¿qué estoy bajando?");
+    assert!(c.leido(t.desde).contains("No hay nada bajando."));
 }
 
 /// Se corrige a mitad de frase: lo equivocado no se queda escrito, y las duraciones van siempre igual.

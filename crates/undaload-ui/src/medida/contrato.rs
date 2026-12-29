@@ -75,12 +75,18 @@ type Frase = [&'static str; 3];
 struct Red {
     mundo: Arc<Mundo>,
     buscado: Mutex<Vec<String>>,
+    /// Todas las direcciones a las que se ha ido.
+    pedido: Mutex<Vec<String>>,
     se_cuelgan: bool,
 }
 
 #[async_trait::async_trait]
 impl HttpTransport for Red {
     async fn get(&self, pregunta: Request) -> Result<Response, TransportError> {
+        self.pedido
+            .lock()
+            .expect("cerrojo")
+            .push(pregunta.url.clone());
         let suya = [super::hasta_el_final::INDEXADOR];
         if suya.iter().any(|u| pregunta.url.contains(u)) {
             self.buscado
@@ -100,6 +106,8 @@ struct Charla {
     modelo: ModeloMalo,
     red: Arc<Red>,
     datos: PathBuf,
+    /// Lo que hay para descargar en esta: el nombre de cada una.
+    hay: Vec<String>,
     /// Lo que ya estaba descargado. Aquí no hay motor que lo sepa, y la vigilancia lo quitaría.
     suyas: Vec<Descarga>,
     /// Los títulos que se han puesto a descargar, aunque ya no estén.
@@ -202,6 +210,7 @@ impl Charla {
         let red = Arc::new(Red {
             mundo: Mundo::leer(hay),
             buscado: Mutex::default(),
+            pedido: Mutex::default(),
             se_cuelgan,
         });
         static VAN: std::sync::atomic::AtomicU32 = std::sync::atomic::AtomicU32::new(0);
@@ -237,6 +246,10 @@ impl Charla {
             modelo,
             red,
             datos,
+            hay: hay
+                .lines()
+                .map(|l| l.split('\t').next().unwrap_or_default().to_owned())
+                .collect(),
             suyas: Vec::new(),
             puestas: Vec::new(),
             motor: Vec::new(),
@@ -367,9 +380,8 @@ impl Charla {
         }
         for (clave, alta) in &self.s.altas {
             // Por lo que es, y no por cómo se nombra al enseñarla: hay dos copias de la misma.
-            let suya = HAY.lines().enumerate().find_map(|(n, linea)| {
+            let suya = self.hay.iter().enumerate().find_map(|(n, titulo)| {
                 let hash = format!("{:040x}", n + 1);
-                let titulo = linea.split('\t').next()?;
                 clave.to_lowercase().contains(&hash).then_some(titulo)
             });
             let titulo = suya.unwrap_or(&alta.titulo);

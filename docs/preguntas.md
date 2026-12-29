@@ -50,7 +50,7 @@ Desde el móvil, en la wifi de casa, puedes abrir la página que da la propia ap
 
 En el disco, 325 MB de la app y 950 MB de los programas que baja la primera vez.
 
-De memoria, la app gasta unos 275 MB a la vista y en reposo. Está medido en un Mac de 24 GB; en uno de 8 puede variar, porque macOS la reparte de otra manera. Lo demás son programas aparte, y solo suman mientras trabajan:
+De memoria, en reposo, la app gasta unos 170 MB recién instalada en un Mac de 8 GB, y unos 400 en uno de 24 GB con meses de uso. Trabajando sube: ahí la hemos visto cerca de 600. Lo demás son programas aparte, y solo suman mientras trabajan:
 
 - **El antivirus**, entre 1,3 y 1,7 GB mientras mira un archivo. Si al Mac le queda poca memoria, se cierra en cuanto acaba.
 - **Lo que ordena los resultados**, unos 230 MB. Se cierra a los cinco minutos sin usarlo.
@@ -63,7 +63,7 @@ Undine es la asistente: hablas con ella como te salga, y busca, descarga y manej
 **La app elige el modelo que mejor va en tu Mac.** [Cuál te toca y cuánto ocupa](instalar.md#undine). Los dos funcionan en tu Mac, y se comprueba su huella al bajarlos:
 
 - **El grande es Qwen4 35B A3B**, en una versión sin censura de [Abiray en Hugging Face](https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF), con licencia Apache 2.0.
-- **El pequeño, para los Mac con menos memoria, es Nanbeige4.3 3B**, en una versión sin censura de [hletrd en Hugging Face](https://huggingface.co/hletrd/Nanbeige4.3-3B-Uncensored-GGUF), con licencia Apache 2.0. Entiende menos y se equivoca más.
+- **El pequeño, para los Mac con menos memoria, es Nanbeige4.3 3B**, en una versión sin censura de [barozp en Hugging Face](https://huggingface.co/barozp/Nanbeige4.3-3B-Uncensored-GGUF), con licencia Apache 2.0. Si ahí falta, el mismo archivo se baja de [OSMIA](https://huggingface.co/OSMIA/OSM-IA-Nanbeige4.3-3B-Uncensored-GGUF). Entiende menos y se equivoca más.
 
 Si otro programa de tu Mac ya tiene en marcha un modelo igual de bueno, la app usa ese y no baja el suyo.
 

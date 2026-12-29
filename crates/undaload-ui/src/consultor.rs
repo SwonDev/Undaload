@@ -592,13 +592,13 @@ pub struct InfraRed {
     /// Las consultas van por Tor o no van.
     privada: Arc<AtomicBool>,
     /// Avisa al dejar de ir por Tor.
-    /// Encenderla la persona y apagar Tor la app no pasan a la vez: lo pedido en privado no puede quedarse sin él.
-    al_cambiar: Arc<std::sync::Mutex<()>>,
     ya_no_privada: Arc<tokio::sync::Notify>,
     /// Lo ha pedido la persona.
     la_pidio: Arc<AtomicBool>,
     /// Lo que cierra a lo demás al encenderla la persona.
     cierre: Cierre,
+    /// Encenderla la persona y apagar Tor la app no pasan a la vez: lo pedido en privado no puede quedarse sin él.
+    al_cambiar: Arc<std::sync::Mutex<()>>,
     /// Las cuentas que ha conectado la persona, las mismas que usan los motores.
     cuentas: Cuentas,
     /// Una pregunta a la vez y sin prisa a los sitios que se consultan con ellas.
@@ -656,10 +656,10 @@ impl InfraRed {
             catalogos_memoria: Arc::default(),
             gutenberg: Arc::default(),
             privada: Arc::default(),
-            al_cambiar: Arc::default(),
             ya_no_privada: Arc::default(),
             la_pidio: Arc::default(),
             cierre: Cierre::default(),
+            al_cambiar: Arc::default(),
             cuentas: Cuentas::default(),
             turno: Arc::default(),
             turno_opengameart: Arc::default(),
@@ -1212,7 +1212,7 @@ impl InfraRed {
         let _solo_uno = self
             .al_cambiar
             .lock()
-            .unwrap_or_else(std::sync::PoisonError::into_inner);
+            .unwrap_or_else(PoisonError::into_inner);
         let empieza = !self.la_pidio.swap(privada, Ordering::AcqRel) && privada;
         if privada {
             // Lo primero: hay consultas en marcha, y más esperando su turno.

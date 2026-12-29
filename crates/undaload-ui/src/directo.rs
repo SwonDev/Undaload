@@ -107,6 +107,9 @@ struct EnMarcha {
     retenido: String,
     /// Lo último que ha pedido, y cuántas veces seguidas.
     repite: (String, usize),
+    /// Lo que ya le han contestado las que solo miran, y cuántas veces ha vuelto a salir igual.
+    mirado: Vec<String>,
+    en_vano: usize,
     /// Se ha callado y se le ha pedido que conteste.
     avisado: bool,
     /// Ya se ha descargado algo en esta petición.
@@ -332,6 +335,8 @@ pub(crate) fn finge_que_contesta(s: &mut State, contesta: bool) {
         antes: String::new(),
         retenido: String::new(),
         repite: (String::new(), 0),
+        mirado: Vec::new(),
+        en_vano: 0,
         avisado: false,
         descargado: false,
         borradas: false,
@@ -485,6 +490,8 @@ fn ponerse(s: &mut State, i: usize) {
         antes: String::new(),
         retenido: String::new(),
         repite: (String::new(), 0),
+        mirado: Vec::new(),
+        en_vano: 0,
         avisado: false,
         descargado: false,
         borradas: false,
@@ -658,6 +665,14 @@ pub(crate) fn parar(s: &mut State) -> bool {
     s.directo.espera.clear();
     agente::suelta::parar(s);
     let pregunta = s.directo.va.as_ref().map(|v| v.pregunta);
+    let suya = match &s.directo.va {
+        Some(v) => (!v.de_fuera).then_some(v.pregunta),
+        None if colgada => s.mensajes.iter().rposition(|m| m.rol == Rol::Usuario),
+        None => None,
+    };
+    if let Some(suya) = suya {
+        crate::hueco::apuntar_parada(s, suya);
+    }
     let pensaba = interrumpir(s);
     for (id, _) in &haciendo {
         if crate::puerta::contesta(s, id, "The person has stopped it: it is not finished.") {
@@ -1686,9 +1701,17 @@ pub(crate) fn contesta(s: &mut State, id: &str, dice: String) {
         return sigue_con_lo_tarde(s);
     };
     suya.1 = Some(dice);
+    sin_dar_vueltas(s, id);
     let Some(va) = &mut s.directo.va else { return };
     if va.pide.iter().any(|(_, dice)| dice.is_none()) {
         return;
+    }
+    if va.en_vano >= EN_VANO && !va.de_fuera {
+        let dice = t!(
+            "Estoy mirando lo mismo y no sale nada nuevo, así que paro. ¿Cómo quieres que siga?"
+        );
+        s.mensajes.push(Mensaje::nuevo(Rol::Asistente, dice));
+        return acabar(s, None);
     }
     if va.de_fuera {
         return acaba_lo_de_fuera(s);
@@ -1700,6 +1723,47 @@ pub(crate) fn contesta(s: &mut State, id: &str, dice: String) {
     let pide = std::mem::take(&mut va.pide);
     contestadas(s, pide);
     pensar(s);
+}
+
+/// Veces que se le deja mirar lo mismo sin que haya nada nuevo: a la primera se le dice que pare, y a la segunda para la app.
+const EN_VANO: usize = 2;
+
+/// Ha vuelto a mirar y sale lo mismo: se le dice, en lugar de dárselo otra vez. Lo que cambie algo empieza la cuenta de nuevo.
+fn sin_dar_vueltas(s: &mut State, id: &str) {
+    const MIRAN: [&str; 6] = [
+        "archivos",
+        "descargas",
+        "espacio",
+        "mirar_mac",
+        "que_hay_en",
+        "que_tengo",
+    ];
+    let llamadas = s.directo.dichos.iter().rev().filter_map(|d| match d {
+        Dicho::Asistente { llamadas, .. } => Some(llamadas),
+        _ => None,
+    });
+    let mira = llamadas
+        .flatten()
+        .find(|l| l.id == id)
+        .is_some_and(|l| MIRAN.contains(&l.nombre.as_str()));
+    let Some(va) = s.directo.va.as_mut().filter(|_| mira) else {
+        return;
+    };
+    let Some(dice) = va
+        .pide
+        .iter_mut()
+        .find(|(x, _)| x == id)
+        .and_then(|(_, dice)| dice.as_mut())
+    else {
+        return;
+    };
+    if va.mirado.contains(dice) {
+        va.en_vano += 1;
+        "NOTHING NEW: you have looked at this already and it says exactly the same. Stop looking: tell them in one sentence what you have not found, and ask them how to go on."
+            .clone_into(dice);
+    } else {
+        va.mirado.push(dice.clone());
+    }
 }
 
 /// Ha pedido varias cosas a la vez, y solo falta la que espera un permiso: lo que ya se sabe no se queda detrás. El permiso sigue en la
@@ -1773,6 +1837,9 @@ fn contestadas(s: &mut State, pide: Vec<(String, Option<String>)>) {
 
 /// Ha cambiado algo de verdad en esta petición. Lo dice la herramienta que lo ha hecho, con números y no con nombres.
 pub(crate) fn se_ha_hecho(s: &mut State, que: String) {
+    if let Some(va) = &mut s.directo.va {
+        va.mirado.clear();
+    }
     if !s.directo.hecho.contains(&que) {
         s.directo.hecho.push(que);
     }
@@ -1873,7 +1940,8 @@ pub(crate) fn latir(s: &mut State) -> bool {
     let calladas = callar(s);
     let sabe = manos::mirar_lo_que_se_espera(s);
     let cambiada = despues::cambiar_las_paradas(s);
-    let llegada = despues::mirar_lo_que_se_queria_ya(s) | lo_que_ya_se_ve(s);
+    let llegada =
+        despues::ya_no_se_espera(s) | despues::mirar_lo_que_se_queria_ya(s) | lo_que_ya_se_ve(s);
     let movida = mover::mirar(s);
     let movida = compartir::mirar(s) || movida;
     let sigue = sin_esperar_al_permiso(s);

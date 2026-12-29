@@ -76,7 +76,10 @@
             "archivo": "Qwen4-35B-A3B-GSQ-RCO-IQ2_S-abliterated-00001-of-00002.gguf",
             "bytes": 13386391840,
             "sha256": "e3a5937bda38d3fed42c6897b32abb40c56faf837e9403c5be98881319bd0c38",
-            "espejos": []
+            "espejos": [
+              "https://huggingface.co/Hilario94/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF/resolve/819f607b9a4dc4f59bdadcd1d0f3264e4bac6214/Qwen4-35B-A3B-GSQ-RCO-IQ2_S-abliterated-00001-of-00002.gguf",
+              "https://huggingface.co/Maxens404/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF/resolve/2a647f015bf7cce897464fccee94a54b8f059ee0/Qwen4-35B-A3B-GSQ-RCO-IQ2_S-abliterated-00001-of-00002.gguf"
+            ]
           },
           {
             "archivo": "Qwen4-35B-A3B-GSQ-RCO-IQ2_S-abliterated-00002-of-00002.gguf",
@@ -228,7 +231,10 @@
             "archivo": "Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-00001-of-00002.gguf",
             "bytes": 15537914144,
             "sha256": "8c10000e08a4c97def0fdddf0aeda3bb9c801c832eb256d56aee03c0b5e4b4f3",
-            "espejos": []
+            "espejos": [
+              "https://huggingface.co/Hilario94/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF/resolve/819f607b9a4dc4f59bdadcd1d0f3264e4bac6214/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-00001-of-00002.gguf",
+              "https://huggingface.co/Maxens404/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF/resolve/2a647f015bf7cce897464fccee94a54b8f059ee0/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-00001-of-00002.gguf"
+            ]
           },
           {
             "archivo": "Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-00002-of-00002.gguf",
@@ -643,12 +649,20 @@
       {
         "archivo": "config.json",
         "bytes": 2072,
-        "sha256": "62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f"
+        "sha256": "62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f",
+        "espejos": [
+          "https://huggingface.co/CanadaApollo6/Qwen4-35B-A3B-Dflash2/resolve/7f35bcc175de7a660f01f55d0d74a81d924c8d3d/config.json",
+          "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF/resolve/04808b9a4fb979cf9c23417b72b8725854fadd4b/dflash2/config.json"
+        ]
       },
       {
         "archivo": "model.safetensors",
         "bytes": 790326352,
-        "sha256": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d"
+        "sha256": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d",
+        "espejos": [
+          "https://huggingface.co/CanadaApollo6/Qwen4-35B-A3B-Dflash2/resolve/7f35bcc175de7a660f01f55d0d74a81d924c8d3d/model.safetensors",
+          "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF/resolve/04808b9a4fb979cf9c23417b72b8725854fadd4b/dflash2/model.safetensors"
+        ]
       }
     ]
   },
@@ -656,17 +670,25 @@
     "nombre": "Nanbeige4.3 3B",
     "cuantizaciones": [
       {
-        "repo": "hletrd/Nanbeige4.3-3B-Uncensored-GGUF",
-        "revision": "c1143656c1bd4c82f5209e5bcba4d7c9d3d6f231",
+        "repo": "barozp/Nanbeige4.3-3B-Uncensored-GGUF",
+        "revision": "94df8cf09d5d5f693c495c63ab5191dd0724bbba",
         "carpeta": "Nanbeige4.3-3B-Uncensored-GGUF",
         "sigla": "Nanbeige4.3-3B-Q4_K_M",
         "reserva": false,
         "trozos": [
           {
             "archivo": "Nanbeige4.3-3B-Uncensored-Q4_K_M.gguf",
-            "bytes": 2574808416,
-            "sha256": "897d21c879530e175e24612be6865bb6be1482ff79c1f5ae12a45797495c1267",
-            "espejos": []
+            "bytes": 2574808256,
+            "sha256": "d93feb61a851c3eea675afb17f87277c8d84891ac25c2fd90c5d74721f0464b4",
+            "tambien": [
+              {
+                "bytes": 2574808416,
+                "sha256": "897d21c879530e175e24612be6865bb6be1482ff79c1f5ae12a45797495c1267"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/OSMIA/OSM-IA-Nanbeige4.3-3B-Uncensored-GGUF/resolve/5e083e5ab7fd6b0b1e4642a011fb2e5f98687f03/Nanbeige4.3-3B-Uncensored-Q4_K_M.gguf"
+            ]
           }
         ],
         "expertos": 0,
