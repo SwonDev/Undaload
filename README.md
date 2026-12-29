@@ -136,7 +136,7 @@ Al portátil o al móvil, por la wifi. A tu hermano, que vive en Vigo, le mandas
 
 1. **[Baja `Undaload.dmg`](https://github.com/SwonDev/Undaload/releases/latest/download/Undaload.dmg)**, ábrelo y arrastra la app a Aplicaciones.
 2. **Ábrela.** macOS dirá que no se ha abierto. Pulsa **Aceptar** y no el botón azul, porque ese tira la app a la Papelera.
-3. En **Ajustes del Sistema › Privacidad y seguridad**, baja hasta «Seguridad» y pulsa **Abrir igualmente**. Te hará falta la contraseña del Mac.
+3. En **Ajustes del Sistema › Privacidad y seguridad**, baja hasta «Seguridad» y pulsa **Abrir igualmente**. macOS vuelve a preguntar: pulsa otra vez **Abrir igualmente**, no el botón azul. Te hará falta la contraseña del Mac.
 
 <div align="center">
 
@@ -144,7 +144,7 @@ Al portátil o al móvil, por la wifi. A tu hermano, que vive en Vigo, le mandas
 
 </div>
 
-<sub>Los dibujos son de macOS 27; en macOS 15 y 26 los pasos son los mismos. En macOS 13 y 14, pulsa la app con la tecla Control, elige **Abrir** y vuelve a pulsar **Abrir**.</sub>
+<sub>Los dibujos son de macOS 27, y el segundo cuadro no sale en ellos; en macOS 15 y 26 los pasos son los mismos. En macOS 13 y 14, pulsa la app con la tecla Control, elige **Abrir** y vuelve a pulsar **Abrir**.</sub>
 
 El aviso no quiere decir que Apple haya encontrado algo malo, sino que no la ha mirado: solo revisa las apps de quien paga su programa de desarrolladores, y este proyecto no lo paga. [Cómo comprobar que lo que has bajado está entero](docs/instalar.md#comprobar-lo-que-has-bajado). Solo pasa una vez: después se actualiza sola.
 

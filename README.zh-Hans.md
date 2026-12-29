@@ -138,7 +138,7 @@ Undaload 看着标题画出封面。你能猜出几个？
 
 1. **[下载 `Undaload.dmg`](https://github.com/SwonDev/Undaload/releases/latest/download/Undaload.dmg)**，打开它，把应用拖进“应用程序”。
 2. **打开应用。** macOS 会提示未能打开。点 **完成**，不要点蓝色按钮，那个会把应用移到废纸篓。
-3. 前往 **系统设置 › 隐私与安全性**，向下滚动到“安全性”，点 **仍要打开**。需要输入 Mac 的密码。
+3. 前往 **系统设置 › 隐私与安全性**，向下滚动到“安全性”，点 **仍要打开**。macOS 会再问一次：再点一次 **仍要打开**，不要点蓝色按钮。需要输入 Mac 的密码。
 
 <div align="center">
 
@@ -146,7 +146,7 @@ Undaload 看着标题画出封面。你能猜出几个？
 
 </div>
 
-<sub>图中是 macOS 27；macOS 15 和 26 的步骤相同。在 macOS 13 和 14 上，按住 Control 键点按应用，选择 **打开**，再点一次 **打开**。</sub>
+<sub>图中是 macOS 27，没有画出第二次提示；macOS 15 和 26 的步骤相同。在 macOS 13 和 14 上，按住 Control 键点按应用，选择 **打开**，再点一次 **打开**。</sub>
 
 这个警告不表示 Apple 发现了问题，只表示 Apple 没有检查过：它只检查付费加入开发者计划的应用，而本项目没有付费。[怎样确认下载的文件完好（英文）](docs/instalar.en.md#check-what-you-downloaded)。只需做一次，之后 Undaload 会自己更新。
 

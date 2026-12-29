@@ -136,7 +136,7 @@ Send a file to your laptop, phone or tablet over your own Wi-Fi. For your brothe
 
 1. **[Download `Undaload.dmg`](https://github.com/SwonDev/Undaload/releases/latest/download/Undaload.dmg)**, open it and drag the app to Applications.
 2. **Open it.** macOS will say it wasn’t opened. Click **Done**, not the blue button: that one moves the app to the Trash.
-3. In **System Settings › Privacy & Security**, scroll down to Security and click **Open Anyway**. You’ll need your Mac’s password.
+3. In **System Settings › Privacy & Security**, scroll down to Security and click **Open Anyway**. macOS asks again: click **Open Anyway** once more, not the blue button. You’ll need your Mac’s password.
 
 <div align="center">
 
@@ -144,7 +144,7 @@ Send a file to your laptop, phone or tablet over your own Wi-Fi. For your brothe
 
 </div>
 
-<sub>The drawings show macOS 27; the steps are the same on macOS 15 and 26. On macOS 13 and 14, Control-click the app, choose **Open**, then click **Open** again.</sub>
+<sub>The drawings show macOS 27, but not that second question; the steps are the same on macOS 15 and 26. On macOS 13 and 14, Control-click the app, choose **Open**, then click **Open** again.</sub>
 
 The warning doesn’t mean Apple found something bad. It means Apple hasn’t looked: it only checks apps from developers who pay for its Developer Program, and this project doesn’t. [How to check your download is intact](docs/instalar.en.md#check-what-you-downloaded). You only do this once. After that, Undaload updates itself.
 

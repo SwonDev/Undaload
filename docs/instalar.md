@@ -6,11 +6,11 @@ Hace falta un Mac con Apple Silicon (M1 o posterior) y macOS 13 o posterior. Alg
 
 1. **Descarga** `Undaload.dmg` de la [última versión](https://github.com/SwonDev/Undaload/releases/latest), ábrelo y arrastra Undaload a Aplicaciones.
 2. **Ábrela.** macOS dirá que Apple no puede comprobar si contiene software malicioso. Pulsa **Aceptar**. El botón azul no: es «Trasladar a la Papelera».
-3. **Permítela.** En **Ajustes del Sistema › Privacidad y seguridad**, baja hasta «Seguridad» y pulsa **Abrir igualmente**. El botón está ahí más o menos una hora desde que has intentado abrirla. Pide la contraseña del Mac.
+3. **Permítela.** En **Ajustes del Sistema › Privacidad y seguridad**, baja hasta «Seguridad» y pulsa **Abrir igualmente**. El botón está ahí más o menos una hora desde que has intentado abrirla. macOS vuelve a preguntar: pulsa otra vez **Abrir igualmente**, no el botón azul ni «Aceptar», que la dejan sin abrir. Después pide la contraseña del Mac.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/instalar-aceptar-oscuro.webp"><img alt="Paso 2. El aviso de macOS dice que no se ha abierto Undaload. De los dos botones, Trasladar a la Papelera no: el bueno es Aceptar" src="media/instalar-aceptar-claro.webp" width="418" align="top"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="media/instalar-abrir-oscuro.webp"><img alt="Paso 3. En Privacidad y seguridad, debajo de Seguridad, pone que se ha bloqueado Undaload. El botón es Abrir igualmente" src="media/instalar-abrir-claro.webp" width="418" align="top"></picture>
 
-Los dibujos son de macOS 27; en macOS 15 y 26 los pasos son los mismos. En macOS 13 y 14, pulsa la app con la tecla Control, elige **Abrir** y vuelve a pulsar **Abrir**.
+Los dibujos son de macOS 27, y el segundo cuadro no sale en ellos; en macOS 15 y 26 los pasos son los mismos. En macOS 13 y 14, pulsa la app con la tecla Control, elige **Abrir** y vuelve a pulsar **Abrir**.
 
 Lo que descargas se guarda en `Descargas/Undaload`. Con tu primer torrent, macOS pedirá permiso para la red local, y Undaload te dice justo antes para qué es. Preguntará además por los avisos y, si usas eD2k, por **«amuled»**: es el programa que usa Undaload para eD2k, y sin ese permiso va más lento.
 

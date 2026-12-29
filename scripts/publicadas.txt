@@ -1,1 +1,2 @@
 # Las versiones publicadas, una por línea, también las retiradas. Las apunta scripts/subir.sh: un número no se repite.
+0.66.1

@@ -6,11 +6,11 @@ You need a Mac with Apple Silicon (M1 or later) and macOS 13 or later. Some thin
 
 1. **Download** `Undaload.dmg` from the [latest version](https://github.com/SwonDev/Undaload/releases/latest), open it and drag Undaload to Applications.
 2. **Open it.** macOS will say that Apple cannot check it for malicious software. Click **Done**. Not the blue button: that one is “Move to Trash”.
-3. **Allow it.** In **System Settings › Privacy & Security**, scroll down to Security and click **Open Anyway**. The button stays there for about an hour after you try to open the app. It asks for your Mac password.
+3. **Allow it.** In **System Settings › Privacy & Security**, scroll down to Security and click **Open Anyway**. The button stays there for about an hour after you try to open the app. macOS asks again: click **Open Anyway** once more, not the blue button or “Done”, which leave it unopened. Then it asks for your Mac password.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="media/instalar-aceptar-oscuro-en.webp"><img alt="Step 2. The macOS warning says “Undaload” was not opened. Of the two buttons, not Move to Trash: click Done" src="media/instalar-aceptar-claro-en.webp" width="418" align="top"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="media/instalar-abrir-oscuro-en.webp"><img alt="Step 3. In Privacy &amp; Security, under Security, it says “Undaload” was blocked. The button is Open Anyway" src="media/instalar-abrir-claro-en.webp" width="418" align="top"></picture>
 
-The drawings show macOS 27; the steps are the same on macOS 15 and 26. On macOS 13 and 14, Control-click the app, choose **Open**, then click **Open** again.
+The drawings show macOS 27, but not that second question; the steps are the same on macOS 15 and 26. On macOS 13 and 14, Control-click the app, choose **Open**, then click **Open** again.
 
 What you download is saved in `Downloads/Undaload`. With your first torrent, macOS will ask for permission for the local network, and Undaload tells you what it's for just before. It will also ask about notifications and, if you use eD2k, about **“amuled”**: that's the program Undaload uses for eD2k, and without that permission it's slower.
 
