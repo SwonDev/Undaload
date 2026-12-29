@@ -1,0 +1,26 @@
+[package]
+name = "undaload-extensiones"
+description = "Las extensiones de la persona: qué son, qué pueden, cómo se prueban y cómo se encierran."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+undaload-idioma.workspace = true
+undaload-sistema.workspace = true
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# La huella de lo que se ha aceptado.
+sha2 = "0.11"
+# Medir lo que ocupa el proceso.
+libc = "0.2"
+
+[dev-dependencies]
+undaload-encierro.workspace = true
+
+# Con el programa de verdad, si está compilado.
+[[test]]
+name = "encerradas"
+harness = false

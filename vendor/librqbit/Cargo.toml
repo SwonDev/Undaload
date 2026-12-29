@@ -1,0 +1,109 @@
+[package]
+name = "librqbit"
+version = "9.1.0"
+authors = ["Igor Katson <igor.katson@gmail.com>"]
+edition = "2024"
+description = "rqbit torrent library, trimmed and patched for the bolttorrent seed-only client (Windows interface binding, read-only storage, seed-only gate)"
+license = "Apache-2.0"
+repository = "https://github.com/ikatson/rqbit"
+publish = false
+
+[features]
+default = ["default-tls"]
+default-tls = [
+    "sha1w/sha1-crypto-hash",
+    "librqbit-core/sha1-crypto-hash",
+]
+rust-tls = ["sha1w/sha1-ring", "librqbit-core/sha1-ring"]
+# Kept as empty features so the upstream cfg(...) attributes stay valid.
+http-api = []
+tracing-subscriber-utils = ["tokio-stream/sync"]
+storage_middleware = []
+storage_examples = ["dep:memmap2"]
+disable-upload = []
+async-bt = []
+postgres = []
+miri = []
+timed_existence = []
+_disable_disk_write_net_benchmark = []
+_disable_reconnect_test = []
+
+[dependencies]
+bencode = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-bencode", default-features = false }
+tracker_comms = { path = "../librqbit-tracker-comms", package = "librqbit-tracker-comms" }
+buffers = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-buffers" }
+librqbit-core = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", default-features = false }
+librqbit-lsd = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", default-features = false }
+clone_to_owned = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-clone-to-owned" }
+peer_binary_protocol = { path = "../librqbit-peer-protocol", package = "librqbit-peer-protocol" }
+sha1w = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-sha1-wrapper", default-features = false }
+dht = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-dht", default-features = false }
+librqbit-upnp = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae" }
+i2p_sam = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-i2p-sam" }
+
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "fs", "io-util"] }
+governor = "0.10"
+tokio-stream = "0.1"
+serde = { version = "1", features = ["rc"] }
+serde_json = "1"
+anyhow = "1"
+itertools = "0.15"
+http = "1"
+regex = "1"
+reqwest = { version = "0.13", default-features = false, features = ["json", "socks", "stream", "default-tls"] }
+urlencoding = "2"
+bitvec = "1"
+parking_lot = "0.12"
+tracing = "0.1"
+size_format = "1"
+rand = "0.10"
+futures = "0.3"
+url = { version = "2", default-features = false, features = ["serde"] }
+hex = "0.4"
+backon = "1.5"
+dashmap = "6"
+serde_with = "3"
+tokio-util = { version = "0.7", features = ["io"] }
+bytes = "1"
+rlimit = "0.11"
+memmap2 = { version = "0.9", optional = true }
+mime_guess = { version = "2", default-features = false }
+tokio-socks = "0.5"
+async-trait = "0.1"
+walkdir = "2"
+arc-swap = "1.7"
+intervaltree = "0.2"
+async-compression = { version = "0.4", features = ["tokio", "gzip"] }
+librqbit-utp = { version = "0.7", features = ["export-metrics"] }
+librqbit-dualstack-sockets = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae" }
+hyper = { version = "1", default-features = false, features = ["client", "http1"] }
+hyper-util = { version = "0.1", default-features = false, features = ["tokio"] }
+http-body-util = "0.1"
+thiserror = "2"
+# Diffie-Hellman of protocol encryption (MSE).
+num-bigint = "0.4"
+
+[target.'cfg(unix)'.dependencies]
+nix = { version = "0.30", features = ["uio"] }
+
+# Checking certificates without asking anybody past the adapter (`bound_net`).
+[target.'cfg(target_os = "macos")'.dependencies]
+rustls-native-certs = "0.8"
+tokio-rustls = { version = "0.26", default-features = false, features = ["aws-lc-rs", "tls12"] }
+# Which names are the same file for a Mac disk (`torrent_state::SameName`).
+unicode-normalization = "0.1"
+
+[target.'cfg(windows)'.dependencies]
+reqwest = { version = "0.13", default-features = false, features = ["native-tls"] }
+native-tls = "0.2"
+tokio-native-tls = "0.3"
+windows = { version = "0.62", features = ["Win32", "Win32_System", "Win32_System_IO", "Win32_System_Ioctl"] }
+
+[dev-dependencies]
+pollster = "1"
+axum = { version = "0.8", features = ["tokio", "http1"] }
+tracing-subscriber = { version = "0.3", default-features = false, features = ["fmt", "std"] }
+tempfile = "3"
+i2p_sam = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-i2p-sam", features = ["fake"] }
+rcgen = "0.13"
+tokio-rustls = { version = "0.26", default-features = false, features = ["aws-lc-rs", "tls12"] }

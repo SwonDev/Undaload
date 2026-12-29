@@ -1,0 +1,54 @@
+[package]
+name = "undaload-lectura"
+description = "Lee libros, documentos y fichas de otros formatos y los convierte en texto con estructura. Sin disco, sin red y sin código inseguro: lo llama el taller, que está encerrado."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# La coma de cada idioma. Sin dependencias.
+undaload-idioma.workspace = true
+# Lo que sale viaja del taller a la app.
+serde = { version = "1", features = ["derive"] }
+# EPUB y Office son ZIP; solo se lee, y solo lo comprimido con deflate.
+zip = { version = "9.10", default-features = false, features = ["deflate"] }
+# Codificaciones anteriores a UTF-8 y cuál es cada una; ya iban en el árbol por los torrents.
+encoding_rs = "0.8"
+chardetng = "1"
+# El mismo que usa Rune para enseñar Markdown: sin dependencias y con la profundidad acotada.
+rune-markdown = { workspace = true }
+# Hojas de Excel de antes de 2007 y XLSB: solo lee valores, sin código inseguro.
+calamine = "0.41"
+# El envoltorio de Office de antes y de los correos de Outlook. Ya viene con `calamine`.
+cfb = "0.17"
+# Bases de datos de Access. Sin código inseguro; solo se leen sus tablas.
+jetdb = "0.4"
+# Correos: MIME entero, probado con años de correo de verdad.
+mail-parser = { version = "1", features = ["full_encoding"] }
+# Lo comprimido de los libros de ayuda de Windows. Sin dependencias.
+lzxd = "0.2"
+# Libros escaneados. Solo la parte que lee.
+djvu-rs = { version = "1.0.0-rc.3", default-features = false, features = ["std"] }
+# Escenas de Blender comprimidas. Solo la parte que lee, y sin código inseguro propio.
+ruzstd = { version = "0.9", default-features = false, features = ["std"] }
+# Planos DWG desde AutoCAD 2000. Sin código inseguro; solo se usa lo que lee.
+opendwg = "0.1"
+# Dibujos de Windows, a SVG. Sin el registro de lo que hacen.
+wmf-core = { version = "0.1", default-features = false, features = ["svg"] }
+emf-core = { version = "0.4", default-features = false, features = ["svg"] }
+# PostScript y EPS, a PDF. Sin código inseguro, sin C y sin disco: sus letras van dentro. Sin lo que pinta, que ya lo hace
+# macOS con el PDF.
+stet = { version = "0.13", default-features = false, features = ["pdf-output"] }
+# SVGZ y GIMP; ya viene con `zip`.
+flate2 = "1"
+# Buscar saltos de línea en archivos de gigas; ya iba en el árbol.
+memchr = "2"
+# Escenas glTF comprimidas con Draco. Solo la parte que lee, sin código inseguro y con topes.
+draco-core = { version = "2.7", default-features = false, features = ["decoder", "edgebreaker_valence_decode", "legacy_bitstream_decode"] }
+# GeoJSON y glTF; ya iba en el árbol.
+serde_json = "1"
+
+[dev-dependencies]
+undaload-encierro.workspace = true

@@ -1,0 +1,212 @@
+/* Las tintas de «Marea» (DESIGN.md), en claro y en oscuro. */
+:root {
+  color-scheme: light dark;
+  --pagina: light-dark(#fafcfb, #0c1214);
+  --texto: light-dark(#121f22, #e9f0ef);
+  --texto-2: light-dark(#47595c, #9dabac);
+  --linea: light-dark(#d5dedc, #223034);
+  --relleno: light-dark(#0a7072, #0b7a7c);
+  --acento: light-dark(#087375, #4fd8c9);
+  --mal: light-dark(#c43138, #ff6166);
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  background: var(--pagina);
+  color: var(--texto);
+  font: 13px/1.4 system-ui;
+}
+main {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+}
+/* En la ventanita del botón no cabe arrastrar nada: se cierra al ir a por el enlace. */
+.menudo main {
+  width: 320px;
+}
+.menudo #soltar,
+.lateral #acciones {
+  display: none;
+}
+#acciones {
+  display: grid;
+  gap: 8px;
+}
+button {
+  min-height: 32px;
+  padding: 6px 12px;
+  border: 1px solid var(--linea);
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: center;
+}
+button:hover {
+  border-color: var(--acento);
+}
+button:focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 2px;
+}
+button:disabled {
+  opacity: 0.55;
+}
+.principal {
+  border-color: var(--relleno);
+  background: var(--relleno);
+  color: #fff;
+}
+.llano {
+  border-color: transparent;
+  color: var(--acento);
+}
+#soltar {
+  display: grid;
+  place-content: center;
+  min-height: 160px;
+  padding: 16px;
+  border: 1.5px dashed var(--linea);
+  border-radius: 12px;
+  text-align: center;
+}
+#soltar small {
+  color: var(--texto-2);
+}
+#soltar.encima {
+  border-color: var(--acento);
+  background: color-mix(in srgb, var(--acento) 12%, transparent);
+}
+#dice.mal {
+  color: var(--mal);
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+h1 {
+  font-size: 13px;
+  font-weight: 600;
+}
+ul {
+  max-height: 300px;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 0;
+  border-top: 1px solid var(--linea);
+}
+li span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+[hidden] {
+  display: none !important;
+}
+/* Las opciones, dentro de la página de extensiones del navegador. */
+.opciones main {
+  max-width: 560px;
+}
+.opciones form,
+.opciones fieldset {
+  display: grid;
+  gap: 12px;
+}
+.opciones fieldset {
+  min-width: 0;
+  padding: 12px 0 0;
+  border: 0;
+  border-top: 1px solid var(--linea);
+}
+.opciones fieldset:disabled {
+  opacity: 0.55;
+}
+.opciones legend {
+  float: left;
+  width: 100%;
+  padding: 0;
+  font-weight: 600;
+}
+.opciones label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 28px;
+}
+.opciones .fila {
+  justify-content: space-between;
+}
+.opciones .nota {
+  color: var(--texto-2);
+}
+.opciones input,
+.opciones select {
+  flex: none;
+  margin: 0;
+  accent-color: var(--relleno);
+  font: inherit;
+}
+.opciones input {
+  width: 18px;
+  height: 18px;
+}
+.opciones select {
+  min-height: 32px;
+  padding: 4px 8px;
+  border: 1px solid var(--linea);
+  border-radius: 8px;
+  background: var(--pagina);
+  color: inherit;
+}
+.opciones :is(input, select):focus-visible {
+  outline: 2px solid var(--acento);
+  outline-offset: 2px;
+}
+.opciones [role="switch"] {
+  width: 38px;
+  height: 22px;
+  border-radius: 11px;
+  background: var(--linea);
+  appearance: none;
+  transition: background-color 150ms;
+}
+.opciones [role="switch"]::before {
+  content: "";
+  display: block;
+  width: 18px;
+  height: 18px;
+  margin: 2px;
+  border-radius: 50%;
+  background: light-dark(#fff, #e9f0ef);
+  transition: transform 150ms;
+}
+.opciones [role="switch"]:checked {
+  background: var(--relleno);
+}
+.opciones [role="switch"]:checked::before {
+  transform: translateX(16px);
+}
+@media (prefers-reduced-motion: reduce) {
+  .opciones [role="switch"],
+  .opciones [role="switch"]::before {
+    transition: none;
+  }
+}
+@media (forced-colors: active) {
+  .opciones [role="switch"] {
+    border: 1px solid;
+  }
+}

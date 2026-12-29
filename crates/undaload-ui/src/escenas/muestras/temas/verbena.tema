@@ -1,0 +1,31 @@
+{
+  "undaload": "tema 1",
+  "nombre": "Verbena",
+  "oscura": {
+    "pagina": "#150a24",
+    "tinta": "#f6ecff",
+    "acento": "#ff7ad0",
+    "aguas": [
+      "#ffd23f",
+      "#ff5f8f",
+      "#b05cff",
+      "#27d3e6"
+    ]
+  },
+  "clara": {
+    "pagina": "#efdcfa",
+    "tinta": "#2a1040",
+    "acento": "#a3158a",
+    "aguas": [
+      "#d98a00",
+      "#d6336c",
+      "#7a35cf",
+      "#0a8aa3"
+    ]
+  },
+  "olas": 0.85,
+  "movimiento": 0.65,
+  "transparencia": 0.6,
+  "esquinas": 1.5,
+  "letra": "redonda"
+}

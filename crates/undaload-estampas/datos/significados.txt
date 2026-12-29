@@ -1,0 +1,182 @@
+# Qué quiere decir cada sujeto, para buscarlo por el significado de un título que el léxico no entiende. Con «|», los
+# que dicen lo mismo: cada obra se queda con uno.
+vampiro|murcielago|ataud 0.614: vampires and gothic horror
+zombi|mano_tumba|tumba 0.636: zombies, the living dead
+casona|puerta|arbol_seco|porton 0.609: haunted house, horror and suspense
+fantasma 0.635: ghosts and spirits
+bruja|olla 0.617: witches and witchcraft
+mago|varita|bola_cristal 0.623: wizards and magic school
+dragon|cabeza_dragon 0.621: dragons and epic fantasy
+monstruo 0.597: giant monster attacks a city
+diablo 0.616: the devil, demons and exorcism
+encapuchado|silueta_tiza|cinta_policia 0.612: serial killer thriller, assassins
+detective|lupa|sombrero 0.600: private detective solving murders
+lupa|huella_animal|detective|criatura 0.624: crime investigation, forensic mystery
+policia|esposas 0.602: police officers, cop show
+espia|maleta|gafas_sol|maletin 0.621: spies and secret agents
+caja_fuerte|billetes|diamante 0.600: bank robbery, heist
+barrotes|esposas|cadena 0.613: prison and prisoners escaping
+balanza|mazo 0.610: lawyers, courtroom trial, justice
+medico|fonendo|hospital|jeringa 0.565: doctors and nurses in a hospital
+escuela|lapiz|estudiante 0.608: high school teenagers, students
+estudiante|pila|libro 0.622: university, education and learning
+familia|casa|sofa 0.611: family sitcom, parents and children
+amigos|cerveza|sofa 0.624: a group of friends, comedy
+pareja|rosa|carta 0.621: romantic couple, love story, soap opera
+corazon|rosa|carta 0.652: love and romance
+beso|rosa|vela 0.601: erotic passion, sex
+anillo 0.637: marriage and wedding
+mascaras|telon 0.606: theatre play, tragedy and comedy
+mascara|payaso|bocadillos|mascara_madera 0.641: comedy, humor, parody
+payaso 0.609: clowns and jokers
+carpa|payaso 0.652: circus
+soldado|paracaidas|medalla 0.578: soldiers in world war
+tanque|bomba|soldado 0.625: war, battles and armies
+bandera_blanca|puno|multitud 0.618: revolution, politics and freedom
+corona|trono|rey|castillo|diadema|estandarte 0.610: royalty, monarchy, kings and queens
+trono|estandarte 0.639: power struggle for the throne
+caballero|espada|castillo|escudo 0.595: medieval knights
+espada|escudo|espadas 0.632: sword fighting adventure
+romano 0.659: ancient Rome
+templo|esfinge|estatua 0.615: ancient Greece, mythology and philosophy
+piramide|esfinge|faraon 0.665: ancient Egypt
+samurai|katana 0.600: samurai and feudal Japan
+ninja 0.659: ninjas
+torii|pagoda|abanico 0.610: Japan and Japanese traditions
+pagoda|dragon|cabeza_dragon 0.612: China and martial arts
+bulbo 0.594: Russia, India, onion domes and palaces
+eiffel 0.628: Paris, France
+campanario 0.641: London, England
+rascacielos 0.594: New York, skyscrapers
+ciudad|rascacielos|faro_calle|semaforo 0.628: big city life
+vaquero|sombrero|revolver|balas 0.631: western, cowboys, outlaws
+revolver|sombrero|mira|balas 0.598: gunfights, gangsters with guns
+pirata_barco|cofre|bandera_pirata|pirata|galeon 0.624: pirates and ships
+barco|ancla|timon 0.621: sailing and sea voyages
+crucero 0.603: ocean liner, warship
+submarino|pulpo|buzo 0.614: submarine and deep sea
+isla_palmera 0.600: beach, tropical island, summer
+ola|surfista|ballena 0.600: the ocean and surfing
+nave|cohete|astronauta|carguero 0.610: spaceship crew, space opera
+planeta|galaxia|cohete|planetas 0.627: outer space, planets, science fiction
+astronauta|cohete|luna 0.601: astronauts and space missions
+alien|ovni 0.611: extraterrestrial aliens
+robot|engranaje|cerebro|robot_alto 0.589: robots, androids and artificial intelligence
+reloj 0.636: time travel
+arena_reloj|reloj 0.635: the passage of time, life and death
+atomo 0.630: physics, nuclear energy, science
+matraz|microscopio 0.622: chemistry, laboratory experiments
+adn 0.618: genetics, evolution, mutants
+cerebro|laberinto|espejo 0.603: mind, psychology and memory
+cama|luna_creciente|nube 0.629: dreams and sleep
+ojo|camara|satelite 0.624: surveillance, vision, watching
+volador|heroe|escudo|capa 0.587: superheroes with powers
+puno|luchador|guante 0.615: fighting tournament, brawls
+boxeador 0.651: boxing
+bolido|volante|bandera 0.595: racing cars
+coche|volante|semaforo 0.629: cars and driving
+moto 0.637: motorcycles
+tren 0.617: trains and railways
+avion|avioneta|maleta 0.611: airplanes and aviation
+carretera|coche|maleta 0.633: road trip, journey on the road
+montana|escalador 0.629: mountains and climbing
+bosque|arbol|ciervo 0.623: forest, nature, fairy tale woods
+cabana|aldea|molino 0.616: rural life, village in the countryside
+huerto|molino|gallo 0.622: farming and agriculture
+desierto 0.656: desert
+volcan|tornado|meteoro|veleta 0.629: volcano, disaster
+copo 0.635: snow, winter, ice
+fuego 0.679: fire
+rayo 0.637: thunder, storm, lightning, power
+arbol 0.632: trees, roots, life
+flor|mariposa 0.628: flowers, spring
+rosa|pluma|carta|tintero 0.599: roses, poetry of love
+perro 0.651: dogs
+gato 0.648: cats
+caballo 0.647: horses
+lobo 0.652: wolves
+leon|elefante 0.599: lions, savannah animals
+mono 0.591: monkeys and apes, jungle
+oso 0.649: bears
+conejo|madriguera 0.641: rabbits
+raton 0.619: mice and rats
+paloma 0.624: birds, flight, peace
+pez|tortuga|cangrejo 0.624: fish, under the sea
+huella_animal|criatura 0.595: animals, pets, creatures to collect
+dinosaurio 0.626: dinosaurs
+cocinero|olla|cubiertos|pizza 0.621: cooking, chefs, restaurants
+copa|brindis 0.609: wine, party, glamour
+taza|reloj|maquina_escribir 0.601: office life, coffee shop
+billetes|monedas|caja_fuerte 0.623: money, wealth, business
+grafica 0.624: economy, finance, capitalism
+naipes 0.635: gambling, casino, cards
+ajedrez|reina_ajedrez 0.638: chess, strategy
+dados 0.636: board games, chance
+balon 0.654: football, soccer
+baloncesto 0.641: basketball
+trofeo|medalla|silbato 0.626: sports competition, champions
+pesas 0.598: gym and fitness
+pergamino|pluma|libro|vela|tablilla|tintero 0.638: ancient chronicles, history, legends
+iglesia|cruz|vela|campana 0.626: Christianity, gospel, church, holy scripture
+buda 0.606: Buddhism, Hinduism, meditation, eastern wisdom
+angel 0.624: angels and heaven
+pensador|libro 0.622: philosophy, ethics, reason
+caminante|brujula|arbol_seco 0.621: solitary wanderer, survival, exile
+nino|cometa_papel|oso 0.635: childhood, children's cartoon
+nina|globo|vestido 0.627: young girl, girl's adventures
+bebe 0.601: babies and toddlers
+mujer 0.607: women's lives, feminism
+hombre 0.643: portrait of a man
+multitud 0.636: society, people, masses
+muneco|marioneta|oso 0.605: dolls and toys
+varita 0.589: magical girls, magic wand, fairies
+bailarina|zapato 0.617: dance, ballet
+paleta|caballete|pincel 0.628: painting, art, artist
+compas|puente 0.614: architecture, geometry, mathematics
+cubo|piezas|ladrillo|esfera_malla 0.600: building blocks, 3D modelling
+mazmorra|pocion|antorcha|cofre 0.604: dungeon crawler role playing game
+engranajes|engranaje|llave_inglesa 0.625: machines, engineering, steampunk
+fabrica|martillo 0.608: factory workers, industry
+minero|pala 0.659: mining
+globo 0.589: hot air balloon, whimsical adventure
+brujula|mapa|globo_terraqueo 0.622: exploration, expedition, treasure hunt
+cofre|mapa|llave 0.651: hidden treasure
+llave|candado|puerta|porton 0.644: secrets, locked door
+puerta|porton 0.634: a mysterious door to another world
+laberinto|escalera|puerta|porton 0.617: labyrinth, being trapped, absurd bureaucracy
+espejo 0.596: identity, reflection, narcissism
+calavera|parca|vela|calavera_lado 0.665: death
+tumba|ataud|arbol_seco 0.619: funeral, grief, graveyard
+cruz_medica|jeringa|pastilla 0.625: illness, plague, health
+pastilla 0.603: drugs and addiction
+botella|cerveza|martini 0.649: alcohol, drunkenness
+corazon_roto 0.611: heartbreak, divorce, sadness
+luna|luna_creciente|buho 0.636: the moon, night
+sol 0.636: the sun, morning light
+paraguas|gota|nube 0.636: rain, melancholy
+ordenador|programa 0.623: computers, software and programming
+candado|escudo 0.622: security, encryption, privacy
+mando|recreativa|portatil 0.667: video games
+camara|objetivo|foto 0.627: photography and pictures
+bocadillos|libro 0.618: languages, conversation, communication
+globo_terraqueo|arbol|iceberg 0.604: climate change, planet Earth, environment
+periodico|microfono 0.642: news, journalism, current affairs
+guitarra|bateria|altavoz 0.600: rock and metal music
+piano|violin|partitura|atril 0.612: classical music, symphony
+auriculares|disco|altavoz 0.585: electronic dance music, remix
+maleta|avion|mapa 0.616: travel and tourism
+telescopio|galaxia|cometa 0.607: astronomy, stars and the universe
+mariposa|abeja|hormiga 0.619: insects, metamorphosis
+serpiente|arana 0.608: snakes, venom and spiders
+ballena|delfin|tortuga 0.612: whales, dolphins, sea life
+noria|globo 0.621: theme park, fairground
+arbol_navidad|regalo|copo 0.680: Christmas
+calabaza|vela 0.691: Halloween
+castillo|torre 0.628: castle and fortress
+pila|pluma|maquina_escribir|tintero 0.646: literature, novels, poetry, writers
+bombilla|engranaje 0.627: ideas, inventions, creativity
+prisma|bombilla 0.626: light, optics, colors
+manzana|naranja|pan 0.603: food, nutrition, diet
+silla_ruedas|cruz_medica 0.603: disability and care
+telefono|carta 0.608: a phone call, a message from someone
+martillo|llave_inglesa|casa 0.607: home repair, tools, do it yourself

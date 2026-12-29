@@ -1,0 +1,11 @@
+nombre: Gente
+clase: columna
+lee: descargas
+hace: nada
+red: nada
+para: 1
+---
+function haz(e) {
+  const n = e.fila.pares;
+  return { columna: { valor: n == null ? "" : n, formato: "numero" } };
+}

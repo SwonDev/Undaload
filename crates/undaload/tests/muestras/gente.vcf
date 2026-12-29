@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Zoé Pérez
+TEL:600 000 000
+EMAIL:zoe@ejemplo.invalid
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+FN:Ana Ríos
+EMAIL:ana@ejemplo.invalid
+END:VCARD

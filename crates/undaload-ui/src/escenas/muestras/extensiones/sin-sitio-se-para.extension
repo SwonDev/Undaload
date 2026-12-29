@@ -1,0 +1,16 @@
+nombre: Sin sitio, se para
+clase: regla
+lee: descargas, disco
+hace: pausar, avisar
+red: nada
+para: 1
+---
+function haz(e) {
+  if (e.disco.libre >= 50e9) return { ordenes: [] };
+  const bajando = e.descargas.filter((d) => d.estado === "bajando");
+  if (bajando.length === 0) return { ordenes: [] };
+  return { ordenes: [
+    ...bajando.map((d) => ({ que: "pausar", fila: d.id })),
+    { que: "avisar", valor: `Quedan ${tamano(e.disco.libre)} libres. He parado ${bajando.length} ${bajando.length === 1 ? "descarga" : "descargas"}.` },
+  ] };
+}

@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<srw:searchRetrieveResponse xmlns:ns6="http://gallica.bnf.fr/namespaces/gallica/" xmlns:diag="http://www.loc.gov/zing/srw/diagnostic/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:srw="http://www.loc.gov/zing/srw/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <srw:version>1.2</srw:version>
+    <srw:echoedSearchRetrieveRequest>
+        <srw:query>gallica all "cambio climático"</srw:query>
+        <srw:version>1.2</srw:version>
+    </srw:echoedSearchRetrieveRequest>
+    <srw:numberOfRecords>112</srw:numberOfRecords>
+    <srw:extraResponseData>
+        <numberOfRecordsDecollapser>457</numberOfRecordsDecollapser>
+    </srw:extraResponseData>
+    <srw:records>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:creator>Mouvement ATD Quart Monde. Auteur du texte</dc:creator>
+                    <dc:date>1983</dc:date>
+                    <dc:description>Périodicité : Mensuel ; Trois fois par an</dc:description>
+                    <dc:identifier>https://gallica.bnf.fr/ark:/12148/cb45797162r/date</dc:identifier>
+                    <dc:identifier>NUMP-19985</dc:identifier>
+                    <dc:identifier>ISSN 30001226</dc:identifier>
+                    <dc:language>fre</dc:language>
+                    <dc:language>spa</dc:language>
+                    <dc:language>eng</dc:language>
+                    <dc:language>por</dc:language>
+                    <dc:language>ara</dc:language>
+                    <dc:publisher>Mouvement international ATD Quart Monde (Cergy-Pontoise)</dc:publisher>
+                    <dc:relation>Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb45797162r</dc:relation>
+                    <dc:relation>A pour reproduction : La Lettre aux amis du monde (Reproduction numérique) = ISSN 3000-1188 (https://gallica.bnf.fr/ark:/12148/cb45797162r/date)</dc:relation>
+                    <dc:source>ATD Quart Monde - Centre Joseph Wresinki - Mémoire et Recherche, 2019-186339</dc:source>
+                    <dc:title>La Lettre aux amis du monde / Mouvement international ATD Quart Monde</dc:title>
+                    <dc:title>Carta a nuestros amigos en el mundo / Movimiento internacional ATD Quarto Mundo</dc:title>
+                    <dc:title>Letter to friends around the world / International Movement ATD Fourth World</dc:title>
+                    <dc:type>text</dc:type>
+                    <dc:type>texte</dc:type>
+                    <dc:type>publication en série imprimée</dc:type>
+                    <dc:type>printed serial</dc:type>
+                </oai_dc:dc>
+            </srw:recordData>
+            <srw:recordIdentifier>ark</srw:recordIdentifier>
+            <srw:recordPosition>0</srw:recordPosition>
+            <srw:extraRecordData>
+                <epubFile></epubFile>
+                <firstIndexationDate>2019/11/04</firstIndexationDate>
+                <highres>https://gallica.bnf.fr/ark:/12148/bpt6k5320877k.highres</highres>
+                <infoSupModifiable></infoSupModifiable>
+                <link>https://gallica.bnf.fr/ark:/12148/cb45797162r/date</link>
+                <lowres>https://gallica.bnf.fr/ark:/12148/bpt6k5320877k.lowres</lowres>
+                <medres>https://gallica.bnf.fr/ark:/12148/bpt6k5320877k.medres</medres>
+                <nqamoyen>85.63</nqamoyen>
+                <provenance>Gallica</provenance>
+                <thumbnail>https://gallica.bnf.fr/ark:/12148/bpt6k5320877k.thumbnail</thumbnail>
+                <typedoc>periodiques</typedoc>
+                <uri>bpt6k5320877k</uri>
+            </srw:extraRecordData>
+        </srw:record>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:date>1926-1951</dc:date>
+                    <dc:description>Variante(s) de titre : L'Ouvrier italien</dc:description>
+                    <dc:description>Etat de collection : févr. 1937-juil. 1938 [XII-XIII, n. s. n° 26-57], 17 juin 1948-15 avr. 1951 [I-IV, n° 8] ; inc.</dc:description>
+                    <dc:identifier>https://gallica.bnf.fr/ark:/12148/cb32829175s/date</dc:identifier>
+                    <dc:identifier>NUMP-17404</dc:identifier>
+                    <dc:identifier>ISSN 26085755</dc:identifier>
+                    <dc:language>ita</dc:language>
+                    <dc:publisher>[s.n.] (Paris)</dc:publisher>
+                    <dc:relation>Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb32829175s</dc:relation>
+                    <dc:relation>A pour reproduction : L'Operaio italiano (Reproduction numérique) = ISSN 2592-7868 (https://gallica.bnf.fr/ark:/12148/cb32829175s/date)</dc:relation>
+                    <dc:source>Bibliothèque nationale de France, département Droit, économie, politique, GR FOL-JO-3085</dc:source>
+                    <dc:title>L'Operaio italiano : quindicinale sindacale dei lavoratori italiani emigrati : edito della Confederazione Generale del Lavore Francese in accordo con la Confederazione Generale del Lavore Italiana</dc:title>
+                    <dc:title>L'Ouvrier italien</dc:title>
+                    <dc:type>text</dc:type>
+                    <dc:type>texte</dc:type>
+                    <dc:type>publication en série imprimée</dc:type>
+                    <dc:type>printed serial</dc:type>
+                </oai_dc:dc>
+            </srw:recordData>
+            <srw:recordIdentifier>ark</srw:recordIdentifier>
+            <srw:recordPosition>1</srw:recordPosition>
+            <srw:extraRecordData>
+                <epubFile></epubFile>
+                <firstIndexationDate>2020/08/23</firstIndexationDate>
+                <highres>https://gallica.bnf.fr/ark:/12148/bpt6k4566380k.highres</highres>
+                <infoSupModifiable></infoSupModifiable>
+                <link>https://gallica.bnf.fr/ark:/12148/cb32829175s/date</link>
+                <lowres>https://gallica.bnf.fr/ark:/12148/bpt6k4566380k.lowres</lowres>
+                <medres>https://gallica.bnf.fr/ark:/12148/bpt6k4566380k.medres</medres>
+                <nqamoyen>87.73</nqamoyen>
+                <provenance>Gallica</provenance>
+                <thumbnail>https://gallica.bnf.fr/ark:/12148/bpt6k4566380k.thumbnail</thumbnail>
+                <typedoc>periodiques</typedoc>
+                <uri>bpt6k4566380k</uri>
+            </srw:extraRecordData>
+        </srw:record>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:date>1898</dc:date>
+                    <dc:identifier>https://gallica.bnf.fr/ark:/12148/cb328554878/date</dc:identifier>
+                    <dc:identifier>NUMP-21021</dc:identifier>
+                    <dc:language>spa</dc:language>
+                    <dc:publisher>[s.n.?] (Madrid)</dc:publisher>
+                    <dc:relation>Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb328554878</dc:relation>
+                    <dc:source>Bibliothèque nationale de France, département Droit, économie, politique, JO-63064</dc:source>
+                    <dc:title>Revista de economía y hacienda...</dc:title>
+                    <dc:type>text</dc:type>
+                    <dc:type>texte</dc:type>
+                    <dc:type>publication en série imprimée</dc:type>
+                    <dc:type>printed serial</dc:type>
+                </oai_dc:dc>
+            </srw:recordData>
+            <srw:recordIdentifier>ark</srw:recordIdentifier>
+            <srw:recordPosition>2</srw:recordPosition>
+            <srw:extraRecordData>
+                <epubFile></epubFile>
+                <firstIndexationDate>2020/06/01</firstIndexationDate>
+                <highres>https://gallica.bnf.fr/ark:/12148/bpt6k9525656k.highres</highres>
+                <infoSupModifiable></infoSupModifiable>
+                <link>https://gallica.bnf.fr/ark:/12148/cb328554878/date</link>
+                <lowres>https://gallica.bnf.fr/ark:/12148/bpt6k9525656k.lowres</lowres>
+                <medres>https://gallica.bnf.fr/ark:/12148/bpt6k9525656k.medres</medres>
+                <nqamoyen>83.72</nqamoyen>
+                <provenance>Gallica</provenance>
+                <thumbnail>https://gallica.bnf.fr/ark:/12148/bpt6k9525656k.thumbnail</thumbnail>
+                <typedoc>periodiques</typedoc>
+                <uri>bpt6k9525656k</uri>
+            </srw:extraRecordData>
+        </srw:record>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:date>1895-1926</dc:date>
+                    <dc:description>Variante(s) de titre : Le Courrier franco-italien</dc:description>
+                    <dc:description>Périodicité : Hebdomadaire</dc:description>
+                    <dc:description>Appartient à l’ensemble documentaire : BIPFPIG00</dc:description>
+                    <dc:description>Appartient à l’ensemble documentaire : BIPFPIG13</dc:description>
+                    <dc:description>Appartient à l’ensemble documentaire : PACA1</dc:description>
+                    <dc:identifier>https://gallica.bnf.fr/ark:/12148/cb328337756/date</dc:identifier>
+                    <dc:identifier>NUMP-15777</dc:identifier>
+                    <dc:identifier>ISSN 21336385</dc:identifier>
+                    <dc:language>ita</dc:language>
+                    <dc:language>fre</dc:language>
+                    <dc:publisher>[s.n.] (Marsiglia)</dc:publisher>
+                    <dc:relation>Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb328337756</dc:relation>
+                    <dc:relation>A pour reproduction : La Patria italiana (Reproduction numérique) = ISSN 2534-0352 (https://gallica.bnf.fr/ark:/12148/cb328337756/date)</dc:relation>
+                    <dc:relation>Première de couverture : 212140</dc:relation>
+                    <dc:source>Bibliothèque nationale de France, département Droit, économie, politique, JO-87299</dc:source>
+                    <dc:title>La Patria italiana : giornale settimanale, finanziario, politico e letterario... ["puis" pour l'entente franco-italienne, organe hebdomadaire des Italiens de la France méridionale, le plus ancien des journaux italiens en France]</dc:title>
+                    <dc:type>text</dc:type>
+                    <dc:type>texte</dc:type>
+                    <dc:type>publication en série imprimée</dc:type>
+                    <dc:type>printed serial</dc:type>
+                </oai_dc:dc>
+            </srw:recordData>
+            <srw:recordIdentifier>ark</srw:recordIdentifier>
+            <srw:recordPosition>3</srw:recordPosition>
+            <srw:extraRecordData>
+                <epubFile></epubFile>
+                <firstIndexationDate>2016/05/16</firstIndexationDate>
+                <highres>https://gallica.bnf.fr/ark:/12148/bpt6k6817141v.highres</highres>
+                <infoSupModifiable></infoSupModifiable>
+                <link>https://gallica.bnf.fr/ark:/12148/cb328337756/date</link>
+                <lowres>https://gallica.bnf.fr/ark:/12148/bpt6k6817141v.lowres</lowres>
+                <medres>https://gallica.bnf.fr/ark:/12148/bpt6k6817141v.medres</medres>
+                <nqamoyen>85.65</nqamoyen>
+                <provenance>Gallica</provenance>
+                <thumbnail>https://gallica.bnf.fr/ark:/12148/bpt6k6817141v.thumbnail</thumbnail>
+                <typedoc>periodiques</typedoc>
+                <uri>bpt6k6817141v</uri>
+            </srw:extraRecordData>
+        </srw:record>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:date>19??</dc:date>
+                    <dc:description>Etat de collection : 1928. 1932 (n° 2, 4). 1934. 1937 inc.</dc:description>
+                    <dc:identifier>https://gallica.bnf.fr/ark:/12148/cb32703397m/date</dc:identifier>
+                    <dc:identifier>NUMP-14854</dc:identifier>
+                    <dc:language>ita</dc:language>
+                    <dc:publisher>[s.n.?] (Milano)</dc:publisher>
+                    <dc:relation>Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb32703397m</dc:relation>
+                    <dc:source>Bibliothèque nationale de France, département Droit, économie, politique, FOL-JO-2759</dc:source>
+                    <dc:title>L'Assistenza sociale nell' industria. Rivista bimenstriale della confederazione fascista degli industriali</dc:title>
+                    <dc:type>text</dc:type>
+                    <dc:type>texte</dc:type>
+                    <dc:type>publication en série imprimée</dc:type>
+                    <dc:type>printed serial</dc:type>
+                </oai_dc:dc>
+            </srw:recordData>
+            <srw:recordIdentifier>ark</srw:recordIdentifier>
+            <srw:recordPosition>4</srw:recordPosition>
+            <srw:extraRecordData>
+                <epubFile></epubFile>
+                <firstIndexationDate>2015/08/10</firstIndexationDate>
+                <highres>https://gallica.bnf.fr/ark:/12148/bpt6k946241t.highres</highres>
+                <infoSupModifiable></infoSupModifiable>
+                <link>https://gallica.bnf.fr/ark:/12148/cb32703397m/date</link>
+                <lowres>https://gallica.bnf.fr/ark:/12148/bpt6k946241t.lowres</lowres>
+                <medres>https://gallica.bnf.fr/ark:/12148/bpt6k946241t.medres</medres>
+                <nqamoyen>88.79</nqamoyen>
+                <provenance>Gallica</provenance>
+                <thumbnail>https://gallica.bnf.fr/ark:/12148/bpt6k946241t.thumbnail</thumbnail>
+                <typedoc>periodiques</typedoc>
+                <uri>bpt6k946241t</uri>
+            </srw:extraRecordData>
+        </srw:record>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:creator>Société d'histoire naturelle (Toulouse). Auteur du texte</dc:creator>
+                    <dc:date>1866</dc:date>
+                    <dc:description>Variante(s) de titre : Bulletin de la Société d'histoire naturelle et des sciences biologiques et énergetiques de Toulouse</dc:description>
+                    <dc:description>Variante(s) de titre : Bulletin trimestriel de la Société d'histoire naturelle et des sciences biologiques et énergétiques de Toulouse</dc:description>
+                    <dc:description>Variante(s) de titre : Bulletin trimestriel - Société d'histoire naturelle et des sciences biologiques et énergétiques de Toulouse</dc:description>
+                    <dc:description>Appartient à l’ensemble documentaire : MidiPyren1</dc:description>
+                    <dc:description>Appartient à l’ensemble documentaire : RsAlis000</dc:description>
+                    <dc:description>Appartient à l’ensemble documentaire : RsAlis013</dc:description>
+                    <dc:description>Appartient à l’ensemble documentaire : RsAlis032</dc:description>
+                    <dc:description>Avec mode texte</dc:description>
+                    <dc:format>Nombre total de vues : 46447</dc:format>
+                    <dc:identifier>https://gallica.bnf.fr/ark:/12148/cb34378174n/date</dc:identifier>
+                    <dc:identifier>NUMP-12510</dc:identifier>
+                    <dc:identifier>ISSN 07584113</dc:identifier>
+                    <dc:language>fre</dc:language>
+                    <dc:publisher>[s.n.] (Toulouse)</dc:publisher>
+                    <dc:relation>Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb34378174n</dc:relation>
+                    <dc:relation>A pour reproduction : Bulletin de la Société d'histoire naturelle de Toulouse (Reproduction numérique) = ISSN 2390-3740 (https://gallica.bnf.fr/ark:/12148/cb34378174n/date)</dc:relation>
+                    <dc:source> Bibliothèques de l'Université Paul Sabatier / Toulouse, 2013-296172</dc:source>
+                    <dc:title>Bulletin de la Société d'histoire naturelle de Toulouse</dc:title>
+                    <dc:type>text</dc:type>
+                    <dc:type>texte</dc:type>
+                    <dc:type>publication en série imprimée</dc:type>
+                    <dc:type>printed serial</dc:type>
+                </oai_dc:dc>
+            </srw:recordData>
+            <srw:recordIdentifier>ark</srw:recordIdentifier>
+            <srw:recordPosition>5</srw:recordPosition>
+            <srw:extraRecordData>
+                <epubFile></epubFile>
+                <firstIndexationDate>2023/12/04</firstIndexationDate>
+                <highres>https://gallica.bnf.fr/ark:/12148/bd6t5348650b.highres</highres>
+                <infoSupModifiable></infoSupModifiable>
+                <link>https://gallica.bnf.fr/ark:/12148/cb34378174n/date</link>
+                <lowres>https://gallica.bnf.fr/ark:/12148/bd6t5348650b.lowres</lowres>
+                <medres>https://gallica.bnf.fr/ark:/12148/bd6t5348650b.medres</medres>
+                <nqamoyen>87.78</nqamoyen>
+                <provenance>Gallica</provenance>
+                <thumbnail>https://gallica.bnf.fr/ark:/12148/bd6t5348650b.thumbnail</thumbnail>
+                <typedoc>periodiques</typedoc>
+                <uri>bd6t5348650b</uri>
+            </srw:extraRecordData>
+        </srw:record>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:date>1871-1895</dc:date>
+                    <dc:description>Périodicité : Quotidien</dc:description>
+                    <dc:description>Appartient à l’ensemble documentaire : BIPFPIG00</dc:description>
+                    <dc:description>Appartient à l’ensemble documentaire : BIPFPIG06</dc:description>
+                    <dc:identifier>https://gallica.bnf.fr/ark:/12148/cb328349870/date</dc:identifier>
+                    <dc:identifier>NUMP-20442</dc:identifier>
+                    <dc:identifier>ISSN 20168675</dc:identifier>
+                    <dc:language>ita</dc:language>
+                    <dc:publisher>[s.n.] (Nizza)</dc:publisher>
+                    <dc:relation>Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb328349870</dc:relation>
+                    <dc:relation>A pour reproduction : Il Pensiero di Nizza (Reproduction numérique) = ISSN 2711-7103 (https://gallica.bnf.fr/ark:/12148/cb328349870/date)</dc:relation>
+                    <dc:relation>A pour reproduction : Il Pensiero di Nizza (Reproduction numérique) = ISSN 2711-7103 (https://recherche.archives.nicecotedazur.org/document/FRAC006088_000000116#tt1-6) ("Il Diritto di Nizza")</dc:relation>
+                    <dc:relation>A pour reproduction : Il Pensiero di Nizza (Reproduction numérique) = ISSN 2711-7103 (http://bibliotecadigitale.regione.liguria.it/ark:/64639/TO00190820)</dc:relation>
+                    <dc:relation>Première de couverture : 433412</dc:relation>
+                    <dc:source>Bibliothèque nationale de France, département Droit, économie, politique, JO-5686</dc:source>
+                    <dc:title>Il Pensiero di Nizza : giornale politico, scientifico e letterario</dc:title>
+                    <dc:type>text</dc:type>
+                    <dc:type>texte</dc:type>
+                    <dc:type>publication en série imprimée</dc:type>
+                    <dc:type>printed serial</dc:type>
+                </oai_dc:dc>
+            </srw:recordData>
+            <srw:recordIdentifier>ark</srw:recordIdentifier>
+            <srw:recordPosition>6</srw:recordPosition>
+            <srw:extraRecordData>
+                <epubFile></epubFile>
+                <firstIndexationDate>2020/04/12</firstIndexationDate>
+                <highres>https://gallica.bnf.fr/ark:/12148/bpt6k8360519t.highres</highres>
+                <infoSupModifiable></infoSupModifiable>
+                <link>https://gallica.bnf.fr/ark:/12148/cb328349870/date</link>
+                <lowres>https://gallica.bnf.fr/ark:/12148/bpt6k8360519t.lowres</lowres>
+                <medres>https://gallica.bnf.fr/ark:/12148/bpt6k8360519t.medres</medres>
+                <nqamoyen>81.91</nqamoyen>
+                <provenance>Gallica</provenance>
+                <thumbnail>https://gallica.bnf.fr/ark:/12148/bpt6k8360519t.thumbnail</thumbnail>
+                <typedoc>periodiques</typedoc>
+                <uri>bpt6k8360519t</uri>
+            </srw:extraRecordData>
+        </srw:record>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:date>1923-1924</dc:date>
+                    <dc:identifier>https://gallica.bnf.fr/ark:/12148/cb327943266/date</dc:identifier>
+                    <dc:identifier>ISSN 26775778</dc:identifier>
+                    <dc:language>fre</dc:language>
+                    <dc:language>ita</dc:language>
+                    <dc:publisher>[s.n.] (Paris)</dc:publisher>
+                    <dc:relation>Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb327943266</dc:relation>
+                    <dc:source>Bibliothèque nationale de France, département Droit, économie, politique, JO-25395</dc:source>
+                    <dc:title>L'Italie nouvelle (Paris)</dc:title>
+                    <dc:title>L'Italie nouvelle : journal hebdomadaire, politique, littéraire et artistique / directeur Nicola Bonservizi</dc:title>
+                    <dc:type>text</dc:type>
+                    <dc:type>texte</dc:type>
+                    <dc:type>publication en série imprimée</dc:type>
+                    <dc:type>printed serial</dc:type>
+                </oai_dc:dc>
+            </srw:recordData>
+            <srw:recordIdentifier>ark</srw:recordIdentifier>
+            <srw:recordPosition>7</srw:recordPosition>
+            <srw:extraRecordData>
+                <epubFile></epubFile>
+                <firstIndexationDate>2019/03/19</firstIndexationDate>
+                <highres>https://gallica.bnf.fr/ark:/12148/bpt6k2381011d.highres</highres>
+                <infoSupModifiable></infoSupModifiable>
+                <link>https://gallica.bnf.fr/ark:/12148/cb327943266/date</link>
+                <lowres>https://gallica.bnf.fr/ark:/12148/bpt6k2381011d.lowres</lowres>
+                <medres>https://gallica.bnf.fr/ark:/12148/bpt6k2381011d.medres</medres>
+                <nqamoyen>83.9</nqamoyen>
+                <provenance>Gallica</provenance>
+                <thumbnail>https://gallica.bnf.fr/ark:/12148/bpt6k2381011d.thumbnail</thumbnail>
+                <typedoc>periodiques</typedoc>
+                <uri>bpt6k2381011d</uri>
+            </srw:extraRecordData>
+        </srw:record>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:contributor>Hénaff, Robert. Éditeur scientifique</dc:contributor>
+                    <dc:contributor>Feutry, Michel. Éditeur scientifique</dc:contributor>
+                    <dc:date>1990</dc:date>
+                    <dc:description>INRAE - Licence Ouverte Etalab</dc:description>
+                    <dc:description>Appartient à l’ensemble documentaire : Inr000</dc:description>
+                    <dc:description>Avec mode texte</dc:description>
+                    <dc:description>Dictionnaires</dc:description>
+                    <dc:format>1 vol. (1296 p.)</dc:format>
+                    <dc:format>Nombre total de vues : 1293</dc:format>
+                    <dc:identifier>https://gallica.bnf.fr/ark:/12148/bpt6k1098254c</dc:identifier>
+                    <dc:identifier>NUMM-1098254</dc:identifier>
+                    <dc:language>fre</dc:language>
+                    <dc:publisher>Cemagref Editions (Antony)</dc:publisher>
+                    <dc:relation>Notice d'ensemble : http://catalogue.bnf.fr/ark:/12148/cb45956032t</dc:relation>
+                    <dc:relation>Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb45956032t</dc:relation>
+                    <dc:rights>domaine public</dc:rights>
+                    <dc:rights>public domain</dc:rights>
+                    <dc:source>INRAE, PUB00002981</dc:source>
+                    <dc:subject>Machines agricoles</dc:subject>
+                    <dc:title>Dictionnaire technique machinisme et équipements agricoles : vol. 8 français - english - deutsch- español - italiano - português. Volume 8 / Robert Hénaff ; Michel Feutry</dc:title>
+                    <dc:type>text</dc:type>
+                    <dc:type>monographie imprimée</dc:type>
+                    <dc:type>printed monograph</dc:type>
+                </oai_dc:dc>
+            </srw:recordData>
+            <srw:recordIdentifier>ark</srw:recordIdentifier>
+            <srw:recordPosition>8</srw:recordPosition>
+            <srw:extraRecordData>
+                <epubFile></epubFile>
+                <firstIndexationDate>2023/02/12</firstIndexationDate>
+                <highres>https://gallica.bnf.fr/ark:/12148/bpt6k1098254c.highres</highres>
+                <infoSupModifiable></infoSupModifiable>
+                <link>https://gallica.bnf.fr/ark:/12148/bpt6k1098254c</link>
+                <lowres>https://gallica.bnf.fr/ark:/12148/bpt6k1098254c.lowres</lowres>
+                <medres>https://gallica.bnf.fr/ark:/12148/bpt6k1098254c.medres</medres>
+                <nqamoyen>98.51</nqamoyen>
+                <provenance>Gallica</provenance>
+                <thumbnail>https://gallica.bnf.fr/ark:/12148/bpt6k1098254c.thumbnail</thumbnail>
+                <typedoc>monographies</typedoc>
+                <uri>bpt6k1098254c</uri>
+            </srw:extraRecordData>
+        </srw:record>
+        <srw:record>
+            <srw:recordSchema>http://www.openarchives.org/OAI/2.0/OAIdc.xsd</srw:recordSchema>
+            <srw:recordPacking>xml</srw:recordPacking>
+            <srw:recordData>
+                <oai_dc:dc>
+                    <dc:date>1900-1936</dc:date>
+                    <dc:description>Variante(s) de titre : Il Risveglio italiano : periodico settimanale : organo delle colonie italiane in Francia</dc:description>
+                    <dc:description>Etat de collection : Jusqu'à : août 1901 (n° 65), 1907-1908, 1910-1932, 1934, inc.</dc:description>
+                    <dc:identifier>https://gallica.bnf.fr/ark:/12148/cb32862077b/date</dc:identifier>
+                    <dc:identifier>ISSN 2650636X</dc:identifier>
+                    <dc:language>ita</dc:language>
+                    <dc:publisher> (Paris)</dc:publisher>
+                    <dc:relation>Notice du catalogue : http://catalogue.bnf.fr/ark:/12148/cb32862077b</dc:relation>
+                    <dc:source>Bibliothèque nationale de France, département Droit, économie, politique, JO-15043</dc:source>
+                    <dc:title>Il Risveglio italiano (Paris)</dc:title>
+                    <dc:title>Il Risveglio italiano : periodico settimanale : politico, artistico, letterario, commerciale</dc:title>
+                    <dc:type>text</dc:type>
+                    <dc:type>texte</dc:type>
+                    <dc:type>publication en série imprimée</dc:type>
+                    <dc:type>printed serial</dc:type>
+                </oai_dc:dc>
+            </srw:recordData>
+            <srw:recordIdentifier>ark</srw:recordIdentifier>
+            <srw:recordPosition>9</srw:recordPosition>
+            <srw:extraRecordData>
+                <epubFile></epubFile>
+                <firstIndexationDate>2018/08/05</firstIndexationDate>
+                <highres>https://gallica.bnf.fr/ark:/12148/bpt6k2356847h.highres</highres>
+                <infoSupModifiable></infoSupModifiable>
+                <link>https://gallica.bnf.fr/ark:/12148/cb32862077b/date</link>
+                <lowres>https://gallica.bnf.fr/ark:/12148/bpt6k2356847h.lowres</lowres>
+                <medres>https://gallica.bnf.fr/ark:/12148/bpt6k2356847h.medres</medres>
+                <nqamoyen>86.77</nqamoyen>
+                <provenance>Gallica</provenance>
+                <thumbnail>https://gallica.bnf.fr/ark:/12148/bpt6k2356847h.thumbnail</thumbnail>
+                <typedoc>periodiques</typedoc>
+                <uri>bpt6k2356847h</uri>
+            </srw:extraRecordData>
+        </srw:record>
+    </srw:records>
+    <srw:nextRecordPosition>11</srw:nextRecordPosition>
+</srw:searchRetrieveResponse>

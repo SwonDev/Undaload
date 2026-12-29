@@ -1,0 +1,228 @@
+{
+ "id": 2025370,
+ "modelId": 512070,
+ "name": "v1.0 noob",
+ "nsfwLevel": 1,
+ "createdAt": "2025-07-19T07:36:30.129Z",
+ "updatedAt": "2025-07-19T07:45:16.581Z",
+ "status": "Published",
+ "publishedAt": "2025-07-19T07:45:16.573Z",
+ "trainedWords": [
+  "witch,witch hat,dress,pantyhose,halloween,jack-o'-lantern"
+ ],
+ "trainingStatus": null,
+ "trainingDetails": null,
+ "baseModel": "NoobAI",
+ "baseModelType": "Standard",
+ "description": null,
+ "uploadType": "Created",
+ "usageControl": "Download",
+ "licensingFee": null,
+ "paidAccess": null,
+ "air": "urn:air:sdxl:lora:civitai:512070@2025370",
+ "stats": {
+  "downloadCount": 1050,
+  "thumbsUpCount": 144
+ },
+ "model": {
+  "name": "魔女コス/witch cos(XL,ill,pony)",
+  "type": "LORA",
+  "nsfw": false,
+  "poi": false
+ },
+ "files": [
+  {
+   "id": 1922293,
+   "sizeKB": 62577.5078125,
+   "name": "witch_noobai_V1.0.safetensors",
+   "overrideName": null,
+   "type": "Model",
+   "pickleScanResult": "Success",
+   "pickleScanMessage": "No Pickle imports",
+   "virusScanResult": "Success",
+   "virusScanMessage": null,
+   "scannedAt": "2025-07-19T07:40:37.917",
+   "metadata": {
+    "format": "SafeTensor",
+    "size": null,
+    "fp": null
+   },
+   "hashes": {
+    "AutoV1": "F795C266",
+    "AutoV2": "E284C0255D",
+    "SHA256": "E284C0255DA349FB335BA0DAE054C1B7F247E1A4717242DCA7CDEB4EF1B440C4",
+    "CRC32": "DBFDCD97",
+    "BLAKE3": "0B96A29A42B3AFD258965CBD8A34C9D0757AD58E96F0890836333DB97FD75F91",
+    "AutoV3": "A468B2A32E6D",
+    "SHA256_12": "E284C0255DA3"
+   },
+   "primary": true,
+   "downloadUrl": "https://civitai.com/api/download/models/2025370?fileId=1922293"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b2532cbf-f138-4b06-ae93-4ab2abeb5e3d/original=true/89144193.jpeg",
+   "nsfwLevel": 1,
+   "width": 2352,
+   "height": 3120,
+   "hash": "UCGaqN^*]zE10$t6TI%L~Vt7v}oc01M{NHbH",
+   "type": "image",
+   "metadata": {
+    "hash": "UCGaqN^*]zE10$t6TI%L~Vt7v}oc01M{NHbH",
+    "size": 8386208,
+    "width": 2352,
+    "height": 3120
+   },
+   "minor": false,
+   "poi": false,
+   "meta": {
+    "Size": "1024x1365",
+    "seed": 984061901,
+    "Model": "boleromix_noob_ep_V1.70",
+    "steps": 30,
+    "Hashes": {},
+    "hashes": {
+     "model": "4a37edf044",
+     "lora:witch_noobai_V1.0": "a468b2a32e6d"
+    },
+    "prompt": "masterpiece,amazing quality,best quality,newest,absurdres,highres,32K,CG,illustration,real skin,shiny hair,safe,(detailed:1.3),<lora:witch_noobai_V1.0:0.8>witch,witch hat,dress,pantyhose,halloween,jack-o'-lantern",
+    "{model": {},
+    "Version": "v1.10.1-84-g374bb6cc",
+    "sampler": "Euler a",
+    "cfgScale": 7,
+    "clipSkip": 2,
+    "resources": [
+     {
+      "hash": "a468b2a32e6d",
+      "name": "witch_noobai_V1.0",
+      "type": "lora",
+      "weight": 0.8
+     },
+     {
+      "hash": "4a37edf044",
+      "name": "boleromix_noob_ep_V1.70",
+      "type": "model"
+     }
+    ],
+    "Model hash": "4a37edf044",
+    "Schedule type": "Simple",
+    "negativePrompt": "worst quality,bad quality,lowres,bad fingers,extra fingers,missing fingers,mutated hands,extra legs,missing legs,signature,username,logo,bad hands,censored,bar censored,halo"
+   },
+   "availability": "Public",
+   "hasMeta": true,
+   "hasPositivePrompt": true,
+   "onSite": false,
+   "remixOfId": null
+  },
+  {
+   "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/888ab5d6-b993-4b33-84a8-b78a26b63495/original=true/89144194.jpeg",
+   "nsfwLevel": 1,
+   "width": 1760,
+   "height": 2352,
+   "hash": "UHF#m;=|~UI.9a%Lg3?GD%RjMys:E2aeIoE2",
+   "type": "image",
+   "metadata": {
+    "hash": "UHF#m;=|~UI.9a%Lg3?GD%RjMys:E2aeIoE2",
+    "size": 4585081,
+    "width": 1760,
+    "height": 2352
+   },
+   "minor": false,
+   "poi": false,
+   "meta": {
+    "Size": "768x1024",
+    "seed": 1511325146,
+    "Model": "boleromix_noob_ep_V1.70",
+    "steps": 30,
+    "Hashes": {},
+    "hashes": {
+     "model": "4a37edf044",
+     "lora:witch_noobai_V1.0": "a468b2a32e6d"
+    },
+    "prompt": "masterpiece,amazing quality,best quality,newest,absurdres,highres,32K,CG,illustration,real skin,shiny hair,safe,detailed,<lora:witch_noobai_V1.0:0.8>witch,witch hat,dress,pantyhose,halloween,jack-o'-lantern",
+    "{model": {},
+    "Version": "v1.10.1-84-g374bb6cc",
+    "sampler": "Euler a",
+    "cfgScale": 7,
+    "clipSkip": 2,
+    "resources": [
+     {
+      "hash": "a468b2a32e6d",
+      "name": "witch_noobai_V1.0",
+      "type": "lora",
+      "weight": 0.8
+     },
+     {
+      "hash": "4a37edf044",
+      "name": "boleromix_noob_ep_V1.70",
+      "type": "model"
+     }
+    ],
+    "Model hash": "4a37edf044",
+    "Schedule type": "Simple",
+    "negativePrompt": "worst quality,bad quality,lowres,bad fingers,extra fingers,missing fingers,mutated hands,extra legs,missing legs,signature,username,logo,bad hands,censored,bar censored,halo"
+   },
+   "availability": "Public",
+   "hasMeta": true,
+   "hasPositivePrompt": true,
+   "onSite": false,
+   "remixOfId": null
+  },
+  {
+   "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7a4a02e3-9a38-43d0-a4d1-f8f42f385318/original=true/89145319.jpeg",
+   "nsfwLevel": 1,
+   "width": 2352,
+   "height": 3120,
+   "hash": "UFHUFFWAI9xa.TR+9taxEM$%VsRj01NbR+t7",
+   "type": "image",
+   "metadata": {
+    "hash": "UFHUFFWAI9xa.TR+9taxEM$%VsRj01NbR+t7",
+    "size": 8447344,
+    "width": 2352,
+    "height": 3120
+   },
+   "minor": false,
+   "poi": false,
+   "meta": {
+    "Size": "1024x1365",
+    "seed": 3110978372,
+    "Model": "boleromix_noob_ep_V1.5",
+    "steps": 30,
+    "Hashes": {},
+    "hashes": {
+     "model": "7699d6d7d8",
+     "lora:witch_noobai_V1.0": "a468b2a32e6d"
+    },
+    "prompt": "masterpiece,amazing quality,best quality,newest,absurdres,highres,32K,CG,illustration,real skin,shiny hair,safe,(detailed:1.3),<lora:witch_noobai_V1.0:0.8>witch,witch hat,dress,pantyhose,halloween,jack-o'-lantern",
+    "{model": {},
+    "Version": "v1.10.1-84-g374bb6cc",
+    "sampler": "Euler a",
+    "cfgScale": 7,
+    "clipSkip": 2,
+    "resources": [
+     {
+      "hash": "a468b2a32e6d",
+      "name": "witch_noobai_V1.0",
+      "type": "lora",
+      "weight": 0.8
+     },
+     {
+      "hash": "7699d6d7d8",
+      "name": "boleromix_noob_ep_V1.5",
+      "type": "model"
+     }
+    ],
+    "Model hash": "7699d6d7d8",
+    "Schedule type": "Simple",
+    "negativePrompt": "worst quality,bad quality,lowres,bad fingers,extra fingers,missing fingers,mutated hands,extra legs,missing legs,signature,username,logo,bad hands,censored,bar censored,halo"
+   },
+   "availability": "Public",
+   "hasMeta": true,
+   "hasPositivePrompt": true,
+   "onSite": false,
+   "remixOfId": null
+  }
+ ],
+ "downloadUrl": "https://civitai.com/api/download/models/2025370"
+}

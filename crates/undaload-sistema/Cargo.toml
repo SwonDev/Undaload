@@ -1,0 +1,17 @@
+[package]
+name = "undaload-sistema"
+description = "Detección única de versión de macOS y arquitectura de procesador compartida por los componentes."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# A los programas que se lanzan se les dice en qué idioma habla la app.
+undaload-idioma.workspace = true
+# Lanzar y vigilar un programa auxiliar sin que macOS avise si se cae.
+libc = "0.2"
+
+[dev-dependencies]
+undaload-encierro.workspace = true

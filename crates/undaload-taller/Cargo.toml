@@ -1,0 +1,48 @@
+[package]
+name = "undaload-taller"
+description = "Lee cómics, imágenes, PDF y comprimidos de fuera en un proceso aparte y encerrado, y devuelve píxeles, texto y metadatos."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+undaload-idioma.workspace = true
+# La caja de arena en la que corre el proceso que lee.
+undaload-sistema.workspace = true
+# Los lectores de libros y documentos, que corren dentro de ese proceso.
+undaload-lectura.workspace = true
+# La música de consolas, los módulos y el MIDI.
+undaload-melodia.workspace = true
+# IOSurface, CoreFoundation y CoreGraphics; mismo rev que rune.
+rune-objc = { workspace = true, features = ["io-surface", "core-graphics", "app-kit", "foundation", "core-text"] }
+# Pasar archivos abiertos de un proceso a otro y saber cuánta memoria gasta.
+libc = "0.2"
+# `ComicInfo.xml`; ya iba en el árbol por las fuentes RSS.
+quick-xml = "0.43"
+# Lo que Vision ve en una imagen.
+undaload-estampas.workspace = true
+# Las etiquetas de la música.
+undaload-etiquetas.workspace = true
+# Lo suelto que ni `tar` ni 7-Zip leen. LZ4 y Brotli, en Rust; LZIP, con la liblzma que ya va incrustada.
+lz4_flex = { version = "1", default-features = false, features = ["std", "frame"] }
+brotli-decompressor = "6"
+liblzma = "0.4"
+# Arreglar con PAR2, sin nada en C.
+rust-par2 = "0.2"
+# Lo que se dicen los dos procesos.
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# El proceso que lee es otro programa: el armazón de pruebas se convierte en él cuando le toca.
+[[test]]
+name = "taller"
+harness = false
+
+[[test]]
+name = "oficios"
+harness = false
+
+[dev-dependencies]
+undaload-encierro.workspace = true

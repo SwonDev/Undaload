@@ -1,0 +1,255 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/undaload",
+    "crates/undaload-actualizar",
+    "crates/undaload-agua",
+    "crates/undaload-brain",
+    "crates/undaload-casa",
+    "crates/undaload-compartir",
+    "crates/undaload-cuenta",
+    "crates/undaload-encierro",
+    "crates/undaload-engines",
+    "crates/undaload-enlace",
+    "crates/undaload-estampas",
+    "crates/undaload-extensiones",
+    "crates/undaload-idioma",
+    "crates/undaload-idioma-macros",
+    "crates/undaload-lectura",
+    "crates/undaload-manos",
+    "crates/undaload-melodia",
+    "crates/undaload-navega",
+    "crates/undaload-navegador",
+    "crates/undaload-ojos",
+    "crates/undaload-piezas",
+    "crates/undaload-publicar",
+    "crates/undaload-reproductor",
+    "crates/undaload-sistema",
+    "crates/undaload-sources",
+    "crates/undaload-etiquetas",
+    "crates/undaload-taller",
+    "crates/undaload-ui",
+    "crates/undaload-voz",
+]
+# `vendor`, código ajeno con sus propias normas (ver `vendor/librqbit/PROCEDENCIA.md`). `undaload-extension` es otro
+# programa, con su propio `Cargo.lock`: lo que lleva el intérprete no entra en la app ni le cambia una versión.
+exclude = ["vendor", "crates/undaload-extension"]
+
+[workspace.package]
+version = "0.66.1"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/SwonDev/Undaload"
+
+[workspace.dependencies]
+# Rune pinneado al último rev de `dev` (resuelto con
+# `git ls-remote https://github.com/anomalyco/rune dev`). Misma URL y mismo rev en TODAS las
+# deps de rune (ver crates/rune/README.md, «Depending on Rune»).
+rune = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1", features = ["macos-backdrop", "jpeg-encode", "native-file-dialog"] }
+rune-notify = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1" }
+rune-objc = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1" }
+rune-core = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1" }
+rune-update = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1", default-features = false }
+rune-speech = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1" }
+rune-highlights = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1" }
+rune-markdown = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1" }
+rune-svg = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1" }
+rune-kit = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1", default-features = false }
+
+undaload-actualizar = { path = "crates/undaload-actualizar" }
+undaload-agua = { path = "crates/undaload-agua" }
+undaload-compartir = { path = "crates/undaload-compartir" }
+undaload-sistema = { path = "crates/undaload-sistema" }
+undaload-sources = { path = "crates/undaload-sources" }
+undaload-encierro = { path = "crates/undaload-encierro" }
+undaload-engines = { path = "crates/undaload-engines" }
+undaload-enlace = { path = "crates/undaload-enlace" }
+undaload-estampas = { path = "crates/undaload-estampas" }
+undaload-extensiones = { path = "crates/undaload-extensiones" }
+undaload-taller = { path = "crates/undaload-taller" }
+undaload-voz = { path = "crates/undaload-voz" }
+undaload-lectura = { path = "crates/undaload-lectura" }
+undaload-melodia = { path = "crates/undaload-melodia" }
+undaload-cuenta = { path = "crates/undaload-cuenta" }
+undaload-piezas = { path = "crates/undaload-piezas" }
+undaload-navega = { path = "crates/undaload-navega" }
+undaload-ojos = { path = "crates/undaload-ojos" }
+undaload-reproductor = { path = "crates/undaload-reproductor" }
+undaload-manos = { path = "crates/undaload-manos" }
+undaload-brain = { path = "crates/undaload-brain" }
+undaload-casa = { path = "crates/undaload-casa" }
+undaload-ui = { path = "crates/undaload-ui" }
+undaload-idioma = { path = "crates/undaload-idioma" }
+undaload-idioma-macros = { path = "crates/undaload-idioma-macros" }
+undaload-etiquetas = { path = "crates/undaload-etiquetas" }
+
+[patch.crates-io]
+librqbit-dualstack-sockets = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae" }
+librqbit-utp = { path = "vendor/librqbit-utp" }
+# La que pide el motor de torrents no tiene quien la mantenga: esta llama a las mismas sumas de macOS.
+crypto-hash = { path = "vendor/crypto-hash" }
+
+# La letra china del sistema, 61 MB, se queda en el disco. Se quita en cuanto Rune lo haga: ver
+# `vendor/rune-text-fonts/PROCEDENCIA.md`.
+[patch."https://github.com/anomalyco/rune"]
+rune-text-fonts = { path = "vendor/rune-text-fonts" }
+
+# Rune sin optimizar tarda cientos de milisegundos en disponer un fotograma, y las pruebas de la
+# interfaz disponen miles: optimizarlo una vez las deja en segundos. Lo nuestro sigue sin optimizar,
+# para que recompilar sea rápido.
+[profile.dev.package.rune]
+opt-level = 2
+# Recorre páginas punto a punto, y es pequeño: compilarlo optimizado no se nota y usarlo sí.
+[profile.dev.package.undaload-taller]
+opt-level = 2
+# Imita chips de sonido ciclo a ciclo; lo mismo.
+[profile.dev.package.undaload-melodia]
+opt-level = 2
+[profile.dev.package.rp2a03]
+opt-level = 2
+[profile.dev.package.s-apu]
+opt-level = 2
+[profile.dev.package.sn76489]
+opt-level = 2
+[profile.dev.package.opn2]
+opt-level = 2
+[profile.dev.package.sidera]
+opt-level = 2
+[profile.dev.package.mos6510]
+opt-level = 2
+[profile.dev.package.iz80]
+opt-level = 2
+[profile.dev.package.xmrsplayer]
+opt-level = 2
+# Mueve decenas de miles de gotas en cada fotograma; lo mismo.
+[profile.dev.package.undaload-agua]
+opt-level = 3
+# Dibuja miniaturas punto a punto; lo mismo.
+[profile.dev.package.undaload-estampas]
+opt-level = 2
+[profile.dev.package.rune-a11y]
+opt-level = 2
+[profile.dev.package.rune-alloc]
+opt-level = 2
+[profile.dev.package.rune-codecs]
+opt-level = 2
+[profile.dev.package.rune-core]
+opt-level = 2
+[profile.dev.package.rune-cpu-boot]
+opt-level = 2
+[profile.dev.package.rune-dbus]
+opt-level = 2
+[profile.dev.package.rune-deflate]
+opt-level = 2
+[profile.dev.package.rune-devtools]
+opt-level = 2
+[profile.dev.package.rune-edit]
+opt-level = 2
+[profile.dev.package.rune-el]
+opt-level = 2
+[profile.dev.package.rune-font]
+opt-level = 2
+[profile.dev.package.rune-gpu]
+opt-level = 2
+[profile.dev.package.rune-headless]
+opt-level = 2
+[profile.dev.package.rune-highlights]
+opt-level = 2
+[profile.dev.package.rune-host]
+opt-level = 2
+[profile.dev.package.rune-hunspell]
+opt-level = 2
+[profile.dev.package.rune-image]
+opt-level = 2
+[profile.dev.package.rune-jpeg]
+opt-level = 2
+[profile.dev.package.rune-json]
+opt-level = 2
+[profile.dev.package.rune-justify]
+opt-level = 2
+[profile.dev.package.rune-kit]
+opt-level = 2
+[profile.dev.package.rune-kit-core]
+opt-level = 2
+[profile.dev.package.rune-layout]
+opt-level = 2
+[profile.dev.package.rune-markdown]
+opt-level = 2
+[profile.dev.package.rune-media-av]
+opt-level = 2
+[profile.dev.package.rune-media-surface]
+opt-level = 2
+[profile.dev.package.rune-motion]
+opt-level = 2
+[profile.dev.package.rune-notify]
+opt-level = 2
+[profile.dev.package.rune-objc]
+opt-level = 2
+[profile.dev.package.rune-paint]
+opt-level = 2
+[profile.dev.package.rune-present]
+opt-level = 2
+[profile.dev.package.rune-preview]
+opt-level = 2
+[profile.dev.package.rune-render-core]
+opt-level = 2
+[profile.dev.package.rune-render-fx]
+opt-level = 2
+[profile.dev.package.rune-runtime]
+opt-level = 2
+[profile.dev.package.rune-runtime-a11y]
+opt-level = 2
+[profile.dev.package.rune-runtime-paint]
+opt-level = 2
+[profile.dev.package.rune-shape]
+opt-level = 2
+[profile.dev.package.rune-shell]
+opt-level = 2
+[profile.dev.package.rune-speech]
+opt-level = 2
+[profile.dev.package.rune-spell]
+opt-level = 2
+[profile.dev.package.rune-staging]
+opt-level = 2
+[profile.dev.package.rune-svg]
+opt-level = 2
+[profile.dev.package.rune-text]
+opt-level = 2
+[profile.dev.package.rune-text-fonts]
+opt-level = 2
+[profile.dev.package.rune-text-raster]
+opt-level = 2
+[profile.dev.package.rune-text-types]
+opt-level = 2
+[profile.dev.package.rune-time]
+opt-level = 2
+[profile.dev.package.rune-transfer]
+opt-level = 2
+[profile.dev.package.rune-unicode]
+opt-level = 2
+[profile.dev.package.rune-unix]
+opt-level = 2
+[profile.dev.package.rune-update]
+opt-level = 2
+[profile.dev.package.rune-vector]
+opt-level = 2
+[profile.dev.package.rune-vk-ffi]
+opt-level = 2
+[profile.dev.package.rune-wayland]
+opt-level = 2
+[profile.dev.package.rune-webp]
+opt-level = 2
+[profile.dev.package.rune-wgsl]
+opt-level = 2
+[profile.dev.package.rune-wgsl-gpu]
+opt-level = 2
+[profile.dev.package.rune-win-com]
+opt-level = 2
+[profile.dev.package.rune-win32]
+opt-level = 2
+[profile.dev.package.rune-window]
+opt-level = 2
+[profile.dev.package.rune-x11]
+opt-level = 2
+[profile.dev.package.rune-xkb]
+opt-level = 2

@@ -1,0 +1,137 @@
+{
+ "metadata": {
+  "identifier": "don_quijote_vol1_0706_librivox",
+  "title": "Don Quijote, Volume 1",
+  "creator": "Miguel de Cervantes Saavedra",
+  "mediatype": "audio",
+  "description": "<i>Don Quijote de la Mancha</i> (ortografía y título original —1605—, <i>El ingenioso hidalgo Don Quixote de la Mancha</i>) es una de las obras cumbre de la literatura española y la literatura universal, el libro más traducido después de la Biblia, escrito por Miguel de Cervantes.\n\nLa novela consta de dos partes: la primera, <i>El ingenioso hidalgo don Quijote de la Mancha</i>, fue publicada en 1605; la segunda, <i>El ingenioso caballero don Quijote de la Mancha</i>, en 1615.\n\nLa primera parte se imprimió en Madrid, en casa de Juan de la Cuesta, a fines de 1604. Salió a la venta en enero de 1605 con numerosas erratas, a causa de la celeridad que imponía el contrato de edición. Esta edición se reimprimió en el mismo año y en el mismo taller, de forma que hay en realidad dos ediciones de 1605 ligeramente distintas. Se sospecha, sin embargo, que existió una novela más corta, que sería una de sus futuras Novelas ejemplares. (Resumen de Wikipedia)\n\nFor further information, including links to M4B audio book, online text, reader information, RSS feeds, CD cover or other formats (if available), please go to the LibriVox <a href=\"http://librivox.org/don-quijote-vol-1-by-miguel-de-cervantes-saavedra/\" rel=\"ugc nofollow\">catalog page</a> for this recording.",
+  "date": "2007-07-01",
+  "subject": "librivox; literature; audiobook; adventure; spanish;",
+  "licenseurl": "http://creativecommons.org/licenses/publicdomain/",
+  "runtime": "21:10:20",
+  "language": "spa",
+  "collection": [
+   "librivoxaudio",
+   "audio_bookspoetry"
+  ]
+ },
+ "files": [
+  {
+   "name": "quijote_vol1_01_cervantes.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "creator": "Miguel de Cervantes Saavedra",
+   "title": "01: Tasa & El Rey",
+   "track": "1/37",
+   "size": "6725838",
+   "length": "420.36"
+  },
+  {
+   "name": "quijote_vol1_01_cervantes.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "size": "3617044",
+   "length": "419.86"
+  },
+  {
+   "name": "quijote_vol1_01_cervantes_64kb.mp3",
+   "source": "derivative",
+   "creator": "Miguel de Cervantes Saavedra",
+   "title": "01: Tasa & El Rey",
+   "length": "07:00",
+   "format": "64Kbps MP3",
+   "size": "3363026"
+  },
+  {
+   "name": "quijote_vol1_02_cervantes.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "creator": "Miguel de Cervantes Saavedra",
+   "title": "02: Dedication: Al Duque de Bejar & Prologo",
+   "track": "2/37",
+   "size": "26732576",
+   "length": "1670.78"
+  },
+  {
+   "name": "quijote_vol1_02_cervantes.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "size": "20265265",
+   "length": "1670.32"
+  },
+  {
+   "name": "quijote_vol1_02_cervantes_64kb.mp3",
+   "source": "derivative",
+   "creator": "Miguel de Cervantes Saavedra",
+   "title": "02: Dedication: Al Duque de Bejar & Prologo",
+   "length": "27:50",
+   "format": "64Kbps MP3",
+   "size": "13366200"
+  },
+  {
+   "name": "quijote_vol1_03_cervantes.mp3",
+   "source": "original",
+   "format": "VBR MP3",
+   "creator": "Miguel de Cervantes Saavedra",
+   "title": "03: Capitulo I-III",
+   "track": "3/37",
+   "size": "41939278",
+   "length": "2621.2"
+  },
+  {
+   "name": "quijote_vol1_03_cervantes.ogg",
+   "source": "derivative",
+   "format": "Ogg Vorbis",
+   "size": "22211591",
+   "length": "2620.55"
+  },
+  {
+   "name": "quijote_vol1_03_cervantes_64kb.mp3",
+   "source": "derivative",
+   "creator": "Miguel de Cervantes Saavedra",
+   "title": "03: Capitulo I-III",
+   "length": "43:41",
+   "format": "64Kbps MP3",
+   "size": "20969348"
+  },
+  {
+   "name": "Don_Quijote_Vol1_1109.jpg",
+   "source": "original",
+   "format": "JPEG",
+   "size": "108714"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "size": "17836",
+   "format": "Item Tile"
+  },
+  {
+   "name": "don_quijote_vol1_0706_librivox_files.xml",
+   "source": "metadata",
+   "format": "Metadata"
+  },
+  {
+   "name": "don_quijote_vol1_0706_librivox_meta.sqlite",
+   "source": "original",
+   "size": "20480",
+   "format": "Metadata"
+  }
+ ],
+ "reviews": [
+  {
+   "reviewbody": "Se oye bien y la lectura es clara.",
+   "reviewtitle": "Muy buena",
+   "reviewer": "Lectora de ejemplo",
+   "reviewdate": "2009-03-07 23:39:56",
+   "stars": "4"
+  },
+  {
+   "reviewbody": "¿Está también la segunda parte?",
+   "reviewtitle": "Una pregunta",
+   "reviewer": "Lector de ejemplo",
+   "reviewdate": "2010-01-02 10:00:00",
+   "stars": "0"
+  }
+ ]
+}

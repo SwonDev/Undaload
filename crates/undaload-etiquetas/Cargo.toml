@@ -1,0 +1,18 @@
+[package]
+name = "undaload-etiquetas"
+description = "Las etiquetas de un audio: leerlas, escribirlas, y las letras y listas que lo acompañan."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# ID3, Vorbis, MP4 y APE, para leer y escribir. Rust puro; MIT o Apache.
+lofty = { version = "0.26", default-features = false, features = ["id3v2_compression_support"] }
+# Las listas XSPF.
+quick-xml = "0.43"
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+undaload-encierro.workspace = true

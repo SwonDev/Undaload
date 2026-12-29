@@ -1,0 +1,74 @@
+[
+ {
+  "type": "file",
+  "oid": "177957f9fdf43ab38388026e1f330096d2a95539",
+  "size": 3124,
+  "path": ".gitattributes"
+ },
+ {
+  "type": "file",
+  "oid": "21ee370e26e197f591ef3e1d288b9d91eb8ce3e7",
+  "size": 10039,
+  "path": "README.md"
+ },
+ {
+  "type": "file",
+  "oid": "05e6b292ebbd639ad805c1702341d2f8d0134287",
+  "size": 88202080,
+  "lfs": {
+   "oid": "741ad12b64088fedc17c33aacb22e48be1972ef36a39f03666dd68bd15614fb9",
+   "size": 88202080,
+   "pointerSize": 133
+  },
+  "xetHash": "cd5d60e9143e6cb4e798e8ddab9a420acd46c2c31943092fe9afaf7adf02f3ed",
+  "path": "SmolLM2-135M-Instruct-Q2_K.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "05e6b292ebbd639ad805c1702341d2f8d0134287",
+  "size": 88202080,
+  "lfs": {
+   "oid": "741ad12b64088fedc17c33aacb22e48be1972ef36a39f03666dd68bd15614fb9",
+   "size": 88202080,
+   "pointerSize": 133
+  },
+  "xetHash": "cd5d60e9143e6cb4e798e8ddab9a420acd46c2c31943092fe9afaf7adf02f3ed",
+  "path": "SmolLM2-135M-Instruct-Q2_K_L.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "bbd90a1d40b01f026dbc0e40d87c88211de68572",
+  "size": 105454432,
+  "lfs": {
+   "oid": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+   "size": 105454432,
+   "pointerSize": 134
+  },
+  "xetHash": "9936a8755a16cfc5009aed50f35a5b6e31fe68ca94e5493158d85bc597ee6a44",
+  "path": "SmolLM2-135M-Instruct-Q4_K_M.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "9205e07ed1e87ab60c269bb20f4c73e4bdd194e1",
+  "size": 144811360,
+  "lfs": {
+   "oid": "5a1395716f7913741cc51d98581b9b1228d80987a9f7d3664106742eb06bba83",
+   "size": 144811360,
+   "pointerSize": 134
+  },
+  "xetHash": "4eebc63f24ba23515a6bd73560e7bb5e6279611c38a64bd8998c5f6ab1198185",
+  "path": "SmolLM2-135M-Instruct-Q8_0.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "3cc5c90de665e3795a90c454bc75fc21d57b5270",
+  "size": 270885952,
+  "lfs": {
+   "oid": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+   "size": 270885952,
+   "pointerSize": 134
+  },
+  "xetHash": "bab7b449ef8dba8350d5481ec5af3b7165f2e9425264cc3fc2e0af39656b9ad3",
+  "path": "SmolLM2-135M-Instruct-f16.gguf"
+ }
+]

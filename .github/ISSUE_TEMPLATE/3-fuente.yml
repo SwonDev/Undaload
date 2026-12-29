@@ -1,0 +1,27 @@
+name: Una fuente nueva · A new source
+description: Un sitio donde buscar que hoy no está. A site to search that is not there today.
+labels: [fuente]
+body:
+  - type: input
+    id: sitio
+    attributes:
+      label: Dirección · Address
+      placeholder: https://…
+    validations: { required: true }
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué tiene · What it has
+      description: |
+        Qué se encuentra ahí y con qué licencia o permiso lo publica.
+        What you find there, and under which license or permission it is published.
+    validations: { required: true }
+  - type: checkboxes
+    id: condiciones
+    attributes:
+      label: Condiciones · Conditions
+      options:
+        - label: Se puede consultar sin cuenta, sin captcha y sin pagar · It can be searched without an account, a captcha or paying
+          required: true
+        - label: Publica obras propias, de dominio público, con licencia abierta o con permiso, y no está dedicado a repartir copias sin permiso · It publishes its own, public-domain, openly licensed or authorized works, and is not dedicated to handing out unauthorized copies
+          required: true

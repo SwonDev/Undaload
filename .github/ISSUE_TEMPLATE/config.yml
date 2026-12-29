@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Preguntas
+    url: https://github.com/SwonDev/Undaload/blob/main/docs/preguntas.md
+    about: Por qué avisa macOS, qué sale de tu Mac, qué hace falta.
+  - name: Questions
+    url: https://github.com/SwonDev/Undaload/blob/main/docs/preguntas.en.md
+    about: Why macOS warns you, what leaves your Mac, what you need.
+  - name: Un fallo de seguridad · A security problem
+    url: https://github.com/SwonDev/Undaload/security/advisories/new
+    about: En privado, nunca en una incidencia. In private, never in an issue.
+  - name: Retirar algo en privado · Private takedown request
+    url: https://github.com/SwonDev/Undaload/security/advisories/new
+    about: Si tienes derechos sobre algo o es tu web. If you hold rights to something, or it is your site.

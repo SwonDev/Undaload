@@ -1,0 +1,535 @@
+adult	persona adulto
+adult_cat	gato
+aircraft	avión
+airplane	avión
+airport	aeropuerto
+alley	callejón
+ambulance	ambulancia
+amusement_park	parque de atracciones feria
+animal	animal
+apartment	piso edificio
+apple	manzana
+aquarium	acuario
+arch	arco
+armchair	sillón butaca
+art	arte
+athletics	atletismo
+aurora	aurora boreal
+automobile	coche
+avocado	aguacate
+baby	bebé
+backpack	mochila
+bag	bolso bolsa
+baked_goods	bollería
+balcony	balcón
+ball	pelota balón
+ballet	ballet
+ballet_dancer	bailarina
+balloon	globo
+balloon_hotair	globo aerostático
+banana	plátano
+banner	pancarta
+bar	bar
+barn	granero
+baseball	béisbol
+basketball	baloncesto
+bathroom	baño
+bathroom_room	baño
+beach	playa
+bean	judía
+bear	oso
+bed	cama
+bedroom	dormitorio habitación
+bee	abeja
+beef	ternera carne
+beer	cerveza
+bell	campana
+belltower	campanario
+bench	banco
+berry	baya
+bicycle	bicicleta bici
+billiards	billar
+bird	pájaro ave
+birthday_cake	tarta de cumpleaños
+blue_sky	cielo azul
+boat	barco barca
+bonsai	bonsái
+book	libro
+bookshelf	estantería
+boot	bota
+bottle	botella
+bouquet	ramo de flores
+bowl	cuenco
+bowling	bolos
+boxing	boxeo
+branch	rama
+bread	pan
+brick	ladrillo
+bride	novia boda
+bridesmaid	dama de honor boda
+bridge	puente
+broccoli	brócoli
+building	edificio
+bulldog	bulldog perro
+bullfighting	toros
+bus	autobús
+butterfly	mariposa
+cableway	teleférico
+cactus	cactus
+cake	tarta pastel
+cake_regular	tarta pastel
+calendar	calendario
+camel	camello
+camera	cámara
+camping	acampada camping
+candle	vela
+candy	caramelo chuches
+canine	perro
+canoe	canoa piragua
+canyon	cañón
+car	coche
+carnival	carnaval
+carousel	tiovivo carrusel
+carrot	zanahoria
+castle	castillo
+cat	gato
+cave	cueva
+celebration	celebración fiesta
+ceremony	ceremonia
+chair	silla
+chairlift	telesilla
+chandelier	lámpara de araña
+cheese	queso
+cheetah	guepardo
+cherry	cereza
+chess	ajedrez
+chihuahua	chihuahua perro
+child	niño niña
+chimney	chimenea
+chocolate	chocolate
+christmas_decoration	navidad adorno
+christmas_tree	árbol de navidad
+circus	circo
+cityscape	ciudad
+classroom	clase aula
+cliff	acantilado
+clock	reloj
+clock_tower	torre del reloj
+clothing	ropa
+cloudy	nubes nublado
+clown	payaso
+cocktail	cóctel copa
+coffee	café
+coin	moneda
+computer	ordenador
+computer_keyboard	teclado
+computer_monitor	monitor pantalla
+concert	concierto
+conference	conferencia
+convertible	descapotable
+cookie	galleta
+coral_reef	arrecife coral
+corgi	corgi perro
+corn	maíz
+costume	disfraz
+cow	vaca
+crab	cangrejo
+crane_construction	grúa
+credit_card	tarjeta de crédito
+creek	arroyo
+crib	cuna
+croissant	cruasán
+crosswalk	paso de cebra
+crowd	gente multitud
+cruise_ship	crucero barco
+cup	taza
+cupcake	magdalena
+currency	dinero
+curtain	cortina
+cycling	ciclismo
+dachshund	perro salchicha
+daisy	margarita
+dalmatian	dálmata perro
+dam	presa
+dancing	baile
+deer	ciervo
+desert	desierto
+desk	escritorio
+dessert	postre
+diagram	esquema diagrama
+dining_room	comedor
+dinosaur	dinosaurio
+diving	buceo salto
+document	documento papel
+dog	perro
+doll	muñeca
+dolphin	delfín
+dome	cúpula
+donkey	burro
+donut	dónut
+door	puerta
+drink	bebida
+drone_machine	dron
+drum	tambor batería
+duck	pato
+eagle	águila
+egg	huevo
+electric_fan	ventilador
+elephant	elefante
+elevator	ascensor
+escalator	escaleras mecánicas
+eyeglasses	gafas
+farm	granja
+fence	valla
+ferris_wheel	noria
+figurine	figura
+fire	fuego
+fireplace	chimenea
+firetruck	camión de bomberos
+fireworks	fuegos artificiales
+fish	pez pescado
+fishing	pesca
+fishtank	pecera
+flag	bandera
+flame	llama fuego
+flamingo	flamenco
+flower	flor
+flower_arrangement	flores ramo
+foliage	hojas follaje
+food	comida
+football	fútbol americano
+footwear	calzado zapatos
+forest	bosque
+fork	tenedor
+formula_one_car	fórmula 1 coche
+fountain	fuente
+fox	zorro
+fried_egg	huevo frito
+fries	patatas fritas
+frog	rana
+fruit	fruta
+furniture	muebles
+garage	garaje
+garden	jardín
+german_shepherd	pastor alemán perro
+gift	regalo
+giraffe	jirafa
+glacier	glaciar
+goat	cabra
+golf	golf
+golf_course	campo de golf
+graduation	graduación
+graffiti	grafiti
+grape	uva
+grass	hierba césped
+grave	tumba cementerio
+grill	parrilla barbacoa
+groom	novio boda
+guitar	guitarra
+gull	gaviota
+gymnastics	gimnasia
+ham	jamón
+hamburger	hamburguesa
+hammock	hamaca
+hamster	hámster
+handwriting	letra a mano
+harbour	puerto
+hat	sombrero gorro
+headphones	auriculares cascos
+helicopter	helicóptero
+helmet	casco
+hiking	senderismo excursión
+hill	colina
+hippopotamus	hipopótamo
+horse	caballo
+hospital	hospital
+hot_dog	perrito caliente
+hotdog	perrito caliente
+house_single	casa
+husky	husky perro
+ice	hielo
+ice_cream	helado
+ice_skating	patinaje sobre hielo
+iceberg	iceberg
+illustrations	dibujo ilustración
+insect	insecto
+interior_room	interior habitación
+interior_shop	tienda
+island	isla
+jacket	chaqueta
+jack_o_lantern	calabaza halloween
+jeans	vaqueros
+jellyfish	medusa
+jetski	moto de agua
+jewelry	joya
+juice	zumo
+jungle	selva
+kangaroo	canguro
+karaoke	karaoke
+kayak	kayak piragua
+kitchen	cocina
+kitchen_room	cocina
+kite	cometa
+kitten	gatito gato
+knife	cuchillo
+koala	koala
+lake	lago
+lamp	lámpara
+land	tierra paisaje
+laptop	portátil ordenador
+lava	lava
+lemon	limón
+leopard	leopardo
+library	biblioteca
+license_plate	matrícula
+lighthouse	faro
+lightning	rayo tormenta
+lion	león
+living_room	salón
+lizard	lagarto
+lobster	langosta
+luggage	equipaje maletas
+machine	máquina
+magazine	revista
+map	mapa
+martial_arts	artes marciales
+mask	máscara
+meat	carne
+medal	medalla
+medicine	medicina
+microphone	micrófono
+milkshake	batido
+monkey	mono
+monument	monumento
+moon	luna
+moss	musgo
+motorcycle	moto
+motorhome	autocaravana
+mountain	montaña
+museum	museo
+mushroom	seta champiñón
+music	música
+musical_instrument	instrumento
+newspaper	periódico
+night_sky	cielo de noche estrellas
+nightclub	discoteca
+nut	fruto seco
+ocean	mar océano
+octopus	pulpo
+oranges	naranja
+orchard	huerto
+orchestra	orquesta
+orchid	orquídea
+outdoor	exterior
+owl	búho
+oyster	ostra
+paella	paella
+painting	cuadro pintura
+palm_tree	palmera
+pancake	tortitas
+panda	panda
+parachute	paracaídas
+parade	desfile
+paragliding	parapente
+park	parque
+parking_lot	aparcamiento
+parrot	loro
+passport	pasaporte
+pasta	pasta
+pastry	pastel
+path	camino
+patio	patio
+peach	melocotón
+peacock	pavo real
+pear	pera
+pelican	pelícano
+pen	bolígrafo
+penguin	pingüino
+people	gente personas
+pepper_veggie	pimiento
+performance	actuación espectáculo
+phone	teléfono móvil
+piano	piano
+pie	tarta empanada
+pier	muelle
+pig	cerdo
+pigeon	paloma
+pineapple	piña
+pizza	pizza
+plant	planta
+plate	plato
+playground	parque infantil columpios
+police_car	coche de policía
+pool	piscina
+potato	patata
+pottery	cerámica
+printed_page	página texto papel
+pumpkin	calabaza
+puppet	marioneta
+puzzles	puzle
+pyramid	pirámide
+rabbit	conejo
+railroad	vía de tren
+rainbow	arcoíris
+raspberry	frambuesa
+receipt	tique recibo factura
+red_wine	vino tinto
+refrigerator	nevera
+reptile	reptil
+restaurant	restaurante
+rice	arroz
+rice_field	arrozal
+river	río
+road	carretera
+road_other	carretera
+rock_climbing	escalada
+rocket	cohete
+rocks	rocas piedras
+rollercoaster	montaña rusa
+rollerskating	patinaje
+roof	tejado
+rose	rosa
+rowboat	barca de remos
+rugby	rugby
+ruins	ruinas
+sailboat	velero
+salad	ensalada
+salmon	salmón
+sand	arena
+sand_dune	duna
+sandcastle	castillo de arena
+sandwich	bocadillo sándwich
+santa_claus	papá noel
+scarf	bufanda
+scooter	patinete moto
+screenshot	captura de pantalla
+scuba	buceo
+seafood	marisco
+seal	foca
+seashell	concha
+shark	tiburón
+sheep	oveja
+ship	barco
+shoes	zapatos
+shore	orilla costa
+sidewalk	acera
+sign	cartel señal
+skateboarding	monopatín
+skiing	esquí
+skull	calavera
+sky	cielo
+skyscraper	rascacielos
+sled	trineo
+snail	caracol
+snake	serpiente
+snow	nieve
+snowboarding	snowboard
+snowman	muñeco de nieve
+soccer	fútbol
+sofa	sofá
+soup	sopa
+spider	araña
+spiderweb	telaraña
+sport	deporte
+sportscar	deportivo coche
+squirrel	ardilla
+stadium	estadio
+stained_glass	vidriera
+stairs	escaleras
+starfish	estrella de mar
+statue	estatua
+steak	filete
+storefront	escaparate tienda
+storm	tormenta
+strawberry	fresa
+street	calle
+street_sign	señal de calle
+streetcar	tranvía
+stroller	carrito de bebé
+stuffed_animals	peluche
+submarine_water	submarino
+suit	traje
+suitcase	maleta
+sun	sol
+sunbathing	tomar el sol
+sunflower	girasol
+sunglasses	gafas de sol
+sunset_sunrise	atardecer amanecer puesta de sol
+surfboard	tabla de surf
+surfing	surf
+sushi	sushi
+swan	cisne
+swimming	nadar natación
+swimsuit	bañador
+swing_playground	columpio
+table	mesa
+tattoo	tatuaje
+tea_drink	té
+teen	adolescente
+television	televisión tele
+tennis	tenis
+tent	tienda de campaña
+theater	teatro
+thunderstorm	tormenta
+ticket	entrada billete
+tiger	tigre
+toad	sapo
+tomato	tomate
+tool	herramienta
+tortoise	tortuga
+tower	torre
+toy	juguete
+tractor	tractor
+traffic_light	semáforo
+trail	sendero
+train	tren
+train_real	tren
+train_station	estación de tren
+tramway	tranvía
+tree	árbol
+trophy	trofeo copa
+truck	camión
+trumpet	trompeta
+tulip	tulipán
+tunnel	túnel
+turtle	tortuga
+umbrella	paraguas sombrilla
+underwater	bajo el agua
+van	furgoneta
+vase	jarrón
+vegetable	verdura
+vegetation	vegetación
+vehicle	vehículo
+videogame	videojuego
+vineyard	viñedo
+violin	violín
+volcano	volcán
+volleyball	voleibol
+waffle	gofre
+watch	reloj
+water	agua
+water_body	agua
+watercraft	barco
+waterfall	cascada catarata
+watermelon	sandía
+wedding	boda
+wedding_cake	tarta de boda
+wedding_dress	vestido de novia boda
+whale	ballena
+wheat	trigo
+wheelchair	silla de ruedas
+white_wine	vino blanco
+whiteboard	pizarra
+wind_turbine	aerogenerador molino
+windmill	molino
+window	ventana
+windsurfing	windsurf
+wine	vino
+wine_bottle	botella de vino
+wolf	lobo
+wood_natural	madera
+yacht	yate
+yoga	yoga
+yogurt	yogur
+zebra	cebra
+zoo	zoo

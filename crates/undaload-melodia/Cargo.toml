@@ -1,0 +1,30 @@
+[package]
+name = "undaload-melodia"
+description = "Toca la música que no va grabada sino escrita: consolas, ordenadores antiguos, módulos y MIDI. Sin disco, sin red y sin código inseguro: lo llama el taller, que está encerrado."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# Lo que dice de sí un archivo viaja del taller a la app.
+serde = { version = "1", features = ["derive"] }
+# Módulos de Amiga y PC: ya iba en el árbol.
+xmrs = { version = "0.15", default-features = false, features = ["std", "import_mod", "import_xm", "import_s3m", "import_it"] }
+xmrsplayer = { version = "0.15", default-features = false, features = ["std", "import_mod", "import_xm", "import_s3m", "import_it"] }
+# Los chips de sonido. Ninguno arrastra nada, ni lleva código inseguro, ni guion de compilación, y todos se escribieron
+# desde la documentación, sin mirar emuladores con otra licencia.
+rp2a03 = "0.1"
+s-apu = "0.2"
+sn76489 = "0.2"
+opn2 = "0.2"
+sidera = "1.1"
+oplon = "1"
+mos6510 = "0.1"
+iz80 = "0.5"
+# VGZ y PSF van comprimidos; ya iba en el árbol.
+flate2 = "1"
+
+[dev-dependencies]
+undaload-encierro.workspace = true

@@ -1,0 +1,31 @@
+{
+  "undaload": "tema 1",
+  "nombre": "Albero",
+  "oscura": {
+    "pagina": "#1c120b",
+    "tinta": "#f8e9d2",
+    "acento": "#f3965a",
+    "aguas": [
+      "#f4d06f",
+      "#e58a3a",
+      "#c8452e",
+      "#7a8f4a"
+    ]
+  },
+  "clara": {
+    "pagina": "#f3e4bd",
+    "tinta": "#33190c",
+    "acento": "#a63c1c",
+    "aguas": [
+      "#d79a1e",
+      "#c9601f",
+      "#9c2c1f",
+      "#5f7a35"
+    ]
+  },
+  "olas": 0.5,
+  "movimiento": 0.45,
+  "transparencia": 0.35,
+  "esquinas": 1.2,
+  "letra": "redonda"
+}

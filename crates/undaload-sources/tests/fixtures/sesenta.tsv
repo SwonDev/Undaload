@@ -1,0 +1,61 @@
+# clase	título	autor	año	tiene que salir (año;quien;idioma) o «varias» o «no»	difícil
+pelicula	El laberinto del fauno		2006	2006;Guillermo del Toro;español	
+pelicula	Tiburón		1975	1975;Steven Spielberg;inglés	
+pelicula	Metropolis		1927	1927;Fritz Lang;	
+pelicula	El viaje de Chihiro		2001	2001;Hayao Miyazaki;japonés	
+pelicula	Interstellar		2014	2014;Christopher Nolan;inglés	
+pelicula	El orfanato		2007	2007;Juan Antonio Bayona;español	
+pelicula	Amélie		2001	2001;Jean-Pierre Jeunet;francés	
+pelicula	Parásitos		2019	2019;Bong Joon-ho;coreano	
+pelicula	Volcano		1997	1997;Mick Jackson;inglés	
+pelicula	Mujeres al borde de un ataque de nervios		1988	1988;Pedro Almodóvar;español	
+serie	Silo		2023	2023;;inglés	
+serie	Juego de tronos		2011	2011;;inglés	
+serie	La casa de papel		2017	2017;;español	
+serie	Aquí no hay quien viva		2003	2003;;español	
+serie	Dark		2017	2017;;alemán	
+serie	Breaking Bad		2008	2008;;inglés	
+serie	El ministerio del tiempo		2015	2015;;español	
+serie	One Punch Man		2015	2015;;japonés	
+libro	La Regenta	Leopoldo Alas		1884;Leopoldo Alas;español	
+libro	Cien años de soledad	Gabriel García Márquez		1967;Gabriel García Márquez;español	
+libro	El imperio final	Brandon Sanderson		2006;Brandon Sanderson;inglés	
+libro	Cementerio de animales	Stephen King		1983;Stephen King;inglés	
+libro	1984	George Orwell		1949;George Orwell;inglés	
+libro	El nombre de la rosa	Umberto Eco		1980;Umberto Eco;italiano	
+libro	Nada	Carmen Laforet		1945;Carmen Laforet;español	
+libro	El problema de los tres cuerpos	Liu Cixin		2008;Liu Cixin;chino	
+disco	Kind of Blue	Miles Davis		1959;Miles Davis;	
+disco	OK Computer	Radiohead		1997;Radiohead;	
+disco	Omega	Enrique Morente		1996;Enrique Morente;	
+disco	Abbey Road	The Beatles		1969;The Beatles;	
+juego	Stardew Valley			2016;;	
+juego	Hollow Knight			2017;Team Cherry;	
+juego	Hades			2020;Supergiant Games;	
+juego	Celeste			2018;;	
+juego	Blasphemous			2019;The Game Kitchen;	
+programa	GIMP			;;	
+programa	Audacity			;;	
+programa	Blender			;Blender Foundation;	
+programa	VLC media player			;VideoLAN;	
+programa	Krita			;KDE;	
+pelicula	Nosferatu		1922	1922;Friedrich Wilhelm Murnau;	sí
+pelicula	Nosferatu		2024	2024;Robert Eggers;	sí
+pelicula	Nosferatu			varias	sí
+pelicula	Dune		1984	1984;David Lynch;inglés	sí
+pelicula	Dune		2021	2021;Denis Villeneuve;inglés	sí
+pelicula	Volcano		2011	2011;Rúnar Rúnarsson;	sí
+pelicula	Metropolis		2015	varias	sí
+pelicula	Ocho apellidos gallegos		2025	no	sí
+pelicula	Ocho apellidos vascos		2014	2014;Emilio Martínez-Lázaro;español	sí
+pelicula	Rebeca		1940	1940;Alfred Hitchcock;inglés	sí
+pelicula	Rebeca		2020	2020;Ben Wheatley;inglés	sí
+pelicula	Suspiria		2018	2018;Luca Guadagnino;	sí
+serie	Westworld		2016	2016;;inglés	sí
+serie	Cien años de soledad		2024	2024;;español	sí
+serie	Fundación		2021	2021;;inglés	sí
+libro	Los juegos del hambre	Suzanne Collins		2008;Suzanne Collins;inglés	sí
+libro	El imperio final			varias	sí
+libro	Severance	Ling Ma		2018;Ling Ma;inglés	sí
+disco	Thriller	Michael Jackson		1982;Michael Jackson;	sí
+disco	Metallica	Metallica		1991;Metallica;	sí

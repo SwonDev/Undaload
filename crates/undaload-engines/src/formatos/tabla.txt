@@ -1,0 +1,307 @@
+# extensiones ; familia ; qué es ; al abrirlo ; de qué sistema ; programas ; a qué se pasa ; nota
+# Al abrirlo: lee, ejecuta, macros, ajustes, secreto. Sistema: todos, mac, windows, linux, android, ios, consola.
+# Programas, por su clave en programas.txt. A qué se pasa: aquí:… lo hace la app; con:… el primer programa.
+# Vídeo
+mp4 m4v ; video ; Vídeo MP4 ; lee ; todos ; iina ; aquí:tele ;
+mkv ; video ; Vídeo Matroska, con sus pistas de sonido y subtítulos ; lee ; todos ; iina ; aquí:tele ;
+webm ; video ; Vídeo WebM ; lee ; todos ; iina ; aquí:tele ;
+avi divx ; video ; Vídeo AVI, de los de antes ; lee ; todos ; iina ; aquí:tele ;
+mov qt mqv ; video ; Vídeo de QuickTime ; lee ; todos ; iina ; aquí:tele ;
+wmv asf ; video ; Vídeo de Windows Media ; lee ; todos ; iina ; aquí:tele ;
+flv f4v ; video ; Vídeo de Flash ; lee ; todos ; iina ; aquí:tele ;
+mpg mpeg m2v mpe m1v mpv ; video ; Vídeo MPEG ; lee ; todos ; iina ; aquí:tele ;
+vob ; video ; Vídeo de un DVD ; lee ; todos ; iina ; aquí:tele ; Va por partes: las demás están a su lado
+ts m2ts mts m2t trp tp ; video ; Vídeo de televisión o de cámara ; lee ; todos ; iina ; aquí:tele ;
+3gp 3g2 ; video ; Vídeo de móvil, de los de antes ; lee ; todos ; iina ; aquí:tele ;
+ogv ogm ogx ; video ; Vídeo Ogg ; lee ; todos ; iina ; aquí:tele ;
+rm rmvb ; video ; Vídeo de RealPlayer ; lee ; todos ; iina ; aquí:tele ;
+mxf ; video ; Vídeo profesional de cámara o de televisión ; lee ; todos ; iina ; aquí:tele ;
+wtv dvr-ms ; video ; Grabación de televisión de Windows ; lee ; todos ; iina ; aquí:tele ;
+rec ; video ; Grabación de un aparato de televisión ; lee ; todos ; iina ; aquí:tele ;
+y4m ; video ; Vídeo sin comprimir ; lee ; todos ; iina ; aquí:tele ;
+h264 h265 hevc h266 vvc av1 vc1 vp8 vp9 obu ivf mjpg mjpeg ; video ; Vídeo sin su envoltorio: solo la imagen ; lee ; todos ; iina ; aquí:tele ;
+nut amv nsv viv fli flc bik smk roq ; video ; Vídeo de un reproductor antiguo ; lee ; todos ; iina ; aquí:tele ;
+swf ; otro ; Animación o juego de Flash ; ejecuta ; todos ; ruffle ; ; Flash ya no existe en los navegadores. Ruffle lo abre sin riesgo
+bdmv mpls clpi ; otro ; Índice de un Blu-ray: el vídeo está en su carpeta «STREAM» ; lee ; todos ; vlc ; ;
+ifo bup ; otro ; Índice de un DVD: el vídeo está en los .vob de al lado ; lee ; todos ; vlc ; ;
+vro evo ; video ; Vídeo de un disco grabado en casa o de un HD DVD ; lee ; todos ; iina ; aquí:tele ;
+braw ; otro ; Vídeo en bruto de una cámara Blackmagic ; lee ; todos ; blackmagic ; ; Solo lo leen los programas de Blackmagic
+mvc ; otro ; La segunda imagen de una película en tres dimensiones ; lee ; todos ; ; ; Sola no se ve: hace falta la película de la que salió
+strm strmlnk ; otro ; Acceso a un vídeo de Internet ; lee ; todos ; ; ; Solo lleva la dirección de un vídeo. Al abrirlo, la verás en Añadir
+dv tod insv lrv gxf ty ; video ; Vídeo de una cámara o de un grabador ; lee ; todos ; iina ; aquí:tele ;
+# Sonido
+mp3 mp2 mp1 mpga mpa ; musica ; Sonido MP3 ; lee ; todos ; vlc ; ;
+flac ; musica ; Música sin pérdida FLAC ; lee ; todos ; vlc ; ;
+m4a m4b m4r ; musica ; Sonido AAC o ALAC de Apple ; lee ; todos ; vlc ; ;
+aac adts ; musica ; Sonido AAC ; lee ; todos ; vlc ; ;
+ogg oga opus spx weba ; musica ; Sonido Ogg ; lee ; todos ; vlc ; ;
+wav w64 rf64 bwf ; musica ; Sonido sin comprimir ; lee ; todos ; audacity ; ;
+aiff aif aifc ; musica ; Sonido sin comprimir de Apple ; lee ; todos ; audacity ; ;
+wma ; musica ; Sonido de Windows Media ; lee ; todos ; vlc ; ;
+ape wv tta tak alac shn ; musica ; Música sin pérdida ; lee ; todos ; vlc ; ;
+aob ; musica ; Sonido de un DVD-Audio ; lee ; todos ; vlc ; ;
+ac4 ; otro ; Sonido de cine Dolby AC-4 ; lee ; todos ; ; ; Ningún programa libre lo sabe oír. Busca lo mismo con otro sonido
+wvc ofc ; otro ; Lo que le falta a una canción comprimida para sonar sin pérdida ; lee ; todos ; ; ; La que suena es la que lleva al lado con el mismo nombre
+dsf dff ; musica ; Música DSD, de un disco SACD ; lee ; todos ; vlc ; ;
+mpc mp+ mka caf ; musica ; Sonido ; lee ; todos ; vlc ; ;
+ac3 ec3 eac3 dts dtshd thd truehd mlp ; musica ; Sonido de cine, de varios canales ; lee ; todos ; vlc ; ;
+amr awb 3ga ; musica ; Nota de voz de un móvil ; lee ; todos ; vlc ; ;
+au snd voc ra gsm ; musica ; Sonido de un sistema antiguo ; lee ; todos ; audacity ; ;
+vqf oma aa3 at3 adx xwma ; musica ; Sonido de una consola o de un reproductor antiguo ; lee ; todos ; vlc ; ;
+mod xm s3m it ; documento ; Música de módulos, de los años ochenta y noventa ; lee ; todos ; vlc ; ;
+mptm stm mtm okt okta 669 nst wow umx ; documento ; Música de módulos poco común ; lee ; todos ; vlc ; ;
+med mmd0 mmd1 mmd2 mmd3 dbm ahx hvl ptm ; documento ; Música de módulos del Amiga y de PC ; lee ; todos ; vlc ; ;
+ult dsm ; otro ; Música de módulos poco común ; lee ; todos ; vlc ; ;
+spc nsf nsfe gbs vgm vgz sid psid sap ay hes kss ym ; documento ; Música de una consola o un ordenador antiguo ; lee ; consola ; vlc ; ;
+psf minipsf psf1 ; documento ; Música de PlayStation ; lee ; consola ; vlc ; ;
+gsf minigsf ; documento ; Música de Game Boy Advance ; lee ; consola ; ; ;
+2sf mini2sf ncsf minincsf ; documento ; Música de Nintendo DS ; lee ; consola ; ; ;
+ssf minissf ; documento ; Música de Sega Saturn ; lee ; consola ; ; ;
+sndh ; documento ; Música de Atari ST ; lee ; consola ; ; ;
+psf2 minipsf2 ; otro ; Música de PlayStation 2 ; lee ; consola ; ; ; Solo suena con el sistema de la consola, que aquí no se imita
+usf miniusf ; otro ; Música de Nintendo 64 ; lee ; consola ; ; ; Es la consola parada en mitad del juego: hace falta imitarla entera, y aquí no se hace
+psflib gsflib 2sflib ncsflib ssflib psf2lib usflib ; otro ; Sonidos que comparten las músicas de un juego ; lee ; consola ; ; ; No suena sola: déjala junto a sus canciones
+ofr ofs ; otro ; Música de OptimFROG, un formato en desuso ; lee ; todos ; ; ; Solo se abre con OptimFROG, el programa con el que se hizo
+sc68 ; otro ; Música de Atari ST o de Amiga, en su envoltorio ; lee ; consola ; foobar2000 ; ; En foobar2000, con su componente «SC68 Decoder»
+aax aa ; otro ; Audiolibro de Audible, protegido ; lee ; todos ; ; ; Solo se oye con la app y la cuenta con las que se compró
+m4p ; otro ; Canción de iTunes, protegida ; lee ; todos ; ; ; Solo se oye con la cuenta con la que se compró
+cue ; documento ; Índice de un disco de música: dice dónde empieza cada canción ; lee ; todos ; vlc ; ;
+m3u m3u8 pls xspf wpl asx ; documento ; Lista de reproducción: dice qué suena, no lo lleva ; lee ; todos ; vlc ; ;
+mid midi kar rmi smf ; documento ; Música escrita para un sintetizador ; lee ; todos ; musescore ; ;
+sf2 sf3 sfz dls ; otro ; Instrumentos para un sintetizador ; lee ; todos ; musescore ; ;
+als alp flp ptx cpr band logicx rpp ; otro ; Proyecto de un estudio de música ; lee ; todos ; ; ; Se abre con el programa en el que se hizo
+aup aup3 ; otro ; Proyecto de Audacity ; lee ; todos ; audacity ; ;
+vst vst3 component aaxplugin clap ; programa ; Instrumento o efecto para un estudio de música ; ejecuta ; todos ; ; ; Va en la carpeta de complementos de tu programa de música
+# Imágenes
+jpg jpeg jpe jfif ; imagen ; Foto JPEG ; lee ; todos ; gimp ; aquí:png,heic,avif,tiff ;
+png apng ; imagen ; Imagen PNG ; lee ; todos ; gimp ; aquí:jpg,heic,avif,tiff ;
+gif ; imagen ; Imagen GIF, que puede moverse ; lee ; todos ; gimp ; aquí:jpg,png ;
+webp ; imagen ; Imagen WebP ; lee ; todos ; gimp ; aquí:jpg,png ;
+heic heif heics hif avci ; imagen ; Foto de iPhone ; lee ; todos ; gimp ; aquí:jpg,png ;
+avif ; imagen ; Imagen AVIF ; lee ; todos ; gimp ; aquí:jpg,png ;
+jxl ; imagen ; Imagen JPEG XL ; lee ; todos ; gimp ; aquí:jpg,png ;
+tif tiff ; imagen ; Imagen TIFF, sin pérdida ; lee ; todos ; gimp ; aquí:jpg,png ;
+bmp dib ; imagen ; Imagen sin comprimir de Windows ; lee ; todos ; gimp ; aquí:jpg,png ;
+svg ; imagen ; Dibujo vectorial: se amplía sin perder ; lee ; todos ; inkscape ; aquí:png ;
+psd psb ; imagen ; Documento de Photoshop, visto sin sus capas ; lee ; todos ; gimp ; aquí:jpg,png ;
+ico ; imagen ; Icono de Windows ; lee ; todos ; gimp ; aquí:png ;
+icns ; imagen ; Icono de macOS ; lee ; mac ; gimp ; aquí:png ;
+dng cr2 cr3 crw nef nrw arw srf sr2 orf rw2 raf pef srw raw 3fr fff iiq mos mrw erf dcr rwl ; imagen ; Foto en bruto de una cámara ; lee ; todos ; rawtherapee ; aquí:jpg,tiff ;
+x3f kdc mef gpr ari r3d ; otro ; Foto en bruto de una cámara poco común ; lee ; todos ; rawtherapee ; con:jpg ;
+exr hdr ; imagen ; Imagen de alto rango, para cine y 3D ; lee ; todos ; gimp ; aquí:jpg,png ;
+jp2 j2k jpx jpf j2c ; imagen ; Imagen JPEG 2000 ; lee ; todos ; gimp ; aquí:jpg,png ;
+tga dds ktx2 astc pvr ; imagen ; Textura de un juego ; lee ; todos ; gimp ; aquí:png ;
+pbm pgm ppm pnm ; imagen ; Imagen sencilla de Unix ; lee ; linux ; gimp ; aquí:png ;
+sgi rgb ; imagen ; Imagen de estaciones de trabajo antiguas ; lee ; todos ; gimp ; aquí:png ;
+fits fts ; imagen ; Foto de un telescopio ; lee ; todos ; jupyter ; ;
+mpo ; imagen ; Foto en tres dimensiones de una cámara ; lee ; todos ; gimp ; aquí:jpg ;
+dcm ; imagen ; Radiografía o prueba médica ; lee ; todos ; horos ; aquí:png ; No sustituye a lo que diga quien la interpreta
+pcx xbm xpm wbmp ras qoi ff pam jif jfi ; imagen ; Imagen poco común ; lee ; todos ; gimp ; con:png ;
+cur ani pict pct ; imagen ; Imagen de un sistema antiguo ; lee ; todos ; gimp ; con:png ;
+ase aseprite ; imagen ; Dibujo de puntos para un juego, con sus capas ; lee ; todos ; gimp ; ;
+dpx cin ; otro ; Fotograma de una película, para montarla ; lee ; todos ; blender ; con:png ;
+ktx ; otro ; Imagen poco común ; lee ; todos ; gimp ; con:png ;
+xcf ; imagen ; Proyecto de GIMP, con sus capas ; lee ; todos ; gimp ; con:png ;
+kra ora ; imagen ; Dibujo de Krita, con sus capas ; lee ; todos ; krita ; con:png ;
+clip procreate afphoto afdesign afpub sai sai2 ; otro ; Proyecto de un programa de dibujo ; lee ; todos ; ; ; Se abre con el programa en el que se hizo
+svgz ; imagen ; Dibujo vectorial comprimido ; lee ; todos ; inkscape ; con:svg,pdf ;
+ai eps epsf ; documento ; Dibujo vectorial para imprenta ; lee ; todos ; inkscape ; con:svg,pdf ;
+wmf emf ; imagen ; Dibujo de Windows ; lee ; windows ; libreoffice ; con:svg,png ;
+cdr cmx ; otro ; Dibujo de CorelDRAW ; lee ; windows ; libreoffice ; con:svg ;
+sketch fig xd ; otro ; Diseño de pantallas ; lee ; mac ; penpot ; ; Se abre con el programa en el que se hizo
+indd qxp qxd pmd sla ; otro ; Maquetación de una revista o un libro ; lee ; todos ; scribus ; con:pdf ;
+idml ; documento ; Maquetación de InDesign ; lee ; todos ; scribus ; con:pdf ;
+lut cube 3dl look icc icm ; otro ; Ajuste de color para foto o vídeo ; lee ; todos ; darktable ; ;
+abr brushset atn grd ; otro ; Pinceles o ajustes de un programa de dibujo ; lee ; todos ; krita ; ;
+xmp ; documento ; Los datos y los retoques de una foto ; lee ; todos ; darktable ; ;
+# Libros y cómics
+epub kepub ; libro ; Libro electrónico ; lee ; todos ; calibre ; con:pdf,mobi ;
+mobi azw azw3 prc ; libro ; Libro de Kindle ; lee ; todos ; calibre ; con:epub ;
+htmlz txtz ; libro ; Libro de Calibre ; lee ; todos ; calibre ; con:epub ;
+opf ncx ; documento ; Los datos o el índice de un libro electrónico ; lee ; todos ; calibre ; ;
+azw4 ; otro ; Libro de Kindle con las páginas de un PDF ; lee ; todos ; calibre ; con:pdf ; Si es comprado, solo lo abre Kindle
+cbc ; otro ; Varios cómics en un solo archivo ; lee ; todos ; calibre ; con:epub ;
+lcpl ; otro ; Vale para descargar un libro prestado ; lee ; todos ; thorium ; ; El libro no va aquí dentro
+fb2 fbz ; libro ; Libro electrónico FictionBook ; lee ; todos ; calibre ; con:epub ;
+kfx azw8 kfx-zip ; otro ; Libro de Kindle de los nuevos ; lee ; todos ; calibre ; ; Si es comprado, solo lo abre Kindle
+acsm ; otro ; Vale para descargar un libro con Adobe Digital Editions ; lee ; todos ; ade ; ; El libro no va aquí dentro
+lit lrf pdb pml tcr snb ; otro ; Libro de un lector antiguo ; lee ; todos ; calibre ; con:epub ;
+ibooks iba ; otro ; Libro de Apple ; lee ; mac ; calibre ; ; Se abre con Libros
+cbz cbr cb7 cbt ; comic ; Cómic ; lee ; todos ; yacreader ; ;
+djvu djv ; libro ; Libro escaneado ; lee ; todos ; djview ; con:pdf ;
+chm ; libro ; Ayuda o libro de Windows ; ejecuta ; windows ; calibre ; con:epub ; En Windows puede ejecutar órdenes. Aquí se lee sin ellas
+zim ; libro ; Enciclopedia o web entera, para leer sin Internet ; lee ; todos ; ; ; Se lee aquí, con buscador por título
+pdf ; documento ; Documento PDF ; lee ; todos ; libreoffice ; ;
+xps oxps ; documento ; Documento de Windows, parecido a un PDF ; lee ; windows ; okular ; con:pdf ;
+ps ; documento ; Documento para impresora ; lee ; todos ; okular ; con:pdf ;
+# Documentos
+txt text nfo diz log ; documento ; Texto ; lee ; todos ; libreoffice ; ;
+md markdown mdown rst adoc textile org ; documento ; Texto con marcas ; lee ; todos ; libreoffice ; ;
+rtf ; documento ; Texto con formato ; lee ; todos ; libreoffice ; con:pdf ;
+doc dot ; documento ; Documento de Word de los de antes ; macros ; todos ; libreoffice ; con:pdf,docx ;
+docx dotx ; documento ; Documento de Word ; lee ; todos ; libreoffice ; con:pdf ;
+docm dotm ; programa ; Documento de Word con macros ; macros ; todos ; libreoffice ; con:pdf ; Las macros son programas. LibreOffice lo abre con ellas apagadas
+odt ott fodt sxw stw ; documento ; Documento de LibreOffice ; lee ; todos ; libreoffice ; con:pdf ;
+xls xlt ; documento ; Hoja de cálculo de Excel de las de antes ; macros ; todos ; libreoffice ; con:xlsx,csv ;
+xlsx xltx ; documento ; Hoja de cálculo de Excel ; lee ; todos ; libreoffice ; con:csv,pdf ;
+xlsm xltm xlam xlsb ; programa ; Hoja de cálculo de Excel con macros ; macros ; todos ; libreoffice ; con:xlsx ; Las macros son programas. LibreOffice la abre con ellas apagadas
+ods ots fods sxc stc ; documento ; Hoja de cálculo de LibreOffice ; lee ; todos ; libreoffice ; con:xlsx,csv ;
+csv tsv tab psv ; documento ; Tabla de datos ; lee ; todos ; libreoffice ; ;
+ppt pps pot ; documento ; Presentación de PowerPoint de las de antes ; macros ; todos ; libreoffice ; con:pdf ;
+pptx ppsx potx ; documento ; Presentación de PowerPoint ; lee ; todos ; libreoffice ; con:pdf ;
+pptm ppsm potm ppam sldm ; programa ; Presentación de PowerPoint con macros ; macros ; todos ; libreoffice ; con:pdf ; Las macros son programas. LibreOffice la abre con ellas apagadas
+odp otp fodp sxi sti ; documento ; Presentación de LibreOffice ; lee ; todos ; libreoffice ; con:pdf ;
+odg otg fodg sxd std ; documento ; Dibujo de LibreOffice ; lee ; todos ; libreoffice ; con:pdf ;
+odf ; documento ; Fórmula de LibreOffice ; lee ; todos ; libreoffice ; con:pdf ;
+pages numbers key ; documento ; Documento de Pages, Numbers o Keynote ; lee ; mac ; ; ; Se ve aquí, y se edita con las apps gratuitas de Apple
+hwp hwpx ; documento ; Documento de Hancom ; lee ; todos ; libreoffice ; con:pdf ;
+wps ; documento ; Documento de Microsoft Works ; lee ; windows ; libreoffice ; con:pdf ;
+wri ; documento ; Documento de Write ; lee ; windows ; libreoffice ; con:pdf ;
+wpd abw lwp ; otro ; Documento de un procesador de textos poco común ; lee ; todos ; libreoffice ; con:pdf ;
+pub ; otro ; Publicación de Microsoft Publisher ; lee ; windows ; libreoffice ; con:pdf ;
+vsdx vsdm vstx vstm ; documento ; Diagrama de Visio ; lee ; windows ; libreoffice ; con:pdf ;
+vsd vss ; otro ; Diagrama de un Visio antiguo ; lee ; windows ; libreoffice ; con:pdf ;
+one onepkg ; otro ; Cuaderno de OneNote ; ejecuta ; windows ; ; ; Puede llevar archivos que ejecutan algo: ábrelo solo si sabes de quién es
+mpp ; otro ; Proyecto de Microsoft Project ; lee ; windows ; projectlibre ; ;
+tex bib sty cls ; documento ; Documento de LaTeX ; lee ; todos ; texstudio ; con:pdf ;
+drawio dia ; otro ; Diagrama ; lee ; todos ; drawio ; con:png ;
+xmind mmap ; otro ; Mapa de ideas ; lee ; todos ; freeplane ; ;
+eml emlx ; documento ; Un correo ; lee ; todos ; thunderbird ; ; Los archivos que lleve se analizan aparte
+msg mbox ; documento ; Correos de Outlook u otro programa ; lee ; todos ; thunderbird ; ; Los archivos que lleven se analizan aparte
+pst ost olm ; otro ; Buzón entero de Outlook ; lee ; todos ; thunderbird ; ;
+vcf vcard ; documento ; Contactos ; ajustes ; todos ; ; ; Aquí solo se ven. Al abrirlo con su app se añaden a Contactos
+ics ical ifb vcs ; documento ; Citas de un calendario ; ajustes ; todos ; ; ; Aquí solo se ven. Al abrirlo con su app se añaden a Calendario
+srt sub ass ssa vtt sbv ttml dfxp smi sami srv3 ytt mpl2 ; documento ; Subtítulos ; lee ; todos ; aegisub ; ; Suelta el archivo encima del vídeo para verlos
+idx sup ; otro ; Subtítulos en imágenes, de un DVD o un Blu-ray ; lee ; todos ; vlc ; ;
+lrc ; documento ; Letra de una canción, con sus tiempos ; lee ; todos ; vlc ; ;
+musicxml mxl ; documento ; Partitura ; lee ; todos ; musescore ; con:pdf ;
+mscz mscx sib gp gp3 gp4 gp5 ptb ly ; otro ; Partitura o tablatura ; lee ; todos ; musescore ; con:pdf ;
+opml ; documento ; Esquema o lista de fuentes ; lee ; todos ; libreoffice ; ;
+gdoc gsheet gslides ; otro ; Acceso a un documento de Google: no lleva nada dentro ; lee ; todos ; ; ; Se abre en el navegador, con tu cuenta
+# Texto de máquinas y código
+json jsonl ndjson geojson json5 ; documento ; Datos en texto ; lee ; todos ; vscodium ; ;
+xml xsl xslt xsd plist ; documento ; Datos en texto con etiquetas ; lee ; todos ; vscodium ; ;
+yaml yml toml ini cfg conf properties env ; documento ; Ajustes de un programa, en texto ; lee ; todos ; vscodium ; ; Puede llevar contraseñas: mira antes de compartirlo
+html htm xhtml mhtml mht ; documento ; Página web guardada ; lee ; todos ; vscodium ; ; Se ve sin ejecutar lo que lleve
+webarchive ; otro ; Página web guardada por Safari ; ejecuta ; mac ; ; ; Se abre con Safari
+css scss less ; documento ; Estilos de una web ; lee ; todos ; vscodium ; ;
+c h cpp cc cxx hpp rs go java kt swift m mm cs vb lua dart scala hs ml clj ex erl zig nim d pas f90 asm r jl sql tsx jsx vue svelte gradle cmake proto graphql diff patch ; documento ; Código fuente ; lee ; todos ; vscodium ; ;
+py pyw rb pl php tcl ; documento ; Código de un programa ; ejecuta ; todos ; vscodium ; ; Aquí solo se lee. Ejecutarlo es ejecutar un programa
+js mjs cjs jse vbs vbe wsf wsh ps1 psm1 psd1 hta ; programa ; Guion que ejecuta órdenes ; ejecuta ; todos ; vscodium ; ; Para leerlo sin ejecutarlo, ábrelo con un editor
+sh bash zsh fish command tool ; programa ; Guion de Terminal: ejecuta órdenes en tu Mac ; ejecuta ; mac ; vscodium ; ; Para leerlo sin ejecutarlo, ábrelo con un editor
+bat cmd ; programa ; Guion de órdenes de Windows ; ejecuta ; windows ; vscodium ; ; En un Mac no hace nada
+ipynb ; documento ; Cuaderno de Python ; lee ; todos ; jupyter ; ;
+scpt applescript scptd workflow action shortcut ; programa ; Automatización de macOS ; ejecuta ; mac ; ; ; Hace cosas en tu Mac: ábrela solo si sabes qué hace
+torrent ; documento ; Torrent: dice qué descargar y de quién ; lee ; todos ; ; ; Suéltalo en la ventana y se descarga
+metalink meta4 ; otro ; Lista de los sitios de los que descargar algo ; lee ; todos ; ; ; Suéltala en la ventana y se descarga
+emulecollection ; otro ; Colección de eMule: una lista de archivos de eD2k ; lee ; todos ; ; ; Suéltala en la ventana y elige qué descargar
+magnet ed2k nzb ; otro ; Lista de lo que hay que descargar ; lee ; todos ; ; ; Pega su enlace en Añadir
+# Letras
+ttf otf ttc otc woff woff2 dfont ; documento ; Tipo de letra ; lee ; todos ; fontforge ; ; Se instala con doble clic en el Finder
+fon fnt pfb pfm afm bdf pcf eot ; otro ; Tipo de letra de un sistema antiguo ; lee ; todos ; fontforge ; con:ttf ;
+# Comprimidos
+zip zipx ; comprimido ; Comprimido ZIP ; lee ; todos ; keka ; ;
+rar r00 r01 r02 r03 ; comprimido ; Comprimido RAR ; lee ; todos ; keka ; ;
+7z ; comprimido ; Comprimido 7z ; lee ; todos ; keka ; ;
+001 002 003 z01 z02 z03 ; comprimido ; Un trozo de algo partido ; lee ; todos ; keka ; ; Hacen falta todos sus trozos
+tar ; comprimido ; Paquete TAR ; lee ; todos ; keka ; ;
+gz tgz ; comprimido ; Comprimido GZIP ; lee ; todos ; keka ; ;
+bz2 tbz tbz2 ; comprimido ; Comprimido BZIP2 ; lee ; todos ; keka ; ;
+xz txz lzma tlz lz ; comprimido ; Comprimido XZ ; lee ; todos ; keka ; ;
+zst tzst ; comprimido ; Comprimido Zstandard ; lee ; todos ; keka ; ;
+lz4 br z taz ; comprimido ; Archivo comprimido ; lee ; todos ; keka ; ;
+cab ; comprimido ; Comprimido de Windows ; lee ; windows ; keka ; ;
+lzh lha arj ; comprimido ; Comprimido de los años noventa ; lee ; todos ; keka ; ;
+cpio cpgz xar wim ; comprimido ; Paquete de sistema ; lee ; todos ; keka ; ;
+sit sitx hqx sea cpt ; otro ; Comprimido de Mac de los de antes ; lee ; mac ; unarchiver ; ;
+ace cba arc zoo uue b64 alz egg zpaq paq8 ; otro ; Comprimido poco común ; lee ; todos ; unarchiver ; ;
+par2 par p01 rev ; otro ; Ayuda para arreglar un comprimido que falle ; lee ; todos ; ; ; Déjalo al lado de su comprimido: se usa solo si hace falta
+sfv md5 sha1 sha256 sha512 asc sig ; documento ; Huellas para comprobar que algo ha llegado bien ; lee ; todos ; ; ;
+# Imágenes de disco
+dmg ; programa ; Imagen de disco de macOS, casi siempre con una app ; ejecuta ; mac ; ; ; Se instala desde aquí, comprobando quién la firma
+iso ; programa ; Imagen de un CD o un DVD ; ejecuta ; todos ; keka ; ; Se monta desde aquí, solo para leer
+img ima ; otro ; Imagen de un disco o de una tarjeta ; lee ; todos ; etcher ; ; Para ponerla en una tarjeta o en un USB
+bin ; modelo ; Datos sin formato conocido: depende de quién los hizo ; lee ; todos ; ; ; Si viene con un .cue, es un CD
+mdf mds nrg ccd cdi uif daa b5t b6t ; otro ; Imagen de un CD o un DVD de otro programa ; lee ; windows ; keka ; con:iso ;
+toast cdr1 sparseimage sparsebundle ; otro ; Imagen de disco de macOS ; lee ; mac ; ; ; Se abre con doble clic en el Finder
+vdi vmdk vhd vhdx qcow2 qcow hdd ova ovf ; otro ; Disco de un ordenador virtual ; lee ; todos ; utm ; ;
+# Programas
+app ; programa ; App de macOS ; ejecuta ; mac ; ; ;
+pkg mpkg ; programa ; Instalador de macOS ; ejecuta ; mac ; ; ;
+ipa ; programa ; App de iPhone ; ejecuta ; ios ; ; ; En un Mac no se instala así
+apk xapk apks apkm aab ; programa ; App de Android ; ejecuta ; android ; ; ; En un Mac no se abre: cópiala a un móvil Android
+exe ; programa ; Programa de Windows ; ejecuta ; windows ; ; ; En un Mac no se abre solo: con «Jugar» o «Abrir aquí», Undaload lo intenta con Mast
+msi ; programa ; Instalador de Windows ; ejecuta ; windows ; ; ; En un Mac no se abre solo: con «Jugar» o «Abrir aquí», Undaload lo intenta con Mast
+msix msixbundle appx appxbundle msp mst ; programa ; Paquete de la tienda de Windows o una actualización ; ejecuta ; windows ; ; ; En un Mac no se abre
+dll sys ocx cpl scr com pif drv ; programa ; Pieza de un programa de Windows ; ejecuta ; windows ; ; ; En un Mac no hace nada
+lnk url inetloc fileloc webloc desktop ; programa ; Acceso directo: lleva a otro sitio ; ejecuta ; todos ; ; ; No lleva nada dentro. Mira a dónde va antes de abrirlo
+reg inf ; programa ; Cambios en los ajustes de Windows ; ejecuta ; windows ; ; ; En un Mac no hace nada
+deb udeb ; programa ; Programa para Debian o Ubuntu ; ejecuta ; linux ; ; ; En un Mac no se instala
+rpm ; programa ; Programa para Fedora u otro Linux ; ejecuta ; linux ; ; ; En un Mac no se instala
+appimage flatpak flatpakref snap run ; programa ; Programa para Linux ; ejecuta ; linux ; ; ; En un Mac no se abre
+jar jnlp ; programa ; Programa de Java ; ejecuta ; todos ; java ; ; Hace falta Java para abrirlo
+war class ; otro ; Pieza de un programa de Java ; ejecuta ; todos ; java ; ;
+air ; otro ; Programa de Adobe AIR ; ejecuta ; todos ; ; ; Adobe AIR ya no se mantiene
+xpi crx safariextz vsix ; otro ; Extensión de un navegador o de un editor ; ejecuta ; todos ; ; ; Se instala desde ese programa
+prefpane saver kext plugin qlgenerator mdimporter terminal ; programa ; Pieza que se añade a macOS ; ejecuta ; mac ; ; ; Cambia tu Mac: instálala solo si sabes de quién es
+mobileconfig ; programa ; Perfil: cambia ajustes del Mac o del iPhone ; ajustes ; mac ; ; ; Quien lo hizo puede controlar parte del aparato
+dylib so o a framework ; otro ; Pieza de un programa, para quien programa ; ejecuta ; todos ; ; ;
+wasm ; otro ; Programa para un navegador ; ejecuta ; todos ; ; ;
+# Juegos y consolas
+nes unf fds ; otro ; Juego de la NES ; lee ; consola ; ares ; ; Necesitas tener el juego original
+sfc smc ; otro ; Juego de la Super Nintendo ; lee ; consola ; ares ; ; Necesitas tener el juego original
+gb gbc gba ; otro ; Juego de Game Boy ; lee ; consola ; ares ; ; Necesitas tener el juego original
+nds dsi ; otro ; Juego de Nintendo DS ; lee ; consola ; melonds ; ; Necesitas tener el juego original
+n64 z64 v64 ; otro ; Juego de Nintendo 64 ; lee ; consola ; ares ; ; Necesitas tener el juego original
+gcm gcz rvz wbfs wad ciso ; otro ; Juego de GameCube o de Wii ; lee ; consola ; dolphin ; ; Necesitas tener el juego original
+3ds cia cci ; otro ; Juego de Nintendo 3DS, o un objeto en tres dimensiones de los de antes ; lee ; consola ; blender ; ; Si es un juego, necesitas tener el original
+smd gen 32x sms gg ; otro ; Juego de una consola de Sega ; lee ; consola ; ares ; ; Necesitas tener el juego original
+gdi cso pbp chd ; otro ; Juego en disco de una consola ; lee ; consola ; ares ; ; Necesitas tener el juego original
+a26 a52 a78 lnx pce ngp ngc ws wsc col int vec ; otro ; Juego de una consola antigua ; lee ; consola ; ares ; ; Necesitas tener el juego original
+d64 t64 tap tzx crt prg adf hdf ipf dsk st stx z80 sna tosec ; otro ; Programa de un ordenador antiguo ; lee ; consola ; retroarch ; ;
+sav srm state mcr mc ; otro ; Partida guardada de un juego ; lee ; consola ; ares ; ; Va en la carpeta de partidas de su emulador
+ips bps ups xdelta ppf ; otro ; Parche para un juego, como una traducción ; lee ; consola ; multipatch ; ; Se aplica sobre el juego original
+pak pk3 pk4 vpk bsp gma mcpack mcworld mcaddon mrpack esp esm ba2 bsa ; otro ; Datos o ampliación de un juego ; lee ; todos ; ; ; Va en la carpeta del juego
+unitypackage uasset umap uproject gmz yyp yyz tscn godot rbxl rbxlx love ; otro ; Proyecto o pieza para hacer juegos ; lee ; todos ; ; ; Se abre con el programa con el que se hacen
+# 3D, planos y mapas
+stl 3mf ; documento ; Pieza en tres dimensiones, para imprimir ; lee ; todos ; prusaslicer,blender ; ;
+obj ply off dae usdz usd usda usdc abc glb gltf ; documento ; Objeto o escena en tres dimensiones ; lee ; todos ; blender ; ;
+mtl ; documento ; Colores de un objeto en tres dimensiones ; lee ; todos ; blender ; ; Va con su .obj
+fbx vrm pmx x3d wrl lwo ; documento ; Objeto o escena en tres dimensiones ; lee ; todos ; blender ; con:glb ;
+vox ; documento ; Dibujo hecho de cubos, muy de juegos ; lee ; todos ; blender ; ;
+max ma mb c4d ; otro ; Objeto o escena en tres dimensiones ; lee ; todos ; blender ; con:glb ;
+blend blend1 ; documento ; Escena de Blender ; lee ; todos ; blender ; ; Puede llevar guiones: Blender pregunta antes de ejecutarlos
+gcode bgcode ; otro ; Instrucciones para una impresora 3D ; lee ; todos ; prusaslicer ; ; Está hecho para una impresora concreta
+step stp iges igs brep fcstd sldprt sldasm ipt iam catpart x_t skp f3d 3dm sat sab ; otro ; Pieza de diseño industrial ; lee ; todos ; freecad ; con:stl ;
+dxf ; documento ; Plano de AutoCAD ; lee ; todos ; librecad ; con:pdf ;
+dwg ; documento ; Plano de AutoCAD ; lee ; todos ; librecad ; con:pdf ;
+dwf ; otro ; Plano de AutoCAD para enseñarlo ; lee ; todos ; librecad ; con:pdf ;
+rvt rfa ifc ; otro ; Plano de un edificio ; lee ; todos ; freecad ; ;
+kicad_pcb kicad_sch sch brd gbr ; otro ; Circuito electrónico ; lee ; todos ; kicad ; ;
+gpx kml kmz tcx ; documento ; Ruta o puntos de un mapa ; lee ; todos ; qgis ; ; Se dibuja sin mapa de fondo, que habría que pedirlo a Internet
+fit ; documento ; Ruta de un reloj o de una bici ; lee ; todos ; qgis ; ; Se dibuja sin mapa de fondo, que habría que pedirlo a Internet
+shp ; documento ; Contornos de un mapa ; lee ; todos ; qgis ; ; Sus datos van en el .dbf de al lado
+dbf ; documento ; Tabla de dBase o de un mapa ; lee ; todos ; dbbrowser ; ;
+gpkg mbtiles ; documento ; Mapa en una base de datos ; lee ; todos ; qgis ; ;
+shx osm pbf ; otro ; Datos de un mapa ; lee ; todos ; qgis ; ;
+las laz e57 pcd ; otro ; Nube de puntos de un escáner ; lee ; todos ; cloudcompare ; ;
+# Datos, ciencia e IA
+gguf ggml safetensors onnx ; modelo ; Modelo de IA ; lee ; todos ; lmstudio ; ;
+pt pth ckpt model ; modelo ; Modelo de IA de PyTorch ; ejecuta ; todos ; ; ; Al cargarlo puede ejecutar órdenes: aquí se mira antes
+mlmodel mlpackage tflite h5 keras pb npz npy pkl joblib ; otro ; Modelo o datos para IA ; ejecuta ; todos ; jupyter ; ; Se usa desde un programa de Python
+sqlite sqlite3 db db3 ; documento ; Base de datos ; lee ; todos ; dbbrowser ; con:csv ;
+duckdb realm fmp12 ; otro ; Base de datos ; lee ; todos ; dbeaver ; con:csv ;
+mdb accdb ; documento ; Base de datos de Access ; macros ; windows ; libreoffice ; con:csv ;
+parquet arrow feather avro orc ; otro ; Tabla de datos muy grande ; lee ; todos ; dbeaver ; con:csv ;
+sav1 dta sas7bdat rdata rds mat nc hdf5 ; otro ; Datos científicos ; lee ; todos ; jupyter ; con:csv ;
+fasta fa fastq bam vcf1 pdb1 cif mol sdf ; otro ; Datos de biología o de química ; lee ; todos ; pymol ; ;
+enex ; otro ; Notas de Evernote ; lee ; todos ; joplin ; ;
+kdbx 1pux ; otro ; Contraseñas guardadas ; secreto ; todos ; keepassxc ; ; No lo compartas con nadie
+pem crt1 cer der p12 pfx key1 ppk gpg pgp ; otro ; Certificado o clave ; secreto ; todos ; ; ; No lo compartas. Al abrirlo se añade a Llaveros
+wallet ; otro ; Monedero de criptomonedas ; secreto ; todos ; ; ; No lo compartas: quien lo tenga puede vaciarlo
+ovpn wg ; otro ; Conexión a una VPN ; ajustes ; todos ; tunnelblick ; ; Quien la dio puede ver por dónde navegas
+# A medias y sobras
+crdownload part partial download opdownload parcial !ut !qb aria2 tmp ; otro ; Descarga a medias de otro programa ; lee ; todos ; ; ; Termínala en el programa que la empezó, o descárgala aquí otra vez
+bak old orig ; otro ; Copia de antes de otro archivo ; lee ; todos ; ; ; Quítale lo último del nombre para saber qué es
+ds_store thumbs lock pid cache ; otro ; Archivo de trabajo de un programa: no sirve para nada más ; lee ; todos ; ; ; Se puede tirar
+dat data bdat ; otro ; Datos de un programa: solo los entiende él ; lee ; todos ; ; ; Si venía en un correo, puede ser un adjunto de Outlook

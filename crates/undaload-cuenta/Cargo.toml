@@ -1,0 +1,24 @@
+[package]
+name = "undaload-cuenta"
+description = "Ventana en la que la persona entra en una web con su cuenta, en un proceso aparte que no guarda nada."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+undaload-idioma.workspace = true
+# WebKit y AppKit por mensajes; mismo rev que rune.
+rune-objc = { workspace = true, features = ["foundation", "app-kit"] }
+# Lo que se dicen la app y la ventana, una línea cada uno.
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2"
+
+[[test]]
+name = "ventana"
+harness = false
+
+[dev-dependencies]
+undaload-encierro.workspace = true

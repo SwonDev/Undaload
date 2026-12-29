@@ -1,0 +1,253 @@
+[
+ {
+  "id": "wesjos/Anima-SexyFeet-Lora",
+  "cardData": {
+   "license": "other",
+   "base_model": [
+    "circlestone-labs/Anima"
+   ],
+   "pipeline_tag": "text-to-image"
+  },
+  "gated": false,
+  "likes": 28,
+  "trendingScore": 25,
+  "sha": "d86c6cfa1d630a365799f0145d8faec0b02a4163",
+  "downloads": 3249,
+  "tags": [
+   "diffusers",
+   "lora",
+   "anima",
+   "style",
+   "diffusion",
+   "text-to-image",
+   "base_model:circlestone-labs/Anima",
+   "base_model:adapter:circlestone-labs/Anima",
+   "license:other",
+   "region:us"
+  ],
+  "pipeline_tag": "text-to-image",
+  "createdAt": "2026-12-01T11:14:19.000Z"
+ },
+ {
+  "id": "aivv73/Anima-Gem-2.9B",
+  "cardData": {
+   "license": "other",
+   "license_name": "circlestone-labs-non-commercial-license",
+   "license_link": "LICENSE.md",
+   "base_model": [
+    "silvermoong/SilvermoonMix-Anima-Evolved",
+    "Gazingstars123/Anima-2.9B",
+    "circlestone-labs/Anima"
+   ],
+   "pipeline_tag": "text-to-image"
+  },
+  "gated": false,
+  "likes": 24,
+  "trendingScore": 24,
+  "sha": "7c9168dc94e6934c6f6f4bb3e5bbd090770056ca",
+  "downloads": 20088,
+  "tags": [
+   "diffusion-single-file",
+   "diffusers",
+   "safetensors",
+   "anime",
+   "pixiv",
+   "2d",
+   "anima",
+   "anima-gem",
+   "comfyui",
+   "forge-neo",
+   "flow-matching",
+   "diffusion-nft",
+   "riemannion",
+   "lora",
+   "text-to-image",
+   "en",
+   "arxiv:2507.12142",
+   "base_model:Gazingstars123/Anima-2.9B",
+   "base_model:adapter:Gazingstars123/Anima-2.9B",
+   "license:other",
+   "region:us"
+  ],
+  "pipeline_tag": "text-to-image",
+  "createdAt": "2026-12-17T17:04:12.000Z"
+ },
+ {
+  "id": "linoyts/Ideogram-4.6-dev-DMD2-2steps",
+  "cardData": {
+   "base_model": "ideogram-ai/Ideogram-4.6-dev",
+   "license": "other",
+   "license_name": "ideogram-4-6-non-commercial",
+   "license_link": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev/blob/main/model_licenses/LICENSE-IDEOGRAM-4-6-NON-COMMERCIAL",
+   "pipeline_tag": "text-to-image"
+  },
+  "gated": false,
+  "likes": 29,
+  "trendingScore": 17,
+  "sha": "71a948e610c03e1945822c07a99b6876291c0327",
+  "downloads": 5981,
+  "tags": [
+   "diffusers",
+   "lora",
+   "ideogram",
+   "text-to-image",
+   "image-editing",
+   "distillation",
+   "dmd",
+   "few-step",
+   "base_model:ideogram-ai/Ideogram-4.6-dev",
+   "base_model:adapter:ideogram-ai/Ideogram-4.6-dev",
+   "license:other",
+   "region:us"
+  ],
+  "pipeline_tag": "text-to-image",
+  "createdAt": "2026-12-14T12:59:01.000Z"
+ },
+ {
+  "id": "lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA",
+  "cardData": {
+   "base_model": "ideogram-ai/Ideogram-4.6-dev",
+   "license": "other",
+   "license_name": "ideogram-4-6-non-commercial",
+   "license_link": "LICENSE",
+   "pipeline_tag": "text-to-image"
+  },
+  "gated": false,
+  "likes": 16,
+  "trendingScore": 13,
+  "sha": "0e0a21847a1848ba62ecf9ed8d95a83db64b01df",
+  "downloads": 624,
+  "tags": [
+   "diffusers",
+   "lora",
+   "text-to-image",
+   "image-to-image",
+   "image-editing",
+   "distillation",
+   "step-distillation",
+   "ideogram",
+   "arxiv:2611.17194",
+   "base_model:ideogram-ai/Ideogram-4.6-dev",
+   "base_model:adapter:ideogram-ai/Ideogram-4.6-dev",
+   "license:other",
+   "region:us"
+  ],
+  "pipeline_tag": "text-to-image",
+  "widgetData": [
+   {
+    "text": "Portrait of a young woman with freckles and windswept auburn hair, soft window light, shallow depth of field, photograph",
+    "output": {
+     "url": "https://huggingface.co/lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA/resolve/main/assets/images/portrait.jpg"
+    }
+   },
+   {
+    "text": "A snow leopard walking along a rocky ridge in falling snow, telephoto wildlife photograph, natural light",
+    "output": {
+     "url": "https://huggingface.co/lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA/resolve/main/assets/images/snowleopard.jpg"
+    }
+   },
+   {
+    "text": "A chalkboard menu on an easel outside a cafe that reads \"TODAY'S SPECIAL\" at the top and \"Flat White $4.50\" below it in ",
+    "output": {
+     "url": "https://huggingface.co/lvladikov/Ideogram-4.6-dev-Distill-3steps-eDMD-LADD-LoRA/resolve/main/assets/images/text_cafe.jpg"
+    }
+   }
+  ],
+  "createdAt": "2026-12-18T16:03:34.000Z"
+ },
+ {
+  "id": "rdg0409/ideogram-4.6-dev-skin-texture-lora",
+  "cardData": {
+   "license": "other",
+   "base_model": "ideogram-ai/ideogram-4.6-dev",
+   "instance_prompt": "skntxtr",
+   "pipeline_tag": "text-to-image"
+  },
+  "gated": false,
+  "likes": 18,
+  "trendingScore": 10,
+  "sha": "8949ffd476bdd3505fb8014133c69f8498117bde",
+  "downloads": 0,
+  "tags": [
+   "lora",
+   "ideogram",
+   "ideogram-4.6-dev",
+   "nano-banana-3",
+   "google-nano-banana-3",
+   "nano-banana",
+   "photorealism",
+   "skin-texture",
+   "portrait",
+   "ai-toolkit",
+   "text-to-image",
+   "license:other",
+   "region:us"
+  ],
+  "pipeline_tag": "text-to-image",
+  "widgetData": [
+   {
+    "text": "Three-quarter length portrait of a 29-year-old woman standing against a textured warm gray plaster wall, wearing a sleev",
+    "output": {
+     "url": "https://huggingface.co/rdg0409/ideogram-4.6-dev-skin-texture-lora/resolve/main/sample_01.png"
+    }
+   },
+   {
+    "text": "Environmental three-quarter portrait of a 47-year-old Black carpenter standing inside a bright woodworking workshop, wea",
+    "output": {
+     "url": "https://huggingface.co/rdg0409/ideogram-4.6-dev-skin-texture-lora/resolve/main/sample_02.png"
+    }
+   },
+   {
+    "text": "Three-quarter seated portrait of a 58-year-old woman resting on a wooden chair inside a sunlit living room, wearing a sh",
+    "output": {
+     "url": "https://huggingface.co/rdg0409/ideogram-4.6-dev-skin-texture-lora/resolve/main/sample_03.png"
+    }
+   }
+  ],
+  "createdAt": "2026-12-14T17:40:32.000Z"
+ },
+ {
+  "id": "Danrisi/lenovo_qwen2.1",
+  "cardData": {
+   "license": "other",
+   "license_name": "qwen-research",
+   "license_link": "https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE",
+   "base_model": [
+    "Qwen/Qwen-Image-2.1"
+   ],
+   "pipeline_tag": "text-to-image"
+  },
+  "gated": false,
+  "likes": 19,
+  "trendingScore": 9,
+  "sha": "1b75c2bc71a335d981bdc0060ffab0931ba24b50",
+  "downloads": 2901,
+  "tags": [
+   "diffusers",
+   "text-to-image",
+   "lora",
+   "realistic",
+   "en",
+   "base_model:Qwen/Qwen-Image-2.1",
+   "base_model:adapter:Qwen/Qwen-Image-2.1",
+   "license:other",
+   "region:us"
+  ],
+  "pipeline_tag": "text-to-image",
+  "widgetData": [
+   {
+    "text": "l3n0v0, amateur photo, low-lit, shot on cheap mobile phone, evening, high iso, shadowed foreground, dark. A 20-year-old ",
+    "output": {
+     "url": "https://huggingface.co/Danrisi/lenovo_qwen2.1/resolve/main/images/Qwen_image_2.1_00298.png"
+    }
+   },
+   {
+    "text": "l3n0v0. George Bush portrait, standing with his gaze directed to the Twin Towers (WTC before 9/11) at dusk, his face is ",
+    "output": {
+     "url": "https://huggingface.co/Danrisi/lenovo_qwen2.1/resolve/main/images/Qwen_image_2.1_00360.png"
+    }
+   }
+  ],
+  "createdAt": "2026-09-24T09:55:33.000Z"
+ }
+]

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Lo que el modo reforzado de macOS quita y Undaload necesita. Lo pone scripts/firmar.sh. Ninguno abre la puerta que ese modo
+  cierra: para que otro programa se meta en la app haría falta com.apple.security.cs.allow-dyld-environment-variables o
+  com.apple.security.cs.disable-library-validation, y ninguno de los dos va. Lo que necesita bibliotecas de fuera, que es la
+  libmpv, lo hace otro programa sin permisos de la persona: macos/reproductor.plist.
+-->
+<plist version="1.0">
+<dict>
+	<!--
+	  Para qué: las reglas del análisis (YARA-X) se convierten en código al momento, en memoria que no va firmada.
+	  Sin él: macOS mata la app al analizar el primer archivo. Con allow-jit, que es más estrecho, también.
+	-->
+	<key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+	<true/>
+	<!--
+	  Para qué: «Al acabar, apagar el Mac». Dormirlo no lo necesita.
+	  Sin él: macOS dice que no sin llegar a preguntar, y el Mac se queda encendido.
+	-->
+	<key>com.apple.security.automation.apple-events</key>
+	<true/>
+</dict>
+</plist>

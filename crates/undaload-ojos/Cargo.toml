@@ -1,0 +1,35 @@
+[package]
+name = "undaload-ojos"
+description = "Lee una web sin enseñarla: Blood Browser enjaulado y sin red, y lo que pide lo trae la app."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# El guion que saca lo que se ve de una página, el filtro y de qué web es cada dirección.
+undaload-navega.workspace = true
+# Lo que Undaload no busca ni abre en ningún sitio.
+undaload-sources = { workspace = true, default-features = false }
+base64 = "0.23"
+# Ya la lleva la app: aquí se trae lo que pide la página, por el intermediario del navegador.
+reqwest = { version = "0.13", features = ["json"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt", "macros", "sync", "time", "io-util", "process"] }
+url = "2"
+# Pasarle las dos tuberías por donde las espera, y medir lo que ocupa.
+libc = "0.2"
+
+# Hace de Blood cuando se arranca con su argumento.
+[[test]]
+name = "jaula"
+harness = false
+
+[[test]]
+name = "mesa"
+harness = false
+
+[dev-dependencies]
+undaload-encierro.workspace = true
+tokio = { version = "1", features = ["rt-multi-thread"] }

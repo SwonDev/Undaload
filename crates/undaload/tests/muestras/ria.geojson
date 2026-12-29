@@ -1,0 +1,1 @@
+{"type": "FeatureCollection", "name": "Islas", "features": [{"type": "Feature", "properties": {"name": "Isla"}, "geometry": {"type": "Polygon", "coordinates": [[[-9, 42], [-8.9, 42], [-8.9, 42.1], [-9, 42]]]}}]}

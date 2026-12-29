@@ -1,0 +1,4 @@
+{"brick_wall_001":{"name":"Brick Wall 001","type":1,"categories":["brick","wall"],"tags":["red"],"authors":{"Autora de Ejemplo":"All"},"date_published":1585605600,"download_count":100,"thumbnail_url":"https://cdn.polyhaven.com/asset_img/thumbs/brick_wall_001.png?width=256&height=256"},
+"dawn_field":{"name":"Dawn Field","type":0,"categories":["skies"],"tags":["sunrise-sunset"],"authors":{},"download_count":500},
+"armchair":{"name":"Arm Chair 01","type":2,"categories":["furniture"],"tags":["chair"],"download_count":7},
+"../fuera":{"name":"Brick fuera","type":1,"download_count":1}}

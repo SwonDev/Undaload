@@ -1,0 +1,11 @@
+[package]
+name = "undaload-encierro"
+description = "En las pruebas y en el visor sin ventana, solo se habla con este Mac."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+libc = "0.2"

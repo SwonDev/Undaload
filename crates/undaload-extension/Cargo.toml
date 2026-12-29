@@ -1,0 +1,21 @@
+[package]
+name = "undaload-extension"
+description = "Ejecuta una extensión de la persona, encerrado y sin nada más que lo que le pasa la app."
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/SwonDev/Undaload"
+publish = false
+
+# Aparte de la app: el intérprete fija versiones que chocan con las suyas, y así lo que lleva se queda en este programa.
+[workspace]
+
+[dependencies]
+# De los autores de Rune. Sin fechas ni números con formato de cada país: eso lo escribe la app.
+psychoscript = { git = "https://github.com/anomalyco/psychoscript", rev = "8e22e3f360341c831c7483b6fa3589da310fd180", default-features = false, features = ["compiler"] }
+serde_json = "1"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

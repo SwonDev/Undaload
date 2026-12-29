@@ -1,0 +1,31 @@
+{
+  "undaload": "tema 1",
+  "nombre": "Almagre",
+  "oscura": {
+    "pagina": "#2c1610",
+    "tinta": "#f8e8df",
+    "acento": "#efb8a0",
+    "aguas": [
+      "#f3c3aa",
+      "#d47a55",
+      "#a34a2c",
+      "#7a5a5c"
+    ]
+  },
+  "clara": {
+    "pagina": "#efcdbb",
+    "tinta": "#2e130b",
+    "acento": "#6f2a17",
+    "aguas": [
+      "#d07a52",
+      "#a8482a",
+      "#74301f",
+      "#5a3a3d"
+    ]
+  },
+  "olas": 0.75,
+  "movimiento": 0.6,
+  "transparencia": 0.4,
+  "esquinas": 0.3,
+  "letra": "sistema"
+}

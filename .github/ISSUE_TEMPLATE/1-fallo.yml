@@ -1,0 +1,82 @@
+name: Algo falla · Something fails
+description: Qué hacías y qué ha pasado. What you were doing and what happened.
+labels: [fallo]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Todo lo que escribas aquí es público.** Quita tu nombre, tus carpetas, tu dirección IP y lo que buscabas o descargabas.
+        **Everything you write here is public.** Remove your name, folders, IP address and what you were searching for or downloading.
+        ¿macOS no te deja abrirla? [Está explicado](https://github.com/SwonDev/Undaload/blob/main/docs/preguntas.md#macos-avisa) · [Explained here](https://github.com/SwonDev/Undaload/blob/main/docs/preguntas.en.md#macos-warns). ¿Es de seguridad? [En privado · In private](https://github.com/SwonDev/Undaload/security/advisories/new).
+  - type: textarea
+    id: pasa
+    attributes:
+      label: Qué pasa · What happens
+      description: |
+        Qué esperabas y qué ha ocurrido. Si sale un mensaje, cópialo tal cual.
+        What you expected and what happened. If there is a message, copy it exactly.
+    validations: { required: true }
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Cómo repetirlo · Steps
+      placeholder: |
+        1. Busco «sintel» · I search for “sintel”
+        2. Pulso «Descargar» en la primera fila · I click Download on the first row
+        3. …
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Undaload · Undaload version
+      description: |
+        En el menú Undaload › Acerca de Undaload. Si falla desde que se actualizó, di también la de antes.
+        In the Undaload menu › About Undaload. If it started after an update, add the version you had before.
+      placeholder: 0.66.1
+    validations: { required: true }
+  - type: input
+    id: macos
+    attributes:
+      label: Versión de macOS · macOS version
+      description: En el menú Apple › Acerca de este Mac. In the Apple menu › About This Mac.
+      placeholder: 27.2.1
+    validations: { required: true }
+  - type: dropdown
+    id: chip
+    attributes:
+      label: Chip
+      options: [M1, M2, M3, M4, M5, Otro · Other]
+    validations: { required: true }
+  - type: dropdown
+    id: donde
+    attributes:
+      label: Dónde · Where
+      options:
+        - Buscar · Search
+        - Asistente · Assistant
+        - Descargas · Downloads
+        - Ver vídeos · Watching videos
+        - Leer o escuchar · Reading or listening
+        - Biblioteca · Library
+        - Compartir · Share
+        - Ajustes · Settings
+        - Instalar o actualizar · Installing or updating
+        - Otro sitio · Somewhere else
+    validations: { required: true }
+  - type: textarea
+    id: diario
+    attributes:
+      label: Diario, si ayuda · Log, if it helps
+      description: |
+        Está en `~/Library/Application Support/Undaload/diario.txt`. Ábrelo, léelo entero y pega solo las líneas de cuando falló. No adjuntes el archivo ni la carpeta.
+        It is at `~/Library/Application Support/Undaload/diario.txt`. Open it, read all of it and paste only the lines from when it failed. Do not attach the file or the folder.
+      render: text
+  - type: checkboxes
+    id: repaso
+    attributes:
+      label: Antes de enviarlo · Before sending
+      options:
+        - label: He leído entero lo que pego y no lleva mi nombre, rutas, claves ni lo que descargaba · I have read everything I am pasting, and it has no name, paths, keys or downloads of mine
+          required: true
+        - label: He buscado si ya estaba contado · I have looked for an existing one
+          required: true

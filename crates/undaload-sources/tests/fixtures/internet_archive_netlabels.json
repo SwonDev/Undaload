@@ -1,0 +1,21 @@
+{
+  "response": {
+    "numFound": 77618,
+    "start": 0,
+    "docs": [
+      {
+        "collection": [
+          "de-dormitor",
+          "netlabels",
+          "fav-kempkeith"
+        ],
+        "creator": "de dormitor",
+        "identifier": "DDN-001_de_dormitor_001",
+        "licenseurl": "http://creativecommons.org/licenses/by-nd/3.0/",
+        "mediatype": "audio",
+        "publicdate": "2012-03-07T11:24:02Z",
+        "title": "DDN-001_de_dormitor_001"
+      }
+    ]
+  }
+}

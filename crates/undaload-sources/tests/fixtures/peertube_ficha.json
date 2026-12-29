@@ -1,0 +1,31 @@
+{
+ "uuid": "2ea82d34-825a-423b-be22-4c4a535af69d",
+ "downloadEnabled": true,
+ "files": [],
+ "streamingPlaylists": [
+  {
+   "files": [
+    {
+     "resolution": {
+      "id": 1080,
+      "label": "1080p"
+     },
+     "size": 162940529,
+     "magnetUri": "magnet:?xs=https%3A%2F%2Fvideo.anartist.org%2Flazy-static%2Ftorrents%2Fd557f002-0e2f-4d55-8410-9ac5ca06d499-1080-hls.torrent&xt=urn:btih:c34b349bad5c847f8d6e61701715cec8e3ea4335&dn=Historia+del+Capitalismo&tr=https%3A%2F%2Fvideo.anartist.org%2Ftracker%2Fannounce&tr=wss%3A%2F%2Fvideo.anartist.org%3A443%2Ftracker%2Fsocket&ws=https%3A%2F%2Fvideo.anartist.org%2Fstatic%2Fstreaming-playlists%2Fhls%2F2ea82d34-825a-423b-be22-4c4a535af69d%2F34f33a80-34c5-4dfb-b873-2a5d23ea01d8-1080-fragmented.mp4",
+     "torrentDownloadUrl": "https://video.anartist.org/download/torrents/d557f002-0e2f-4d55-8410-9ac5ca06d499-1080-hls.torrent",
+     "fileDownloadUrl": "https://video.anartist.org/download/streaming-playlists/hls/videos/2ea82d34-825a-423b-be22-4c4a535af69d-1080-fragmented.mp4"
+    },
+    {
+     "resolution": {
+      "id": 240,
+      "label": "240p"
+     },
+     "size": 25725162,
+     "magnetUri": "magnet:?xs=https%3A%2F%2Fvideo.anartist.org%2Flazy-static%2Ftorrents%2Fec0e2fb6-3d83-45f4-adb6-223624d6bd27-240-hls.torrent&xt=urn:btih:4ab46d66b2fdfb5d4f4415692cc0e801506c96b2&dn=Historia+del+Capitalismo&tr=https%3A%2F%2Fvideo.anartist.org%2Ftracker%2Fannounce&tr=wss%3A%2F%2Fvideo.anartist.org%3A443%2Ftracker%2Fsocket&ws=https%3A%2F%2Fvideo.anartist.org%2Fstatic%2Fstreaming-playlists%2Fhls%2F2ea82d34-825a-423b-be22-4c4a535af69d%2F9c6f6f81-b1f8-45bc-a355-79881e987366-240-fragmented.mp4",
+     "torrentDownloadUrl": "https://video.anartist.org/download/torrents/ec0e2fb6-3d83-45f4-adb6-223624d6bd27-240-hls.torrent",
+     "fileDownloadUrl": "https://video.anartist.org/download/streaming-playlists/hls/videos/2ea82d34-825a-423b-be22-4c4a535af69d-240-fragmented.mp4"
+    }
+   ]
+  }
+ ]
+}

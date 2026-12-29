@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><title>Smart WiFi</title><script src="/comun.js"></script>
+<style>nav[hidden]{display:none}td,th{padding:4px}</style>
+<div id=entrada><h1>Bienvenido</h1><label>Contraseña <input id=clave type=password></label>
+<button onclick="if(clave.value){sessionStorage.dentro=1;location.reload()}">Entrar</button></div>
+<div id=casa hidden><button aria-label="Menú" onclick="lateral.hidden=!lateral.hidden">≡</button>
+<nav id=lateral hidden><ul><li><a href="#">Mi red</a><li><a href="#" onclick="avanza()">Puertos</a>
+<li><a href="#">Cambiar contraseña</a><li><a href="#">Reiniciar</a></ul></nav><p>Tu red WiFi: Casa. Clave: SUPERWIFI1234</p></div>
+<div id=puertos hidden><h2>Puertos</h2><table id=lista><tr><th>Nombre regla de puertos<th>Dirección IP<th>Protocolo<th>Puerto/Rango externo (WAN)<th>Puerto/Rango interno (LAN)<th></tr>
+<tr><td><input name=nom><td><input name=dir><td><select name=pro><option>TCP<option>UDP<option>TCP/UDP</select><td><input name=ext><td><input name=int><td><button type=button onclick="anade()">Añadir</button></tr></table></div>
+<script>
+const v=n=>document.getElementsByName(n)[0];
+function avanza(){if(confirm("Vas a entrar en la configuración avanzada"))sessionStorage.en=1,location.reload()}
+function anade(){if(!/^\d+\.\d+\.\d+\.\d+$/.test(v("dir").value))return alert("Dirección no válida");
+guarda({n:v("nom").value,ip:v("dir").value,p:v("pro").value,e:v("ext").value,i:v("int").value});location.reload()}
+if(sessionStorage.dentro){entrada.remove();(sessionStorage.en?puertos:casa).hidden=false}
+pinta("lista",r=>[r.n,r.ip,r.p,r.e,r.i]);
+</script>

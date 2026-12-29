@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Undaload</title>
+    <link rel="stylesheet" href="panel.css" />
+    <script type="module" src="opciones.js"></script>
+  </head>
+  <body class="opciones">
+    <main>
+      <p id="safari" hidden>Safari no deja que una extensión sepa qué se está descargando. En los enlaces y vídeos sigue estando «Descargar con Undaload», con el botón derecho.</p>
+      <form id="coger">
+        <label class="fila">
+          <span>Ofrecer a Undaload lo que se descargue aquí</span>
+          <input id="si" type="checkbox" role="switch" />
+        </label>
+        <p class="nota">Tú decides cada vez, en Undaload. Mientras tanto lo sigue descargando el navegador, y solo lo deja si dices que sí. No se le dan tus sesiones ni tus cookies: lo que solo se da habiendo entrado, lo descarga el navegador.</p>
+        <fieldset id="cuales">
+          <legend>Cuáles</legend>
+          <label class="fila">
+            <span>Desde</span>
+            <select id="minimo"></select>
+          </label>
+          <label><input type="checkbox" name="tipo" value="programas" /><span>Programas, discos y comprimidos</span></label>
+          <label><input type="checkbox" name="tipo" value="medios" /><span>Vídeo y sonido</span></label>
+          <label><input type="checkbox" name="tipo" value="otros" /><span>Todo lo demás</span></label>
+          <p class="nota">Los archivos .torrent, siempre.</p>
+        </fieldset>
+      </form>
+      <form id="undine">
+        <label class="fila">
+          <span>Que Undine use este navegador</span>
+          <input id="deja" type="checkbox" role="switch" />
+        </label>
+        <p class="nota">Cuando se lo pidas en Undaload, lee una página, escribe y pulsa en ella, en una pestaña aparte y con tus sesiones abiertas. No ve tus contraseñas, y pregunta antes de pagar o enviar algo.</p>
+      </form>
+      <p id="dice" role="status" hidden></p>
+    </main>
+  </body>
+</html>

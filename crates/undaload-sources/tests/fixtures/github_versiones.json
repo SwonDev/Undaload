@@ -1,0 +1,50 @@
+[
+ {
+  "tag_name": "v3.1.6",
+  "name": "v3.1.6",
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2026-12-27T11:10:55Z",
+  "body": "## Bug fixes\r\n- fix: fixed Remote reconnection state and popup open\r\n- fix: fixed Network popup ignoring fixed scale changes (#3832)\r\n- fix: fixed reverse order for the main Disk chart (#3834)\r\n- fix: fixed overlapping variables in the text widget (#3831)\r\n- fix: restored Read and Write columns in the Disk popup (#3828)\r\n- fix: fixed leaking pipe handles in process readers (#3827)\r\n- fix: fixed missing time format setting for Battery details (#3826)\r\n- fix: fixed missing top processes in the Battery popup (#3825)\r\n- fix: fixed frozen Sensors readings in the combined popup (#3818)\r\n\r\n## New features\r\n- feat: added Preview to the Sensors module\r\n- feat: added a global option to keep threshold notifications after recovery (#3816)\r\n- feat: switched the default Network connectivity check to HTTP (#3791)\r\n\r\n## Localization\r\n- lang: added Belarusian translation (#3803)\r\n- lang: improved Korean translation (#3836)\r\n- lang: clarified the Simplified Chinese uptime label (#3835)",
+  "assets": [
+   {
+    "name": "Stats.dmg",
+    "size": 9013507,
+    "digest": "sha256:a6de60051f0d17b01f270c7813c9f2e79942e1dbf272b67c7a2504ba5dfd7026",
+    "browser_download_url": "https://github.com/exelban/stats/releases/download/v3.1.6/Stats.dmg"
+   }
+  ]
+ },
+ {
+  "tag_name": "v3.1.5",
+  "name": "v3.1.5",
+  "draft": false,
+  "prerelease": true,
+  "published_at": "2026-12-20T11:00:48Z",
+  "body": "## Bug fixes\r\n- fix: hid the uninstall button when the fan helper is missing (#3811)\r\n- fix: replaced global keyboard monitoring with RegisterEventHotKey\r\n- fix: fixed memory usage calculation for top processes in the RAM module (#3809)\r\n- fix: fixed APFS Fusion Drive I/O showing zero by combining activity from all storage drivers (#3808)\r\n\r\n## New features\r\n- feat: added persistent history with selectable time ranges to the preview (#1194)\r\n- feat: unified process execution and cleaned up top process readers across modules (#3793)\r\n\r\n## Localization\r\n- lang: removed unused translations\r\n- lang: added missing translations",
+  "assets": [
+   {
+    "name": "Stats.dmg",
+    "size": 8888133,
+    "digest": "sha256:b4fb5f7a64ecb3e990d7b3158eb274acd113f0644c81babbb596b3a371cd6990",
+    "browser_download_url": "https://github.com/exelban/stats/releases/download/v3.1.5/Stats.dmg"
+   }
+  ]
+ },
+ {
+  "tag_name": "v3.1.4",
+  "name": "v3.1.4",
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2026-12-13T10:55:13Z",
+  "body": "## Bug fixes\r\n- fix: fixed the Fastest fan reading (#3792)\r\n- fix: fixed excess menu bar space when the Clock displays shorter text (#3799)\r\n- fix: fixed widget overlapping when changed width in combined modules (#3790)\r\n- fix: hid unavailable temperature and frequency readings in the CPU popup (#3789)\r\n- fix: fixed duplicate Stats instances after an update at login (#3774)\r\n- fix: reclaimed disk space from stale LevelDB records\r\n- fix: kept the ICMP socket closed when Network connectivity checks are inactive (#3787)\r\n- fix: fixed the Disk popup dashboard height to match the other modules\r\n\r\n## New features\r\n- feat: added support for the PD0R DC In Rail Power sensor (#3759)\r\n- feat: replaced the small IPv6 text with a full-size multiline field in the Network popup (#3800)",
+  "assets": [
+   {
+    "name": "Stats.dmg",
+    "size": 8850946,
+    "digest": "sha256:93351889ad1bb2525aa239840c2c53e7f2a2f2381b806e38e87e39b0bb7dce1f",
+    "browser_download_url": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg"
+   }
+  ]
+ }
+]

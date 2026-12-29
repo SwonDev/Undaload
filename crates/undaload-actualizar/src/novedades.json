@@ -1,0 +1,25 @@
+[
+  {
+    "version": "0.66.1",
+    "novedades": [
+      {
+        "titulo": "Cierras, abres y ya es la nueva",
+        "texto": "Se descarga sola mientras haces otra cosa. ¿No arranca? Vuelve la de antes, con tus datos.",
+        "dibujo": "marea",
+        "probar": "version"
+      },
+      {
+        "titulo": "¿Mac nuevo? Te lo llevas todo",
+        "texto": "Un archivo con tus descargas, ajustes y torrents. Lo abres en el otro y sigues por donde ibas.",
+        "dibujo": "traslado",
+        "probar": "copia"
+      },
+      {
+        "titulo": "⌘K, y se lo dices",
+        "texto": "¿Pausar? ¿Buscar? ¿Un ajuste que no encuentras? Escríbelo ahí y dale a Intro.",
+        "dibujo": "atajo",
+        "probar": "paleta"
+      }
+    ]
+  }
+]

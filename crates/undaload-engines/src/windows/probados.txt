@@ -1,0 +1,42 @@
+# título ; cómo de lejos llegó ; memoria que pide, en GB ; quién lo probó
+# Cómo: va, empieza (se abre y no se ha jugado), no, sin-conexion, proteccion.
+# Quién: mast (sus autores, con la 1.0.0, en un M6 con macOS 27.4, 25-dic-2026) o aqui (Undaload, encerrado y sin red,
+# en un M5 Pro con macOS 27.2.1, 26-dic-2026).
+Counter-Strike 2 ; va ; ; mast
+Subnautica 2 ; va ; 12 ; mast
+Deadlock ; va ; ; mast
+Geometry Dash ; va ; ; mast
+DOOM 2016 ; va ; ; mast
+Dead Cells ; va ; ; mast
+Combat Master ; va ; ; mast
+Overwatch 2 ; va ; ; mast
+DREDGE ; va ; ; mast
+Goat Simulator ; va ; ; mast
+Rain World ; va ; ; mast
+Nidhogg 2 ; va ; ; mast
+CONTROL Resonant ; va ; ; mast
+BeamNG.drive ; va ; ; mast
+PEAK ; va ; ; mast
+Ori and the Blind Forest ; va ; ; mast
+Portal 2 ; va ; ; mast
+Mirror's Edge ; va ; ; mast
+Phantom Blade Zero ; va ; ; mast
+Celeste ; va ; ; mast
+DOOM Eternal ; va ; 10 ; mast
+God of War Ragnarök ; va ; ; mast
+Portal with RTX ; no ; ; mast
+# Este, con la 1.0.1: lo cierra su protección.
+AION 2 ; no ; ; mast
+ELDEN RING ; sin-conexion ; ; mast
+ELDEN RING NIGHTREIGN ; sin-conexion ; ; mast
+ARMORED CORE VI FIRES OF RUBICON ; sin-conexion ; ; mast
+Grand Theft Auto V Enhanced ; sin-conexion ; ; mast
+Dune: Awakening ; sin-conexion ; ; mast
+Fall Guys ; proteccion ; ; mast
+THE FINALS ; proteccion ; ; mast
+Riders Republic ; proteccion ; ; mast
+FragPunk ; proteccion ; ; mast
+OpenTTD ; empieza ; ; aqui
+Luanti ; empieza ; ; aqui
+UZDoom ; empieza ; ; aqui
+Cataclysm: Dark Days Ahead ; empieza ; ; aqui

@@ -1,0 +1,43 @@
+{
+ "count": 33,
+ "results": [
+  {
+   "title": "Multivariable Calculus",
+   "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/",
+   "last_modified": "2026-12-22T16:24:32Z",
+   "license_cc": true,
+   "resource_type": "course",
+   "image": {
+    "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/98f7f76b373d20b5c3f849016d8ff5a1_18-02scf10.jpg"
+   },
+   "runs": [
+    {
+     "instructors": [
+      {
+       "full_name": "Prof. Denis Auroux"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Single Variable Calculus",
+   "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/",
+   "last_modified": "2026-12-22T16:29:53Z",
+   "license_cc": true,
+   "resource_type": "course",
+   "image": {
+    "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/7b739fdc0a8fb0302fdbe037fbaa89a3_CHP_secant.jpg"
+   },
+   "runs": [
+    {
+     "instructors": [
+      {
+       "full_name": "Prof. David Jerison"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

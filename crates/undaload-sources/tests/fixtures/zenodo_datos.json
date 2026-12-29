@@ -1,0 +1,73 @@
+{
+ "hits": {
+  "hits": [
+   {
+    "id": 20674,
+    "metadata": {
+     "title": "Relación entre clima institucional y desempeño docente en I.E. 4021 del distrito de Ventanilla - Callao",
+     "publication_date": "2010-01-01",
+     "access_right": "open",
+     "license": {
+      "id": "cc-zero"
+     }
+    },
+    "files": [
+     {
+      "key": "2010_Cuba_Relacion_entre_clima_institucional_y_desempeno_docente_en_la_IE_4021_del_distrito_de_Ventanilla_Callao.sav",
+      "size": 12646
+     }
+    ]
+   },
+   {
+    "id": 21678338,
+    "metadata": {
+     "title": "Statue of Apollo Kitharodos (Apollo  Citharoedus), the Lyre-Player",
+     "publication_date": "2026-07-29",
+     "access_right": "open",
+     "license": {
+      "id": "cc-by-nc-sa-4.0"
+     }
+    },
+    "files": [
+     {
+      "key": "94bd20577503fb8e8ac5bea76b95ed78_normalized.glb",
+      "size": 70815780
+     },
+     {
+      "key": "iiif.json",
+      "size": 2955
+     },
+     {
+      "key": "edm.xml",
+      "size": 5579
+     },
+     {
+      "key": "mets.xml",
+      "size": 6921
+     },
+     {
+      "key": "94bd20577503fb8e8ac5bea76b95ed78_r180.png",
+      "size": 177758
+     }
+    ]
+   },
+   {
+    "id": 1,
+    "metadata": {
+     "title": "Relación entre clima institucional y desempeño docente en I.E. 4021 del distrito de Ventanilla - Callao",
+     "publication_date": "2010-01-01",
+     "access_right": "closed",
+     "license": {
+      "id": "cc-zero"
+     }
+    },
+    "files": [
+     {
+      "key": "2010_Cuba_Relacion_entre_clima_institucional_y_desempeno_docente_en_la_IE_4021_del_distrito_de_Ventanilla_Callao.sav",
+      "size": 12646
+     }
+    ]
+   }
+  ]
+ }
+}

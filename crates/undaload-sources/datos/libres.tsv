@@ -1,0 +1,58 @@
+# Archivos, bibliotecas y catálogos libres que se proponen cuando algo no está en las fuentes de siempre. Solo direcciones y temas:
+# cómo se busca en cada uno lo averigua la app, igual que con cualquier otra web. Una línea por sitio, con tabuladores:
+# dirección, nombre, qué tiene, temas. Cada tema es «palabra» o «palabra=como se dice allí». Con «*», vale para cualquier cosa.
+https://collections.leventhalmap.org	Centro de Mapas Leventhal	Mapas y atlas antiguos	mapa=map plano=map atlas cartografia=map ciudad=city carta=chart nautica=nautical
+https://library.oapen.org	OAPEN	Libros universitarios de acceso abierto	universitario=history academico=history ensayo=essay filosofia=philosophy historia=history politica=politics sociologia=sociology economia=economics derecho=law linguistica=linguistics antropologia=anthropology
+https://directory.doabooks.org	Directorio de Libros en Abierto	Libros académicos libres	academico=history universitario=history ensayo=essay filosofia=philosophy historia=history medicina=medicine ingenieria=engineering derecho=law economia=economics
+https://open.umn.edu/opentextbooks	Open Textbook Library	Libros de texto libres	texto=textbook manual=manual asignatura=mathematics matematicas=mathematics fisica=physics quimica=chemistry biologia=biology curso=course estudiar=study algebra calculo=calculus estadistica=statistics
+https://standardebooks.org	Standard Ebooks	Clásicos en inglés muy bien editados	clasico=mystery novela=novel cuento=stories misterio=mystery aventura=adventure poesia=poetry
+https://bvpb.mcu.es	Biblioteca Virtual del Patrimonio Bibliográfico	Manuscritos y libros antiguos españoles	manuscrito incunable codice mapa partitura
+https://freesound.org	Freesound	Sonidos y efectos grabados por gente de todo el mundo	sonido=rain efecto=door ruido=noise lluvia=rain trueno=thunder ambiente=ambience paso=footsteps grabacion=field
+https://freemusicarchive.org	Free Music Archive	Música libre de todos los estilos	musica=music cancion=song piano jazz electronica=electronic ambiente=ambient folk rock banda=soundtrack
+https://digitalcollections.nypl.org	Colecciones digitales de la Biblioteca de Nueva York	Fotos, láminas, mapas y carteles	foto=photograph fotografia=photograph mapa=map cartel=poster lamina=print postal=postcard moda=fashion grabado=print *
+https://www.artic.edu	Instituto de Arte de Chicago	Obras de arte, muchas de dominio público	arte=art pintura=painting cuadro=painting escultura=sculpture dibujo=drawing grabado=print impresionismo=monet estampa=print
+https://catalog.data.gov	Data.gov	Datos públicos de EE. UU.	dato=climate dataset=climate estadistica=statistics clima=climate censo=census
+https://www.svgrepo.com	SVG Repo	Iconos y dibujos vectoriales	icono=house vector=house svg=house logo=arrow
+https://3d.nih.gov	NIH 3D	Modelos en 3D de medicina y ciencia para imprimir	3d=heart anatomia=heart molecula=protein imprimir=heart
+https://www.e-codices.unifr.ch	e-codices	Manuscritos medievales de Suiza	manuscrito=psalter medieval=psalter codice=codex biblia=bible
+https://www.memoriachilena.gob.cl	Memoria Chilena	Libros, fotos, mapas y prensa de la historia de Chile	chile historia mapa foto=fotografia fotografia prensa periodico=prensa revista literatura poesia
+https://rua.ua.es	Repositorio de la Universidad de Alicante	Trabajos y artículos universitarios en español	tesis articulo=estudio universitario=estudio academico=estudio investigacion historia derecho economia ingenieria educacion turismo
+https://uvadoc.uva.es	Repositorio de la Universidad de Valladolid	Tesis y trabajos universitarios en español	tesis trabajo=estudio universitario=estudio academico=estudio investigacion medicina educacion arquitectura historia
+https://cedec.intef.es	Cedec	Materiales de clase en español	clase=actividad escuela=actividad instituto=actividad colegio=actividad profesor=guia ejercicio=actividad curso=proyecto lengua historia ciencia=ciencias
+https://procomun.intef.es	Procomún	Recursos educativos en español	clase=actividad escuela=actividad colegio=actividad profesor=guia ejercicio=ejercicios historia matematicas ciencia=ciencias lengua
+https://www.mutopiaproject.org	Mutopia	Partituras libres, en PDF y para tocar	partitura=sonata musica=sonata clasica=sonata piano guitarra=guitar violin sonata bach beethoven mozart chopin
+https://noirlab.edu/public	NOIRLab	Fotos y vídeos de astronomía	espacio=galaxy galaxia=galaxy nebulosa=nebula astronomia=nebula telescopio=telescope estrella=star planeta=planet universo=galaxy cometa=comet
+https://openclipart.org	Openclipart	Dibujos vectoriales de dominio público	dibujo=house vector=house ilustracion=flower icono=house svg=house clipart=house
+https://publicdomainvectors.org	Vectores de dominio público	Dibujos e ilustraciones vectoriales	vector=house dibujo=house ilustracion=flower logo=star svg=house
+https://www.naturalearthdata.com	Natural Earth	Mapas del mundo para hacer los tuyos	mapa=map pais=countries frontera=boundaries rio=rivers costa=coastline geografia=physical cartografia=map
+https://www.data.gouv.fr	Datos públicos de Francia	Datos abiertos de Francia	dato=population dataset=population francia=population censo=population transporte=transport
+https://www.hoerspielbox.de	Hoerspielbox	Sonidos y ruidos grabados, para montajes y teatro radiofónico	sonido=Regen efecto=Tür ruido=Wind lluvia=Regen trueno=Donner viento=Wind agua=Wasser puerta=Tür
+https://www.museunacional.cat	Museu Nacional d'Art de Catalunya	Obras de arte catalán, del románico al siglo XX	arte=retrato pintura=retrato cuadro=retrato retrato romanico modernismo cartel dibujo catalan=retrato
+https://www.dialectsarchive.com	International Dialects of English Archive	Grabaciones de acentos del inglés de todo el mundo	acento=english pronunciacion=english dialecto=english ingles=english grabacion=english
+https://data.renfe.com	Renfe Data	Horarios, estaciones y datos de los trenes españoles	tren=estaciones horario=horarios estacion=estaciones ferrocarril=estaciones renfe=estaciones
+https://www.juntadeandalucia.es/datosabiertos/	Datos abiertos de Andalucía	Datos públicos de Andalucía	andalucia=transporte dato=transporte dataset=transporte estadistica=transporte
+https://abertos.xunta.gal	Abertos, datos de Galicia	Datos públicos de Galicia	galicia=transporte dato=transporte dataset=transporte
+https://www.zaragoza.es/sede/portal/datos-abiertos/	Datos abiertos de Zaragoza	Datos y mapas de la ciudad de Zaragoza	zaragoza=transporte dato=transporte dataset=transporte
+https://www.datosabiertos.gob.pe	Datos abiertos del Perú	Datos públicos del Perú	peru=transporte dato=transporte dataset=transporte
+https://data.buenosaires.gob.ar	Datos de Buenos Aires	Datos públicos y mapas de Buenos Aires	aires=transporte argentina=transporte dato=transporte dataset=transporte
+https://catalogodatos.gub.uy	Datos abiertos de Uruguay	Datos públicos de Uruguay	uruguay=transporte dato=transporte dataset=transporte
+https://www.jstage.jst.go.jp	J-STAGE	Revistas científicas japonesas, muchas en abierto	articulo=water cientifico=water paper=water japon=japan japones=japan investigacion=water
+https://www.ine.pt	Instituto Nacional de Estatística	Estadísticas de Portugal	portugal=employment estadistica=employment empleo=employment poblacion=population
+https://ember-energy.org	Ember	Informes y datos de la electricidad en el mundo	energia=solar solar electricidad=electricity eolica=wind carbon=coal renovable=solar
+https://www.radioteca.net	Radioteca	Audios de radios comunitarias de América Latina	radio=historia radionovela=historia audio=historia podcast=historia comunitaria=historia
+https://recherche.smb.museum	Museos estatales de Berlín	Obras y objetos de los museos de Berlín	arte=Porträt pintura=Porträt retrato=Porträt escultura=Skulptur egipto=Ägypten berlin=Berlin arqueologia=Vase
+https://funjdiaz.net	Fundación Joaquín Díaz	Canciones, estampas, pliegos y grabaciones de la tradición oral	folclore=romance tradicional=romance romance estampa pliego cancion=canción copla villancico grabacion=romance
+https://www.radioechoes.com	RadioEchoes	Programas de radio antiguos en inglés	radio=mystery radionovela=mystery serial=mystery misterio=mystery comedia=comedy oeste=western
+https://www.flutetunes.com	Flute Tunes	Partituras de flauta, con su audio	partitura=sonata flauta=sonata sonata minueto=minuet bach=Bach villancico=christmas
+https://thesession.org	The Session	Melodías tradicionales irlandesas, con su partitura	irlandesa=reel irlandes=reel folk=reel partitura=reel tradicional=jig violin=reel gaita=jig
+https://www.ciudadseva.com	Ciudad Seva	Cuentos y poemas en español	cuento=cuento relato=cuento poema=poema poesia=poema literatura=cuento
+https://mediateca.inah.gob.mx	Mediateca del INAH	Fotos, códices, mapas y audios del patrimonio de México	mexico=plaza foto=plaza fotografia=plaza codice arqueologia=templo azteca=templo maya=templo patrimonio=plaza
+https://bibliotecadigital.jcyl.es	Biblioteca Digital de Castilla y León	Libros antiguos, manuscritos y mapas de Castilla y León	castilla=historia leon=historia manuscrito incunable mapa libro=historia prensa=historia
+https://bivaldi.gva.es	Biblioteca Valenciana Digital	Libros, prensa, carteles y fotos valencianos	valencia=historia valenciano=historia cartel=guerra foto=historia prensa=historia manuscrito mapa
+https://texturecan.com	TextureCan	Texturas para modelos en 3D	textura=wood material=wood madera=wood piedra=stone metal ladrillo=brick 3d=wood
+https://3dtextures.me	3D Textures	Texturas con sus mapas, para 3D y juegos	textura=wood material=wood madera=wood piedra=stone metal ladrillo=brick tela=fabric
+https://www.ana-white.com	Ana White	Planos para hacer muebles de madera	carpinteria=table mueble=table mesa=table estanteria=shelf cama=bed madera=table plano=table bricolaje=table
+https://www.pellegrinoartusi.it	Casa Artusi	Las recetas del libro clásico de la cocina italiana	receta=pane cocina=pane italiana=pasta pasta pan=pane postre=torta tarta=torta
+https://www.istat.it	Istat	Estadísticas de Italia	italia=lavoro estadistica=lavoro empleo=lavoro poblacion=popolazione
+https://ocw.ehu.eus	OCW de la Universidad del País Vasco	Cursos universitarios abiertos	curso=matemáticas universidad=matemáticas matematicas=matemáticas fisica=física quimica=química clase=matemáticas
+https://wolnelektury.pl	Wolne Lektury	Clásicos polacos y de otros países, en polaco	polaco=wiersze polonia=wiersze poesia=wiersze novela=powieść libro=powieść

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:dc="http://purl.org/dc/terms/"
+      xmlns:opds="https://specs.opds.io/opds-1.2"
+      xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <id>a08d71c6-fbda-b68f-e805-7383ae209eae</id>
+
+  <link rel="self"
+        href="/catalog/v2/entries?q=wikipedia&amp;lang=spa&amp;count=2"
+        type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start"
+        href="/catalog/v2/root.xml"
+        type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <link rel="up"
+        href="/catalog/v2/root.xml"
+        type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+
+  <title>Filtered Entries (q=wikipedia&amp;lang=spa&amp;count=2)</title>
+  <updated>2026-12-22T16:40:35Z</updated>
+  <totalResults>38</totalResults>
+  <startIndex>0</startIndex>
+  <itemsPerPage>2</itemsPerPage>
+  <entry>
+    <id>urn:uuid:d2587312-c24f-d89f-f46d-54a4a480e3ef</id>
+    <title>Wikipédia</title>
+    <updated>2026-05-18T00:00:00Z</updated>
+    <summary>L&apos;encyclopédie libre</summary>
+    <language>fra</language>
+    <name>wikipedia_fr_all</name>
+    <flavour>maxi</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:yes;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>4587563</articleCount>
+    <mediaCount>4408540</mediaCount>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_fr_all_maxi_2026-05" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-05-18T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_fr_all_maxi_2026-05.zim.meta4" length="55438794752" />
+  </entry>
+  <entry>
+    <id>urn:uuid:8d05c199-62fc-9f34-7ee2-ec17c33dd5b0</id>
+    <title>Wikipedia 100</title>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <summary>Top one hundred Wikipedia articles</summary>
+    <language>eng</language>
+    <name>wikipedia_en_100</name>
+    <flavour>full</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_details:yes;_ftindex:yes;_pictures:yes;_videos:yes</tags>
+    <articleCount>47523</articleCount>
+    <mediaCount>4693</mediaCount>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_en_100_full_2026-11" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-11-18T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_en_100_full_2026-11.zim.meta4" length="364603392" />
+  </entry>
+  <entry>
+    <id>urn:uuid:cf21d0d2-0a67-f755-6136-888b25d88018</id>
+    <title>Wikipedia Médica</title>
+    <updated>2026-10-15T00:00:00Z</updated>
+    <summary>La Enciclopedia medical de Wikipedia</summary>
+    <language>spa</language>
+    <name>wikipedia_es_medicine</name>
+    <flavour>maxi</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:yes;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>56839</articleCount>
+    <mediaCount>31119</mediaCount>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_es_medicine_maxi_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-15T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_es_medicine_maxi_2026-10.zim.meta4" length="468835328" />
+  </entry>
+  <entry>
+    <id>urn:uuid:a65a596a-29d5-a71d-adf6-a4a48fa38d88</id>
+    <title>Wikipedia Médica</title>
+    <updated>2026-10-15T00:00:00Z</updated>
+    <summary>La Enciclopedia medical de Wikipedia</summary>
+    <language>spa</language>
+    <name>wikipedia_es_medicine</name>
+    <flavour>nopic</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:no;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>56839</articleCount>
+    <mediaCount>1756</mediaCount>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_es_medicine_nopic_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-15T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_es_medicine_nopic_2026-10.zim.meta4" length="171179008" />
+  </entry>
+</feed>

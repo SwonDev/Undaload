@@ -1,0 +1,28 @@
+{
+ "collection": {
+  "items": [
+   {
+    "href": "https://images-assets.nasa.gov/video/NDTV000908_Apollo_Digest_Series_Spacecraft for Apollo/collection.json",
+    "data": [
+     {
+      "nasa_id": "NDTV000908_Apollo_Digest_Series_Spacecraft for Apollo",
+      "title": "Apollo Digest Series:  Spacecraft for Apollo",
+      "date_created": "2021-01-30T00:00:00Z",
+      "media_type": "video"
+     }
+    ]
+   },
+   {
+    "href": "https://images-assets.nasa.gov/video/Official Celebration of Apollo 17 50th Anniversary/collection.json",
+    "data": [
+     {
+      "nasa_id": "Official Celebration of Apollo 17 50th Anniversary",
+      "title": "Official Celebration of Apollo 17 50th Anniversary",
+      "date_created": "2022-12-15T00:00:00Z",
+      "media_type": "video"
+     }
+    ]
+   }
+  ]
+ }
+}

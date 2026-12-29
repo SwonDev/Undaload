@@ -1,0 +1,8 @@
+# Claves públicas con las que se firman las versiones de Undaload, una por línea, en hexadecimal.
+# Las escribe `scripts/publicar.sh --crear-clave`. Vale lo firmado con cualquiera de ellas: la segunda
+# es la de reserva, para poder cambiar de clave sin dejar atrás a nadie. Sin ninguna, la app no se
+# pone al día sola.
+# principal
+af2448e5b1e675991e2102b8119ec47fa018f11602090eb3159310538c250731
+# reserva
+5a9dfa4a412f968177020b23eb4210401b361d4221fd5af3b6ba7ab1e3402314

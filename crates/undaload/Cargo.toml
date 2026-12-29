@@ -1,0 +1,101 @@
+[package]
+name = "undaload"
+description = "App nativa macOS de Undaload: búsqueda, ranking y descarga de contenido P2P."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[features]
+# Capturas sin ventana en `--release`. Al desarrollar ya van incluidas.
+visor = ["rune/tooling"]
+
+[dependencies]
+# Solo lo nombra el visor sin ventana: `main` no lo lleva.
+undaload-encierro.workspace = true
+rune.workspace = true
+undaload-ui.workspace = true
+# `main` también hace de vigía de una versión nueva cuando se lo piden.
+undaload-actualizar.workspace = true
+# `main` se convierte en el proceso del reproductor cuando le toca.
+undaload-reproductor.workspace = true
+# Y en el que lee cómics, imágenes, PDF y etiquetas.
+undaload-sistema.workspace = true
+undaload-taller.workspace = true
+undaload-cuenta.workspace = true
+
+[dev-dependencies]
+undaload-engines.workspace = true
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+rune-objc.workspace = true
+# Las teles de mentira (`tests/comun/teles.rs`): su conexión cifrada, sus mensajes y pedir lo que se les pone.
+tokio-rustls = { version = "0.26", default-features = false, features = ["aws_lc_rs", "tls12"] }
+serde_json = "1"
+reqwest = "0.13"
+
+# `AVPlayer` necesita el hilo principal, y el reproductor se arranca a sí mismo con un argumento:
+# el armazón de pruebas se queda con las dos cosas.
+[[test]]
+name = "en_vivo_reproductor"
+harness = false
+
+# La capa de un vídeo HDR es de AppKit: solo existe en el hilo principal.
+[[test]]
+name = "en_vivo_hdr"
+harness = false
+
+# Cada formato de vídeo, con números: también se arranca a sí mismo.
+[[test]]
+name = "en_vivo_formatos"
+harness = false
+
+# La imagen y el sonido, a la vez: también se arranca a sí mismo.
+[[test]]
+name = "en_vivo_a_la_vez"
+harness = false
+
+# El que lee es este mismo programa.
+[[test]]
+name = "visores_lectura"
+harness = false
+
+[[test]]
+name = "de_una_web"
+harness = false
+
+[[test]]
+name = "en_vivo_teles"
+harness = false
+
+[[test]]
+name = "cierre"
+harness = false
+
+[[test]]
+name = "en_vivo_continuar"
+harness = false
+
+# El proceso que lee etiquetas y el que suena son este mismo programa con un argumento.
+[[test]]
+name = "en_vivo_musica"
+harness = false
+
+# Pone el icono de verdad en la barra de menús, y eso solo lo puede hacer el hilo principal.
+[[test]]
+name = "en_vivo_barra"
+harness = false
+
+[[test]]
+name = "comprimidos"
+harness = false
+
+# Dos copias de la app a la vez: cada una es este mismo programa con un argumento.
+[[test]]
+name = "en_vivo_carpetas"
+harness = false
+
+# Se maneja desde un navegador de móvil: es la app sirviendo su página.
+[[test]]
+name = "en_vivo_casa"
+harness = false

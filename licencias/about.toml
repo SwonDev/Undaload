@@ -1,0 +1,53 @@
+# Licencias que se admiten en lo que lleva dentro la app. Lo lee `scripts/licencias.py` con
+# cargo-about: si una dependencia trae otra, falla. Antes de añadir una aquí hay que leer qué pide.
+accepted = [
+    "0BSD",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "BSL-1.0",
+    "CC0-1.0",
+    "ISC",
+    "MIT",
+    "MIT-0",
+    "Unicode-3.0",
+    "Unlicense",
+    "Zlib",
+]
+targets = ["aarch64-apple-darwin", "x86_64-apple-darwin"]
+# Las pruebas no van en la app, y los guiones de compilación tampoco.
+ignore-dev-dependencies = true
+ignore-build-dependencies = true
+private = { ignore = true }
+
+# MPL-2.0 obliga a publicar los cambios hechos en sus archivos: se usan sin tocarlos.
+[attohttpc]
+accepted = ["MPL-2.0"]
+
+[option-ext]
+accepted = ["MPL-2.0"]
+
+[selectors]
+accepted = ["MPL-2.0"]
+
+[dtoa-short]
+accepted = ["MPL-2.0"]
+
+[cssparser-macros]
+accepted = ["MPL-2.0"]
+
+[cssparser]
+accepted = ["MPL-2.0"]
+
+# Las letras Inter e IBM Plex Mono: la OFL deja incluirlas en un programa, no venderlas sueltas.
+[rune-text-fonts]
+accepted = ["MIT", "OFL-1.1"]
+
+# La lista de autoridades de certificación de Mozilla. Son datos, no código.
+[webpki-roots]
+accepted = ["CDLA-Permissive-2.0"]
+
+# Las tablas del JPEG son del Independent JPEG Group. Es permisiva: pide decir que son suyas, y lo dice la lista.
+[jpeg-encoder]
+accepted = ["MIT", "IJG"]

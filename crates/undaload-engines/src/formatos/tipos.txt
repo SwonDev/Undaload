@@ -1,0 +1,183 @@
+# identificador que le da macOS ; extensiones ; importado ; tipo MIME, si lo dicen las webs
+# Lo que macOS conoce sin ninguna app puesta (macOS 27). Lo que no está aquí lo declara la app: ver finder.rs.
+public.mpeg-4 ; mp4
+com.apple.m4v-video ; m4v
+org.webmproject.webm ; webm
+public.avi ; avi
+com.apple.quicktime-movie ; mov qt
+com.microsoft.windows-media-wmv ; wmv
+com.microsoft.advanced-systems-format ; asf
+com.adobe.flash.video ; flv f4v
+public.mpeg ; mpg mpeg mpe
+public.mpeg-2-video ; m2v
+public.mpeg-2-transport-stream ; ts
+public.avchd-mpeg-2-transport-stream ; m2ts mts
+public.3gpp ; 3gp
+public.3gpp2 ; 3g2
+com.real.realmedia ; rm
+com.real.realmedia-vbr ; rmvb
+org.smpte.mxf ; mxf
+public.flc-animation ; fli flc
+public.dv-movie ; dv
+public.mp3 ; mp3 mpga
+public.mp2 ; mp2
+org.xiph.flac ; flac
+com.apple.m4a-audio ; m4a
+com.apple.protected-mpeg-4-audio-b ; m4b
+com.apple.mpeg-4-ringtone ; m4r
+public.aac-audio ; aac adts
+org.xiph.ogg-audio ; ogg oga opus
+com.microsoft.waveform-audio ; wav bwf
+com.sony.wave64 ; w64
+public.aiff-audio ; aiff aif
+public.aifc-audio ; aifc
+com.microsoft.windows-media-wma ; wma
+com.apple.coreaudio-format ; caf
+public.ac3-audio ; ac3
+public.enhanced-ac3-audio ; ec3 eac3
+org.3gpp.adaptive-multi-rate-audio ; amr
+public.au-audio ; au snd
+com.real.realaudio ; ra
+public.m3u-playlist ; m3u m3u8
+public.pls-playlist ; pls
+com.microsoft.advanced-stream-redirector ; asx
+public.midi-audio ; mid midi kar
+public.jpeg ; jpg jpeg jpe
+public.png ; png
+com.compuserve.gif ; gif
+org.webmproject.webp ; webp
+public.heic ; heic
+public.heif ; heif hif
+public.heics ; heics
+public.avci ; avci
+public.avif ; avif
+public.jpeg-xl ; jxl
+public.tiff ; tif tiff
+com.microsoft.bmp ; bmp dib
+public.svg-image ; svg
+com.adobe.photoshop-image ; psd
+com.adobe.photoshop-large-image ; psb
+com.microsoft.ico ; ico
+com.apple.icns ; icns
+com.adobe.raw-image ; dng
+com.canon.cr2-raw-image ; cr2
+com.canon.cr3-raw-image ; cr3
+com.canon.crw-raw-image ; crw
+com.nikon.raw-image ; nef
+com.nikon.nrw-raw-image ; nrw
+com.sony.arw-raw-image ; arw
+com.sony.raw-image ; srf
+com.sony.sr2-raw-image ; sr2
+com.olympus.raw-image ; orf
+com.panasonic.rw2-raw-image ; rw2
+com.fuji.raw-image ; raf
+com.pentax.raw-image ; pef
+com.samsung.raw-image ; srw
+com.panasonic.raw-image ; raw
+com.hasselblad.3fr-raw-image ; 3fr
+com.hasselblad.fff-raw-image ; fff
+com.phaseone.raw-image ; iiq
+com.leafamerica.raw-image ; mos
+com.konicaminolta.raw-image ; mrw
+com.epson.raw-image ; erf
+com.kodak.raw-image ; dcr
+com.leica.rwl-raw-image ; rwl
+com.ilm.openexr-image ; exr
+public.radiance ; hdr
+public.jpeg-2000 ; jp2 j2k jpx jpf j2c
+com.truevision.tga-image ; tga
+com.microsoft.dds ; dds
+org.khronos.ktx2 ; ktx2
+org.khronos.astc ; astc
+public.pvr ; pvr
+public.pbm ; pbm pgm ppm
+com.sgi.sgi-image ; sgi
+public.mpo-image ; mpo
+org.nema.dicom ; dcm
+org.idpf.epub-container ; epub
+com.adobe.pdf ; pdf
+com.adobe.encapsulated-postscript ; eps
+com.adobe.postscript ; ps
+public.plain-text ; txt text
+com.apple.log ; log
+net.daringfireball.markdown ; md markdown
+public.rtf ; rtf
+com.microsoft.word.doc ; doc
+com.microsoft.word.dot ; dot
+org.openxmlformats.wordprocessingml.document ; docx
+org.openxmlformats.wordprocessingml.template ; dotx
+org.oasis-open.opendocument.text ; odt
+org.oasis-open.opendocument.text-template ; ott
+com.microsoft.excel.xls ; xls
+com.microsoft.excel.xlt ; xlt
+org.openxmlformats.spreadsheetml.sheet ; xlsx
+org.openxmlformats.spreadsheetml.template ; xltx
+org.oasis-open.opendocument.spreadsheet ; ods
+org.oasis-open.opendocument.spreadsheet-template ; ots
+public.comma-separated-values-text ; csv
+public.tab-separated-values-text ; tsv
+com.microsoft.powerpoint.ppt ; ppt
+com.microsoft.powerpoint.pps ; pps
+com.microsoft.powerpoint.pot ; pot
+org.openxmlformats.presentationml.presentation ; pptx
+org.openxmlformats.presentationml.slideshow ; ppsx
+org.openxmlformats.presentationml.template ; potx
+org.oasis-open.opendocument.presentation ; odp
+org.oasis-open.opendocument.presentation-template ; otp
+com.apple.iwork.pages.sffpages ; pages
+com.apple.iwork.numbers.sffnumbers ; numbers
+com.apple.iwork.keynote.sffkey ; key
+org.w3.webvtt ; vtt
+public.json ; json
+public.ndjson ; ndjson
+public.geojson ; geojson
+public.xml ; xml
+com.apple.property-list ; plist
+public.yaml ; yaml yml
+public.html ; html htm
+public.xhtml ; xhtml
+public.css ; css
+public.c-source ; c
+public.c-header ; h
+public.c-plus-plus-source ; cpp cc cxx
+public.c-plus-plus-header ; hpp
+com.sun.java-source ; java
+public.swift-source ; swift
+public.objective-c-source ; m
+public.objective-c-plus-plus-source ; mm
+public.pascal-source ; pas
+public.fortran-90-source ; f90
+com.apple.rez-source ; r
+public.patch-file ; diff patch
+public.python-script ; py
+public.ruby-script ; rb
+public.perl-script ; pl
+public.php-script ; php
+public.truetype-ttf-font ; ttf
+public.opentype-font ; otf
+public.truetype-collection-font ; ttc
+public.opentype-collection-font ; otc
+com.apple.truetype-datafork-suitcase-font ; dfont
+public.zip-archive ; zip
+org.7-zip.7-zip-archive ; 7z
+public.tar-archive ; tar
+org.gnu.gnu-zip-archive ; gz
+org.gnu.gnu-zip-tar-archive ; tgz
+public.bzip2-archive ; bz2
+public.tar-bzip2-archive ; tbz tbz2
+org.tukaani.xz-archive ; xz
+org.tukaani.tar-xz-archive ; txz
+public.z-archive ; z
+com.microsoft.cab ; cab
+public.cpio-archive ; cpio
+com.apple.bom-compressed-cpio ; cpgz
+com.apple.xar-archive ; xar
+# Los que macOS no trae y ya tienen nombre de quien los hizo.
+org.matroska.mkv ; mkv ; importado
+org.matroska.mka ; mka ; importado
+org.xiph.ogg-video ; ogv ogm ogx ; importado
+com.rarlab.rar-archive ; rar ; importado
+org.bittorrent.torrent ; torrent ; importado ; application/x-bittorrent
+org.metalinker.metalink ; metalink ; importado ; application/metalink+xml
+org.metalinker.meta4 ; meta4 ; importado ; application/metalink4+xml
+org.emule-project.collection ; emulecollection ; importado ; application/x-emulecollection

@@ -1,0 +1,38 @@
+<?xml version="1.0" ?>
+<rss version="2.0">
+
+<channel>
+<title>Fedora Torrent</title>
+<link>https://torrent.fedoraproject.org/</link>
+<description>RSS feed for Fedora</description>
+<language>en-us</language>
+<copyright>admin at fedoraproject.org</copyright>
+<ttl>60</ttl>
+
+<item>
+            <title>Fedora KDE Desktop Live x86_64 44</title>
+            <link>https://torrent.fedoraproject.org/torrents/Fedora-KDE-Desktop-Live-x86_64-44.torrent</link>
+            <pubDate>Tue, 28 Apr 2026 00:00:00</pubDate>
+           </item><item>
+            <title>Fedora Server dvd x86_64 44</title>
+            <link>https://torrent.fedoraproject.org/torrents/Fedora-Server-dvd-x86_64-44.torrent</link>
+            <pubDate>Tue, 28 Apr 2026 00:00:00</pubDate>
+           </item><item>
+            <title>Fedora Workstation Live x86_64 44</title>
+            <link>https://torrent.fedoraproject.org/torrents/Fedora-Workstation-Live-x86_64-44.torrent</link>
+            <pubDate>Tue, 28 Apr 2026 00:00:00</pubDate>
+           </item><item>
+            <title>Fedora KDE Desktop Live x86_64 45</title>
+            <link>https://torrent.fedoraproject.org/torrents/Fedora-KDE-Desktop-Live-x86_64-45.torrent</link>
+            <pubDate>Tue, 03 Nov 2026 00:00:00</pubDate>
+           </item><item>
+            <title>Fedora Server dvd x86_64 45</title>
+            <link>https://torrent.fedoraproject.org/torrents/Fedora-Server-dvd-x86_64-45.torrent</link>
+            <pubDate>Tue, 03 Nov 2026 00:00:00</pubDate>
+           </item><item>
+            <title>Fedora Workstation Live x86_64 45</title>
+            <link>https://torrent.fedoraproject.org/torrents/Fedora-Workstation-Live-x86_64-45.torrent</link>
+            <pubDate>Tue, 03 Nov 2026 00:00:00</pubDate>
+           </item>
+</channel>
+</rss>

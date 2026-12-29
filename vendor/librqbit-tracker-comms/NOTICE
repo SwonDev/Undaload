@@ -1,0 +1,20 @@
+Este directorio es una copia modificada de crates/librqbit de BoltTorrent
+(https://github.com/Piwqust/BoltTorrent), que a su vez modifica rqbit. Atribución de origen, tal como
+figura en su NOTICE:
+
+  BoltTorrent
+  Copyright 2026 Piwqust
+
+  The engine crates that come from rqbit [...] and vendor/librqbit-utp remain under the Apache
+  License, Version 2.0 (text in LICENSE-APACHE).
+
+  BoltTorrent is built on rqbit (https://github.com/ikatson/rqbit), version 9.1.0,
+  Copyright 2021 Igor Katson, licensed under the Apache License, Version 2.0.
+  The crates under crates/librqbit, crates/librqbit_core, crates/librqbit_lsd, crates/bencode,
+  crates/buffers, crates/clone_to_owned, crates/sha1w, crates/peer_binary_protocol, crates/dht,
+  crates/tracker_comms and crates/upnp come from rqbit; crates/dualstack_sockets comes from
+  librqbit-dualstack-sockets 0.7.0 (https://github.com/ikatson/librqbit-dualstack-sockets),
+  Copyright Igor Katson, Apache-2.0. vendor/librqbit-utp is librqbit-utp 0.7.0
+  (https://github.com/ikatson/librqbit-utp), Copyright 2021 Igor Katson, Apache-2.0.
+
+Las modificaciones de Undaload están en PROCEDENCIA.md y marcadas con «Undaload:» en el código.

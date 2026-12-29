@@ -1,0 +1,16 @@
+nombre: Compartido por día
+clase: medidor
+lee: compartido
+hace: nada
+red: nada
+para: 1
+---
+function haz(e) {
+  const dias = e.compartido.slice(-7);
+  const nombres = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
+  const cual = (dia) => nombres[new Date(dia + "T00:00Z").getUTCDay()];
+  return { piezas: [
+    { tipo: "cifra", titulo: "Compartido estos siete días", valor: dias.reduce((s, d) => s + d.subido, 0), formato: "bytes" },
+    { tipo: "barras", titulo: "Por día", formato: "bytes", datos: dias.map((d) => ({ nombre: cual(d.dia), valor: d.subido })) },
+  ] };
+}

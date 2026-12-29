@@ -1,0 +1,31 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      paper:
+        specifier: 0.17.0
+        version: 0.17.0
+      paperjs-offset:
+        specifier: 2.2.2
+        version: 2.2.2
+
+packages:
+
+  paper@0.17.0:
+    resolution: {integrity: sha512-AWHQVUNScPN/swbCg0wwb2bTerMieraol76Fpn1s+7Zw7R6mMyI0QltMkj/XOS3Jv+9785q0p4eLsYggn63ZQw==}
+    engines: {node: '>=8.0.0'}
+
+  paperjs-offset@2.2.2:
+    resolution: {integrity: sha512-GCiPvZ83eKXqNM+RAOpg1wZiCPBw5FWEOIDs6fNGEVPWSiWULsWWzPeN1IT/BaQ9FkdsOqNWtbPWaiWLHTX2yg==}
+
+snapshots:
+
+  paper@0.17.0: {}
+
+  paperjs-offset@2.2.2: {}

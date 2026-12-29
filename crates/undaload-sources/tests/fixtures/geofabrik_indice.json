@@ -1,0 +1,53 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "andorra",
+    "name": "Andorra",
+    "iso3166-1:alpha2": [
+     "AD"
+    ],
+    "parent": "europe",
+    "urls": {
+     "poly": "https://download.geofabrik.de/europe/andorra/andorra.poly",
+     "geojson": "https://download.geofabrik.de/europe/andorra/andorra.geojson",
+     "mbtiles": "https://download.geofabrik.de/europe/andorra/andorra-shortbread-1.0.mbtiles",
+     "pbf": "https://download.geofabrik.de/europe/andorra/andorra-latest.osm.pbf",
+     "updates": "https://download.geofabrik.de/europe/andorra/updates",
+     "gpkg": "https://download.geofabrik.de/europe/andorra/andorra-latest-free.gpkg.zip",
+     "shp": "https://download.geofabrik.de/europe/andorra/andorra-latest-free.shp.zip",
+     "taginfo": "https://taginfo.geofabrik.de/europe:andorra",
+     "pbf-internal": "https://osm-internal.download.geofabrik.de/europe/andorra/andorra-latest-internal.osm.pbf",
+     "history": "https://osm-internal.download.geofabrik.de/europe/andorra/andorra-internal.osh.pbf"
+    }
+   },
+   "geometry": null
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "id": "spain",
+    "name": "Spain",
+    "special_regions": [
+     "canary-islands"
+    ],
+    "iso3166-1:alpha2": [
+     "ES"
+    ],
+    "parent": "europe",
+    "urls": {
+     "poly": "https://download.geofabrik.de/europe/spain/spain.poly",
+     "geojson": "https://download.geofabrik.de/europe/spain/spain.geojson",
+     "pbf": "https://download.geofabrik.de/europe/spain/spain-latest.osm.pbf",
+     "updates": "https://download.geofabrik.de/europe/spain/updates",
+     "taginfo": "https://taginfo.geofabrik.de/europe:spain",
+     "pbf-internal": "https://osm-internal.download.geofabrik.de/europe/spain/spain-latest-internal.osm.pbf",
+     "history": "https://osm-internal.download.geofabrik.de/europe/spain/spain-internal.osh.pbf"
+    }
+   },
+   "geometry": null
+  }
+ ]
+}

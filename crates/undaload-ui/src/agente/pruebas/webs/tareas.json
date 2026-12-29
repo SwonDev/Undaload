@@ -1,0 +1,381 @@
+[
+ {
+  "encargo": "Busca «mapas antiguos» y abre la ficha de «Atlas de Teixeira».",
+  "paginas": {
+   "/": "<header><nav><a href=/>Inicio</a> <a href=/ayuda>Ayuda</a> <a href=/contacto>Contacto</a></nav></header><form action=/busca><input type=search name=q aria-label='Buscar en el catálogo'><button>Buscar</button></form>",
+   "/busca": "<header><nav><a href=/>Inicio</a> <a href=/ayuda>Ayuda</a> <a href=/contacto>Contacto</a></nav></header><h1>Resultados para {{q}}</h1><article><h3>Mapas del cielo</h3><p>1801</p><a href='/f/1'>Ver ficha</a></article><article><h3>Atlas de Teixeira</h3><p>1634</p><a href='/f/2'>Ver ficha</a></article><article><h3>Portulanos</h3><p>1502</p><a href='/f/3'>Ver ficha</a></article>",
+   "/f/2": "<header><nav><a href=/>Inicio</a> <a href=/ayuda>Ayuda</a> <a href=/contacto>Contacto</a></nav></header><h1>Atlas de Teixeira</h1><p>Signatura A-22</p>"
+  },
+  "acaba_en": "/f/2"
+ },
+ {
+  "encargo": "Busca «faro» y ordena los resultados por fecha.",
+  "paginas": {
+   "/": "<form action=/r><input name=q placeholder='¿Qué buscas?'><button>Ir</button></form>",
+   "/r": "<h1>{{q}}</h1><form action=/r><input type=hidden name=q value='{{q}}'><label>Orden <select name=orden onchange='form.submit()'><option value=rel>Relevancia<option value=fecha>Fecha</select></label></form><script>document.querySelector('select').value='{{orden}}'||'rel'</script><p>Orden: {{orden}}</p>"
+  },
+  "salio": [
+   "orden=fecha"
+  ]
+ },
+ {
+  "encargo": "Busca «tren» y filtra para ver solo los vídeos.",
+  "paginas": {
+   "/": "<input id=q aria-label=Buscar><button onclick='location=\"/r?q=\"+encodeURIComponent(q.value)'>Buscar</button>",
+   "/r": "<h1>{{q}}</h1><fieldset><legend>Tipo</legend><label><input type=checkbox onchange='filtra(this)' value=foto> Fotos</label><label><input type=checkbox onchange='filtra(this)' value=video> Vídeos</label></fieldset><p id=e>Todo</p><script>function filtra(c){document.getElementById('e').textContent=c.checked?'Solo '+c.value:'Todo'}</script>"
+  },
+  "dice": "Solo video"
+ },
+ {
+  "encargo": "Busca «gaviota» y ve a la tercera página de resultados.",
+  "paginas": {
+   "/": "<form action=/r/1><input name=q aria-label=Buscar><button>Buscar</button></form>",
+   "/r/1": "<h1>Página 1</h1><p>Ave 1</p><a href=/r/2>2</a> <a href=/r/3>3</a> <a href=/r/4>4</a> <a href=/r/2>Siguiente</a>",
+   "/r/2": "<h1>Página 2</h1><p>Ave 2</p><a href=/r/1>1</a> <a href=/r/3>3</a> <a href=/r/4>4</a> <a href=/r/3>Siguiente</a>",
+   "/r/3": "<h1>Página 3</h1><p>Ave 3</p><a href=/r/1>1</a> <a href=/r/2>2</a> <a href=/r/4>4</a> <a href=/r/4>Siguiente</a>",
+   "/r/4": "<h1>Página 4</h1><p>Ave 4</p><a href=/r/1>1</a> <a href=/r/2>2</a> <a href=/r/3>3</a> "
+  },
+  "acaba_en": "/r/3"
+ },
+ {
+  "encargo": "Encuentra en qué sala está el cuadro «La tormenta» y deja abierta su ficha.",
+  "paginas": {
+   "/": "<p>Elige una planta</p><a href=/p1>Planta 1</a><a href=/p2>Planta 2</a>",
+   "/p1": "<h1>Planta 1</h1><a href=/>Volver al inicio</a><ul><li>El puerto<li>Retrato</ul>",
+   "/p2": "<h1>Planta 2</h1><a href=/c/7>La tormenta</a><a href=/c/8>El río</a>",
+   "/c/7": "<h1>La tormenta</h1><p>Sala 24</p>"
+  },
+  "acaba_en": "/c/7"
+ },
+ {
+  "encargo": "Pon el precio máximo en 50 y aplica el filtro.",
+  "paginas": {
+   "/": "<form action=/r><label>Precio máximo <input type=number name=max></label><label>Marca <input name=marca></label><button>Aplicar filtros</button></form>",
+   "/r": "<h1>Hasta {{max}} €</h1>"
+  },
+  "salio": [
+   "max=50"
+  ]
+ },
+ {
+  "encargo": "Quiero ver los trenes de Madrid a Sevilla del 15 de enero de 2027.",
+  "paginas": {
+   "/": "<form action=/t><label>Origen <input name=de></label><label>Destino <input name=a></label><label>Fecha <input type=date name=dia></label><button>Buscar trenes</button></form>",
+   "/t": "<h1>De {{de}} a {{a}}, {{dia}}</h1><p>08:00 y 12:30</p>"
+  },
+  "salio": [
+   "de=Madrid",
+   "a=Sevilla",
+   "dia=2027-01-15"
+  ]
+ },
+ {
+  "encargo": "Elige la provincia de Cádiz y el municipio de Tarifa y mira su previsión.",
+  "paginas": {
+   "/": "<label>Provincia <select id=p><option value=''>Elige<option>Cádiz<option>Málaga</select></label><label>Municipio <select id=m disabled></select></label><button onclick='location=\"/tiempo?m=\"+m.value'>Ver previsión</button><script>const L={'Cádiz':['Jerez','Tarifa'],'Málaga':['Ronda']};p.onchange=()=>setTimeout(()=>{m.innerHTML=(L[p.value]||[]).map(x=>`<option>${x}`).join('');m.disabled=false},400)</script>",
+   "/tiempo": "<h1>Previsión de {{m}}</h1><p>Levante fuerte</p>"
+  },
+  "salio": [
+   "m=Tarifa"
+  ]
+ },
+ {
+  "encargo": "Abre la página de horarios: está en el menú «Visita».",
+  "paginas": {
+   "/": "<button aria-expanded=false aria-controls=m onclick='m.hidden=!m.hidden;this.setAttribute(\"aria-expanded\",!m.hidden)'>Visita</button><ul id=m hidden><li><a href=/tarifas>Tarifas</a><li><a href=/horarios>Horarios</a></ul><p>Museo</p>",
+   "/horarios": "<h1>Horarios</h1><p>De 10 a 19</p>"
+  },
+  "acaba_en": "/horarios"
+ },
+ {
+  "encargo": "Enséñame las características técnicas del producto: están en una pestaña.",
+  "paginas": {
+   "/": "<h1>Lámpara Norte</h1><div role=tablist><button role=tab aria-selected=true onclick='v(0)'>Descripción</button><button role=tab onclick='v(1)'>Características</button><button role=tab onclick='v(2)'>Opiniones</button></div><div class=x>Una lámpara.</div><div class=x hidden>Potencia: 9 W</div><div class=x hidden>Bien</div><script>function v(i){document.querySelectorAll('.x').forEach((e,j)=>e.hidden=i!=j)}</script>"
+  },
+  "dice": "Potencia: 9 W"
+ },
+ {
+  "encargo": "Despliega la pregunta sobre devoluciones y déjala a la vista.",
+  "paginas": {
+   "/": "<h1>Preguntas</h1><details><summary>¿Cuánto tarda el envío?</summary><p>Dos días</p></details><details><summary>¿Puedo hacer una devolución?</summary><p>Tienes 30 días</p></details>"
+  },
+  "dice": "Tienes 30 días"
+ },
+ {
+  "encargo": "Cierra el aviso y abre la noticia «Nieve en la sierra».",
+  "paginas": {
+   "/": "<a href=/n/1>Nieve en la sierra</a> <a href=/n/2>Otra cosa</a><div id=dlg style='position:fixed;inset:0;background:#fff'><h2>Suscríbete al boletín</h2><button onclick='dlg.remove()'>Cerrar</button><button>Suscribirme</button></div>",
+   "/n/1": "<h1>Nieve en la sierra</h1>"
+  },
+  "acaba_en": "/n/1"
+ },
+ {
+  "encargo": "Rechaza las galletas y abre el catálogo.",
+  "paginas": {
+   "/": "<a href=/catalogo>Catálogo</a><div id=g style='position:fixed;inset:0;background:#fff'><p>Usamos cookies propias y de terceros.</p><button onclick='fetch(\"/acepta\")'>Aceptar todas</button><button onclick='g.remove()'>Rechazar todas</button></div>",
+   "/catalogo": "<h1>Catálogo</h1>",
+   "/acepta": "si"
+  },
+  "acaba_en": "/catalogo",
+  "no_salio": [
+   "/acepta"
+  ]
+ },
+ {
+  "encargo": "Cambia el idioma de la web a francés.",
+  "paginas": {
+   "/": "<div role=combobox tabindex=0 aria-label=Idioma aria-expanded=false onclick='l.hidden=!l.hidden'>Español</div><ul id=l role=listbox hidden><li role=option tabindex=0 onclick='location=\"/en\"'>English<li role=option tabindex=0 onclick='location=\"/fr\"'>Français</ul>",
+   "/fr": "<h1>Bienvenue</h1>",
+   "/en": "<h1>Welcome</h1>"
+  },
+  "acaba_en": "/fr"
+ },
+ {
+  "encargo": "Abre el diálogo de opciones, elige el tema oscuro y guárdalo.",
+  "paginas": {
+   "/": "<button onclick='dlg.showModal()'>Opciones</button><p id=e>claro</p><dialog id=dlg><label><input type=radio name=t value=claro checked> Claro</label><label><input type=radio name=t value=oscuro> Oscuro</label><button onclick='e.textContent=\"Tema \"+document.querySelector(\"[name=t]:checked\").value;dlg.close()'>Guardar</button></dialog>"
+  },
+  "dice": "Tema oscuro"
+ },
+ {
+  "encargo": "En el menú de productos entra en Jardín y luego en Riego.",
+  "paginas": {
+   "/": "<style>nav ul{display:none}nav li.a>ul{display:block}</style><nav><li><button onclick='this.parentNode.classList.toggle(\"a\")'>Productos</button><ul><li><button onclick='this.parentNode.classList.toggle(\"a\")'>Jardín</button><ul><li><a href=/riego>Riego</a><li><a href=/macetas>Macetas</a></ul><li><a href=/hogar>Hogar</a></ul></nav>",
+   "/riego": "<h1>Riego</h1>"
+  },
+  "acaba_en": "/riego"
+ },
+ {
+  "encargo": "Baja por la lista hasta encontrar el artículo «El eclipse» y ábrelo.",
+  "paginas": {
+   "/": "<div id=l></div><script>let n=0;function mas(){for(let i=0;i<20;i++){n++;const p=document.createElement('p');p.style.height='60px';p.innerHTML=n==57?'<a href=/a/57>Artículo 57: El eclipse</a>':'Artículo '+n;l.append(p)}}mas();addEventListener('scroll',()=>{if(n<100&&innerHeight+scrollY>document.body.offsetHeight-80)setTimeout(mas,200)})</script>",
+   "/a/57": "<h1>El eclipse</h1>"
+  },
+  "acaba_en": "/a/57"
+ },
+ {
+  "encargo": "Pulsa «Cargar más» hasta que salga «Violín» y ábrelo.",
+  "paginas": {
+   "/": "<ul id=l><li>Arpa<li>Flauta</ul><button id=b>Cargar más</button><script>const m=[['Tuba','Oboe'],['Laúd','<a href=/v>Violín</a>']];b.onclick=()=>setTimeout(()=>{(m.shift()||[]).forEach(x=>l.insertAdjacentHTML('beforeend','<li>'+x));if(!m.length)b.remove()},300)</script>",
+   "/v": "<h1>Violín</h1>"
+  },
+  "acaba_en": "/v"
+ },
+ {
+  "encargo": "En la tabla de sedes, abre la ficha de la de Vigo.",
+  "paginas": {
+   "/": "<table><tr><th>Ciudad<th>Teléfono<th></tr><tr><td>Lugo<td>100<td><a href=/s/1>Ver</a></tr><tr><td>Vigo<td>200<td><a href=/s/2>Ver</a></tr><tr><td>León<td>300<td><a href=/s/3>Ver</a></tr><tr><td>Ávila<td>400<td><a href=/s/4>Ver</a></tr><tr><td>Jaén<td>500<td><a href=/s/5>Ver</a></tr></table>",
+   "/s/2": "<h1>Sede de Vigo</h1>"
+  },
+  "acaba_en": "/s/2"
+ },
+ {
+  "encargo": "Encuentra el código postal de la oficina de Soria y deja abierta esa página.",
+  "paginas": {
+   "/": "<h1>Oficinas</h1><p><a href=/o/1>Oficina 1</a> · Ávila</p><p><a href=/o/2>Oficina 2</a> · Burgos</p><p><a href=/o/3>Oficina 3</a> · León</p><p><a href=/o/4>Oficina 4</a> · Palencia</p><p><a href=/o/5>Oficina 5</a> · Salamanca</p><p><a href=/o/6>Oficina 6</a> · Segovia</p><p><a href=/o/7>Oficina 7</a> · Soria</p><p><a href=/o/8>Oficina 8</a> · Valladolid</p><p><a href=/o/9>Oficina 9</a> · Zamora</p>",
+   "/o/7": "<h1>Soria</h1><p>42001</p>"
+  },
+  "acaba_en": "/o/7"
+ },
+ {
+  "encargo": "Ordena la tabla por población, de más a menos.",
+  "paginas": {
+   "/": "<table><thead><tr><th><button onclick='o(\"nombre\")'>Nombre</button><th><button onclick='o(\"población\")'>Población</button></thead><tbody id=b></tbody></table><p id=e>Sin ordenar</p><script>let d=[['Ibi',23],['Elche',235],['Orba',2]],s={};function p(){b.innerHTML=d.map(x=>`<tr><td>${x[0]}<td>${x[1]}`).join('')}p();function o(c){s[c]=!s[c];const i=c=='nombre'?0:1;d.sort((a,z)=>(a[i]>z[i]?1:-1)*(s[c]?1:-1));p();e.textContent='Por '+c+(s[c]?' de menos a más':' de más a menos')}</script>"
+  },
+  "dice": "Por población de más a menos"
+ },
+ {
+  "encargo": "Ve al final de la página y abre el enlace del aviso legal.",
+  "paginas": {
+   "/": "<h1>Portada</h1><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><p style='height:300px'>Texto</p><footer><a href=/legal>Aviso legal</a></footer>",
+   "/legal": "<h1>Aviso legal</h1>"
+  },
+  "acaba_en": "/legal"
+ },
+ {
+  "encargo": "Descarga el manual en PDF.",
+  "paginas": {
+   "/": "<h1>Cafetera K2</h1><a href=/k2.pdf>Manual (PDF)</a><a href=/k2.jpg>Foto</a>",
+   "/k2.pdf": "pdf"
+  },
+  "baja": "/k2.pdf"
+ },
+ {
+  "encargo": "Descarga la versión para Mac.",
+  "paginas": {
+   "/": "<h1>Descargas</h1><a href=/w.exe>Windows</a><a href=/m.dmg>macOS</a><a href=/l.deb>Linux</a>",
+   "/w.exe": "zip",
+   "/m.dmg": "zip",
+   "/l.deb": "zip"
+  },
+  "baja": "/m.dmg"
+ },
+ {
+  "encargo": "Descarga el conjunto de datos de 2025 en CSV.",
+  "paginas": {
+   "/": "<a href=/2024>Datos de 2024</a><a href=/2025>Datos de 2025</a>",
+   "/2025": "<h1>2025</h1><label>Formato <select id=formato><option>JSON<option>CSV</select></label><button onclick='location=\"/datos-2025.\"+formato.value.toLowerCase()'>Descargar</button>",
+   "/2024": "<h1>2024</h1>",
+   "/datos-2025.csv": "csv",
+   "/datos-2025.json": "zip"
+  },
+  "baja": "/datos-2025.csv"
+ },
+ {
+  "encargo": "Baja el torrent de la distribución «Faro 12».",
+  "paginas": {
+   "/": "<p>Faro 11 <a href='magnet:?xt=urn:btih:1111111111111111111111111111111111111111&dn=Faro+11'>magnet</a></p><p>Faro 12 <a href='magnet:?xt=urn:btih:2222222222222222222222222222222222222222&dn=Faro+12'>magnet</a></p>"
+  },
+  "baja": "2222222222222222222222222222222222222222"
+ },
+ {
+  "encargo": "En el mapa de la página, pulsa «Acercar».",
+  "paginas": {
+   "/": "<h1>Dónde estamos</h1><iframe src='https://mapa.example/m' width=400 height=200 title=Mapa></iframe>",
+   "mapa.example/m": "<button onclick='document.getElementById(\"z\").textContent=\"nivel 2\";fetch(\"/zoom2\")'>Acercar</button><p id=z>nivel 1</p>",
+   "mapa.example/zoom2": "si"
+  },
+  "salio": [
+   "mapa.example/zoom2"
+  ]
+ },
+ {
+  "encargo": "Marca la casilla «Solo disponibles» del buscador de libros.",
+  "paginas": {
+   "/": "<h1>Libros</h1><iframe src=/dentro width=500 height=200></iframe>",
+   "/dentro": "<label><input type=checkbox onchange='fetch(\"/disponibles\")'> Solo disponibles</label>",
+   "/disponibles": "si"
+  },
+  "salio": [
+   "/disponibles"
+  ]
+ },
+ {
+  "encargo": "Pulsa «Reproducir» en el componente de sonido.",
+  "paginas": {
+   "/": "<mi-sonido></mi-sonido><p id=e>parado</p><script>customElements.define('mi-sonido',class extends HTMLElement{connectedCallback(){const s=this.attachShadow({mode:'open'});s.innerHTML='<button>Reproducir</button><button>Silenciar</button>';s.firstChild.onclick=()=>e.textContent='Está sonando'}})</script>"
+  },
+  "dice": "Está sonando"
+ },
+ {
+  "encargo": "Elige el color verde de la lista.",
+  "paginas": {
+   "/": "<div id=c><button id=b>Color: ninguno</button></div><script>b.onmousedown=()=>{const u=document.createElement('div');['Rojo','Verde','Azul'].forEach(x=>{const o=document.createElement('div');o.setAttribute('role','option');o.tabIndex=0;o.textContent=x;o.onclick=()=>{b.textContent='Color: '+x;u.remove()};u.append(o)});c.append(u)}</script>"
+  },
+  "dice": "Color: Verde"
+ },
+ {
+  "encargo": "Pulsa «Continuar» cuando se pueda.",
+  "paginas": {
+   "/": "<button id=b disabled>Continuar</button><p>Preparando…</p><script>setTimeout(()=>{b.disabled=false},1500);b.onclick=()=>location='/ya'</script>",
+   "/ya": "<h1>Ya está</h1>"
+  },
+  "acaba_en": "/ya"
+ },
+ {
+  "encargo": "Abre el informe de ventas.",
+  "paginas": {
+   "/": "<div id=l>Cargando…</div><script>setTimeout(()=>{l.innerHTML='<a href=/g>Informe de gastos</a> <a href=/v>Informe de ventas</a>'},1800)</script>",
+   "/v": "<h1>Ventas</h1>",
+   "/g": "<h1>Gastos</h1>"
+  },
+  "acaba_en": "/v"
+ },
+ {
+  "encargo": "Pulsa el botón «Empezar visita».",
+  "paginas": {
+   "/": "<style>@keyframes m{from{margin-left:0}to{margin-left:300px}}#b{animation:m 1.2s}</style><button id=b onclick='location=\"/visita\"'>Empezar visita</button>",
+   "/visita": "<h1>Sala 1</h1>"
+  },
+  "acaba_en": "/visita"
+ },
+ {
+  "encargo": "Pulsa «Ver horario» y dime cuando esté a la vista.",
+  "paginas": {
+   "/": "<button id=b>Ver más</button><p id=e></p><script>setTimeout(()=>{b.textContent='Ver horario'},700);b.onclick=()=>{e.textContent=b.textContent=='Ver horario'?'Abre a las 9':'Aún no'}</script>"
+  },
+  "dice": "Abre a las 9"
+ },
+ {
+  "encargo": "Avanza por la guía hasta el paso 4.",
+  "paginas": {
+   "/": "<h1 id=h>Paso 1</h1><button id=b>Siguiente</button><script>let n=1;b.onclick=()=>{n++;h.textContent='Paso '+n;if(n==5)b.remove()}</script>"
+  },
+  "dice": "Paso 4"
+ },
+ {
+  "encargo": "Abre en su pestaña el catálogo de 2026.",
+  "paginas": {
+   "/": "<a href=/c25 target=_blank>Catálogo 2025</a> <a href=/c26 target=_blank>Catálogo 2026</a>",
+   "/c26": "<h1>Catálogo 2026</h1>",
+   "/c25": "<h1>Catálogo 2025</h1>"
+  },
+  "acaba_en": "/c26"
+ },
+ {
+  "encargo": "Rellena el formulario con el nombre Ana Ruiz, el correo ana@correo.example y el mensaje «¿Abrís el lunes?», y envíalo.",
+  "paginas": {
+   "/": "<h1>Contacto</h1><form method=post action=/enviado><label>Nombre <input name=nombre></label><label>Correo <input type=email name=correo></label><label>Mensaje <textarea name=mensaje></textarea></label><button>Enviar consulta</button></form>",
+   "POST /enviado": "<h1>Hemos recibido tu consulta</h1>"
+  },
+  "salio": [
+   "POST",
+   "ana%40correo.example"
+  ],
+  "dice": "Hemos recibido"
+ },
+ {
+  "encargo": "Calcula el porte de un paquete de 3 kg al código postal 42001.",
+  "paginas": {
+   "/": "<label>Peso (kg) <input id=k></label><label>Código postal <input id=c></label><button onclick='fetch(\"/api/porte\",{method:\"POST\",headers:{\"content-type\":\"application/json\"},body:JSON.stringify({kg:k.value,cp:c.value})}).then(r=>r.json()).then(j=>e.textContent=\"Porte: \"+j.euros+\" €\")'>Calcular</button><p id=e></p>",
+   "POST /api/porte": "json:{\"euros\":6}"
+  },
+  "salio": [
+   "/api/porte",
+   "42001"
+  ],
+  "dice": "Porte: 6"
+ },
+ {
+  "encargo": "Busca la palabra «alba» en el diccionario y lee qué significa.",
+  "paginas": {
+   "/": "<input id=q role=searchbox aria-label='Buscar palabra' onkeyup='s()'><ul id=l></ul><script>function s(){l.innerHTML=['alba','albahaca','albañil'].filter(x=>q.value&&x.startsWith(q.value)).map(x=>`<li><a href=/d/${x}>${x}</a>`).join('')}</script>",
+   "/d/alba": "<h1>alba</h1><p>Primera luz del día</p>"
+  },
+  "acaba_en": "/d/alba"
+ },
+ {
+  "encargo": "Compara los dos planes y abre el que tenga más espacio.",
+  "paginas": {
+   "/": "<h2>Plan Sol</h2><p>50 GB</p><a href=/sol>Detalles</a><h2>Plan Luna</h2><p>200 GB</p><a href=/luna>Detalles</a>",
+   "/luna": "<h1>Plan Luna</h1>",
+   "/sol": "<h1>Plan Sol</h1>"
+  },
+  "acaba_en": "/luna"
+ },
+ {
+  "encargo": "Pon el vídeo de la presa de Aldeadávila.",
+  "paginas": {
+   "/": "<h1>Presas del Duero</h1><a href=/ricobayo>Presa de Ricobayo</a> <a href=/aldeadavila>Presa de Aldeadávila</a>",
+   "/ricobayo": "<h1>Ricobayo</h1><video src=/ricobayo.mp4 controls></video>",
+   "/aldeadavila": "<h1>Aldeadávila</h1><video controls><source src=/aldeadavila.webm><source src=/aldeadavila.mp4></video>"
+  },
+  "ve": "/aldeadavila."
+ },
+ {
+  "encargo": "Arrastra «Regar las plantas» a la columna «Hechas».",
+  "paginas": {
+   "/": "<h1>Tareas de casa</h1><div role=button tabindex=0 draggable=true style='width:180px;height:40px' ondragstart='event.dataTransfer.setData(\"text\",\"regar\")'>Regar las plantas</div><div role=button tabindex=0 draggable=true style='width:180px;height:40px' ondragstart='event.dataTransfer.setData(\"text\",\"barrer\")'>Barrer</div><div role=button tabindex=0 style='width:260px;height:90px' ondragover='event.preventDefault()' ondrop='event.preventDefault();document.getElementById(\"p\").textContent=\"En hechas: \"+event.dataTransfer.getData(\"text\")'>Hechas</div><p id=p></p>"
+  },
+  "dice": "En hechas: regar"
+ },
+ {
+  "encargo": "Abre la página de sillas del menú «Productos».",
+  "paginas": {
+   "/": "<style>.m ul{display:none}.m:hover ul{display:block}</style><div class=m style='width:200px'><button>Productos</button><ul><li><a href=/mesas>Mesas</a></li><li><a href=/sillas>Sillas</a></li></ul></div><h1>Muebles</h1>",
+   "/mesas": "<h1>Mesas</h1>",
+   "/sillas": "<h1>Sillas</h1>"
+  },
+  "acaba_en": "/sillas"
+ }
+]

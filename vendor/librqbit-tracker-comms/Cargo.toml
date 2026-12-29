@@ -1,0 +1,34 @@
+[package]
+name = "librqbit-tracker-comms"
+version = "9.1.0"
+authors = ["Igor Katson <igor.katson@gmail.com>"]
+edition = "2024"
+description = "Common interface around various sha1 implementations used in rqbit torrent client."
+license = "Apache-2.0"
+repository = "https://github.com/ikatson/rqbit"
+publish = false
+
+[dependencies]
+bencode = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-bencode", default-features = false }
+buffers = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-buffers" }
+librqbit-core = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", default-features = false }
+librqbit-dualstack-sockets = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae" }
+
+tokio = { version = "1", features = ["sync", "time", "macros", "rt"] }
+anyhow = "1"
+futures = "0.3"
+async-stream = "0.3"
+serde = "1"
+serde_derive = "1"
+urlencoding = "2"
+rand = "0.10"
+tracing = "0.1"
+reqwest = { version = "0.13", default-features = false, features = ["json"] }
+url = { version = "2", default-features = false }
+parking_lot = "0.12"
+tokio-util = "0.7"
+itertools = "0.15"
+serde_with = "3"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["io-util", "net", "test-util"] }

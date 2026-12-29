@@ -1,0 +1,35 @@
+{
+ "total": 598,
+ "data": [
+  {
+   "uuid": "2ea82d34-825a-423b-be22-4c4a535af69d",
+   "name": "Historia del Capitalismo",
+   "url": "https://video.anartist.org/videos/watch/2ea82d34-825a-423b-be22-4c4a535af69d",
+   "isLive": false,
+   "publishedAt": "2024-11-27T14:57:01.869Z",
+   "language": {
+    "id": "es",
+    "label": "Spanish (Spain)"
+   },
+   "licence": {
+    "id": 2,
+    "label": "Attribution - Share Alike"
+   }
+  },
+  {
+   "uuid": "e5befc97-c88c-4cae-97f9-c4a891172b5f",
+   "name": "Historia de la España musulmana ‐ Réalisée avec Clipchamp",
+   "url": "https://tube-langues-vivantes.apps.education.fr/videos/watch/e5befc97-c88c-4cae-97f9-c4a891172b5f",
+   "isLive": false,
+   "publishedAt": "2026-02-25T19:51:42.922Z",
+   "language": {
+    "id": "es",
+    "label": "Spanish (Spain)"
+   },
+   "licence": {
+    "id": 1,
+    "label": "Attribution"
+   }
+  }
+ ]
+}

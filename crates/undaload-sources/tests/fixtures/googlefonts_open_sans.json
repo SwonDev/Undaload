@@ -1,0 +1,41 @@
+)]}'
+{
+ "zipName": "Open_Sans.zip",
+ "manifest": {
+  "files": [],
+  "fileRefs": [
+   {
+    "filename": "OpenSans-VariableFont_wdth,wght.ttf",
+    "url": "https://fonts.gstatic.com/s/opensans/v44/mem8YaGs126MiZpBA-U1UpcaXcl0Aw.ttf",
+    "date": {
+     "seconds": 1758066372,
+     "nanos": 28000000
+    }
+   },
+   {
+    "filename": "OpenSans-Italic-VariableFont_wdth,wght.ttf",
+    "url": "https://fonts.gstatic.com/s/opensans/v44/mem6YaGs126MiZpBA-UFUJ0ef8xkA76a.ttf",
+    "date": {
+     "seconds": 1758066372,
+     "nanos": 28000000
+    }
+   },
+   {
+    "filename": "static/OpenSans_Condensed-Light.ttf",
+    "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObjz2VZyOOSr4dVJWUgsiH0C4nY1M2xLER.ttf",
+    "date": {
+     "seconds": 1758066372,
+     "nanos": 28000000
+    }
+   },
+   {
+    "filename": "static/OpenSans_Condensed-Regular.ttf",
+    "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObjz2VZyOOSr4dVJWUgsjZ0C4nY1M2xLER.ttf",
+    "date": {
+     "seconds": 1758066372,
+     "nanos": 28000000
+    }
+   }
+  ]
+ }
+}

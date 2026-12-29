@@ -1,0 +1,9 @@
+# `cargo run` y `cargo test` escuchan solo en este Mac: así el cortafuegos no pregunta por cada
+# compilación. No afecta a la app empaquetada.
+[env]
+UNDALOAD_SOLO_LOCAL = "1"
+# Incrusta liblzma. Si no, se enlaza la de Homebrew y la app no abriría en un Mac que no la tenga.
+LZMA_API_STATIC = "1"
+# La interfaz se pinta en el hilo principal, que en macOS tiene 8 MB de pila; las pruebas, en hilos de 2 MB, y sin
+# optimizar una lista larga ya no cabía. Así prueban con lo mismo que tiene la app.
+RUST_MIN_STACK = "8388608"

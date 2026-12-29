@@ -1,0 +1,8 @@
+<!doctype html><title>nueva</title><script src="/comun.js"></script><h2>Add or Modify a Virtual Server Entry</h2>
+<form method=get action="/lista.html"><table><tr><td>Service Port:<td><input name=ExPort maxlength=11>(XX-XX or XX)</tr>
+<tr><td>Internal Port:<td><input name=InPort maxlength=5>(XX, only valid for single Service Port or leave it blank)</tr>
+<tr><td>IP Address:<td><input name=Ip maxlength=15></tr>
+<tr><td>Protocol:<td><select name=Protocol><option>All<option>TCP<option>UDP</select></tr>
+<tr><td>Status:<td><select name=State><option>Enabled<option>Disabled</select></tr>
+<tr><td>Common Service Port:<td><select name=Common><option>--Select One--<option>DNS<option>FTP</select></tr></table>
+<input type=submit value=Save> <input type=button value=Back></form>

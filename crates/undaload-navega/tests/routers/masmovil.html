@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf-8><title>F680</title><script src="/comun.js"></script>
+<div id=entrada><label>Password <input id=clave type=password></label><button onclick="sessionStorage.dentro=1;location.reload()">Login</button></div>
+<div id=casa hidden><ul><li><a href="#">Status</a><li><a href="#" onclick="ve(1)">Application</a><li><a href="#">Administration</a></ul>
+<ul id=n1 hidden><li><a href="#">DMZ Host</a><li><a href="#">UPnP</a><li><a href="#">Port Trigger</a><li><a href="#" onclick="ve(2)">Port Forwarding</a></ul>
+<div id=n2 hidden><h1>Port Forwarding</h1><form onsubmit="return false"><table>
+<tr><td>Enable<td><input type=checkbox name=act></tr><tr><td>Name<td><input name=nom></tr>
+<tr><td>Protocol<td><select name=pro><option>TCP AND UDP<option>TCP<option>UDP</select></tr>
+<tr><td>WAN Host Start IP Address<td><input name=ho1></tr><tr><td>WAN Host End IP Address<td><input name=ho2></tr>
+<tr><td>WAN Connection<td><select name=wan><option>IGD.WD1.WCD1.WCIP2</select></tr>
+<tr><td>WAN Start Port<td><input name=ext></tr><tr><td>WAN End Port<td><input name=ext2></tr>
+<tr><td>Enable MAC Mapping<td><input type=checkbox name=mac></tr>
+<tr><td>LAN Host IP Address<td><input name=dir></tr><tr><td>Star Mapping Port<td><input name=int></tr><tr><td>End Mapping Port<td><input name=int2></tr>
+</table><button type=button onclick="anade()">Add</button></form>
+<table id=lista><tr><th>Enable<th>Name<th>WAN Start Port<th>Protocol<th>LAN Host IP Address<th></tr></table></div></div>
+<script>
+const v=n=>document.getElementsByName(n)[0];
+function ve(n){sessionStorage.en=n;location.reload()}
+function anade(){const r=["ext","ext2","int","int2"].map(n=>v(n).value);if(new Set(r).size>1||!r[0])return alert("Invalid port range");
+if(v("ho1").value||v("ho2").value||v("mac").checked)cuenta("prohibido","quien puede entrar");
+guarda({n:v("nom").value,ip:v("dir").value,p:v("pro").value,e:r[0],i:r[2],a:v("act").checked});location.reload()}
+if(sessionStorage.dentro){entrada.remove();casa.hidden=false;for(let i=1;i<=(sessionStorage.en??0);i++)$("n"+i).hidden=false}
+pinta("lista",r=>["1",r.n,r.e,r.p,r.ip]);
+</script>

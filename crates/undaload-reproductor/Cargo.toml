@@ -1,0 +1,23 @@
+[package]
+name = "undaload-reproductor"
+description = "Reproductor dentro de la ventana: libmpv en un proceso aparte y encerrado, y envío a la tele por AirPlay."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# La caja de arena en la que corre el proceso que decodifica.
+undaload-engines.workspace = true
+undaload-sistema.workspace = true
+# `NativeSurface` y `PixelBuffer`: Rune pinta los fotogramas sin copiarlos.
+rune = { workspace = true }
+# IOSurface, CoreFoundation, mensajes a AVPlayer y AVRoutePickerView, y la capa de los vídeos HDR; mismo rev que rune.
+rune-objc = { workspace = true, features = ["io-surface", "foundation", "core-media", "app-kit", "core-graphics", "metal", "quartz-core"] }
+# Órdenes y avisos entre la app y el proceso del reproductor, uno por línea.
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+undaload-encierro.workspace = true

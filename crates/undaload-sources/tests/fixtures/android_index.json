@@ -1,0 +1,7 @@
+{"repo":{"name":{"en-US":"Repositorio de prueba"}},"packages":{
+"org.ejemplo.lector":{"metadata":{"name":{"en-US":"Reader","es-ES":"Lector"},"summary":{"es-ES":"Lee libros sin conexión"},"license":"GPL-3.0-only","authorName":"Equipo de Ejemplo","icon":{"en-US":{"name":"/org.ejemplo.lector/en-US/icon.png"}}},"versions":{
+"a":{"added":1790000000000,"file":{"name":"/org.ejemplo.lector_7.apk","sha256":"1111111111111111111111111111111111111111111111111111111111111111","size":1234567},"manifest":{"versionName":"2.0","versionCode":7}},
+"b":{"added":1795000000000,"file":{"name":"/org.ejemplo.lector_9.apk","sha256":"2222222222222222222222222222222222222222222222222222222222222222","size":1300000},"manifest":{"versionName":"3.0-beta","versionCode":9},"releaseChannels":["Beta"]}}},
+"org.ejemplo.tramposa":{"metadata":{"name":{"en-US":"Tramposa lector"}},"versions":{"a":{"file":{"name":"/../../fuera.apk","sha256":"3333333333333333333333333333333333333333333333333333333333333333"},"manifest":{"versionCode":1}}}},
+"org.ejemplo.sinhuella":{"metadata":{"name":{"en-US":"Sin huella lector"}},"versions":{"a":{"file":{"name":"/x.apk"},"manifest":{"versionCode":1}}}}
+}}

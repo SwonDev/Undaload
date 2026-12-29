@@ -1,0 +1,20 @@
+[package]
+name = "undaload-piezas"
+description = "Qué versión de cada programa ajeno usa Undaload: la lista firmada, el cambio y la vuelta a la anterior."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+undaload-sistema = { workspace = true }
+# Solo comprueba firmas Ed25519, con el mismo código que las versiones de la app.
+rune-update = { workspace = true, features = ["ed25519"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+undaload-encierro.workspace = true
+# Firmar listas en las pruebas, con claves que nacen y mueren en ellas.
+rune-update = { workspace = true, features = ["packaging"] }

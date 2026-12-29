@@ -1,0 +1,23 @@
+[package]
+name = "librqbit-peer-protocol"
+version = "9.1.0"
+authors = ["Igor Katson <igor.katson@gmail.com>"]
+edition = "2024"
+description = "Protocol for working with torrent peers. Used in rqbit torrent client."
+license = "Apache-2.0"
+repository = "https://github.com/ikatson/rqbit"
+publish = false
+
+[dependencies]
+bencode = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-bencode", default-features = false }
+buffers = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-buffers" }
+clone_to_owned = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", package = "librqbit-clone-to-owned" }
+librqbit-core = { git = "https://github.com/Piwqust/BoltTorrent", rev = "c56d897d9bf1368feca68a61e661a6144fb66bae", default-features = false }
+
+serde = "1"
+serde_derive = "1"
+byteorder = "1"
+anyhow = "1"
+bytes = "1"
+thiserror = "2"
+tracing = "0.1"

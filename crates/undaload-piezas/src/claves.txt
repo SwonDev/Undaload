@@ -1,0 +1,8 @@
+# Claves públicas con las que se firma la lista de piezas, una por línea, en hexadecimal. No son las de la app:
+# la lista se firma a menudo, y quien robe esta clave no puede firmar una versión de Undaload.
+# Las escribe `scripts/piezas-nuevas.sh --crear-clave`. Vale lo firmado con cualquiera; la segunda es la de
+# reserva. Sin ninguna, las piezas solo cambian con la app, y yt-dlp, además, con la firma de su autor.
+# principal
+68b84b2ddf252dd72f398beff89aced8ca880d93697019344f50cb0a8f014b87
+# reserva
+87255e9d9370cfb4979e805e12e4c910cc49b38112bec1fa875a7a66fa7e87f2

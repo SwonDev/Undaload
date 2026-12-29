@@ -1,0 +1,31 @@
+{
+  "undaload": "tema 1",
+  "nombre": "Umbría",
+  "oscura": {
+    "pagina": "#0b130d",
+    "tinta": "#e4eedf",
+    "acento": "#a5d174",
+    "aguas": [
+      "#d2a95c",
+      "#7cb45a",
+      "#2f9479",
+      "#3f73a8"
+    ]
+  },
+  "clara": {
+    "pagina": "#dfe9d2",
+    "tinta": "#16241a",
+    "acento": "#33691e",
+    "aguas": [
+      "#a3741b",
+      "#4c8c36",
+      "#15796a",
+      "#2b5f92"
+    ]
+  },
+  "olas": 0.35,
+  "movimiento": 0.4,
+  "transparencia": 0.45,
+  "esquinas": 1.0,
+  "letra": "sistema"
+}

@@ -1,0 +1,88 @@
+[package]
+name = "undaload-ui"
+description = "Pantallas, componentes y design system de Undaload (rune)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# Las tildes de un nombre pueden venir juntas o aparte de su letra.
+unicode-normalization = "0.1"
+rune.workspace = true
+# Shell real (`SplitView`/`Sidebar`/`Toolbar`) y tablas virtualizadas de resultados.
+rune-kit = { workspace = true, features = ["extra-widgets", "menu", "shell-layout", "table"] }
+undaload-actualizar.workspace = true
+# Los textos en el idioma que se haya elegido.
+undaload-idioma.workspace = true
+undaload-sources.workspace = true
+undaload-voz.workspace = true
+undaload-lectura.workspace = true
+undaload-engines.workspace = true
+# Compartir carpetas: aquí sí con su paso por Tor.
+undaload-compartir = { workspace = true, features = ["tor"] }
+# El dibujo de las invitaciones que se escanean: solo el cálculo, sin imágenes.
+qrcode = { version = "0.15", default-features = false }
+# Y leerlas de una imagen, que ya llega abierta por el taller: aquí solo puntos claros y oscuros.
+rqrr = { version = "0.11", default-features = false }
+# Las miniaturas: de un título a un dibujo.
+undaload-agua.workspace = true
+undaload-estampas.workspace = true
+undaload-extensiones.workspace = true
+undaload-reproductor.workspace = true
+undaload-cuenta.workspace = true
+undaload-navega.workspace = true
+undaload-ojos.workspace = true
+undaload-brain.workspace = true
+# Mandar y recibir entre los aparatos de casa, y la página del móvil.
+undaload-casa.workspace = true
+undaload-sistema.workspace = true
+# Leer en voz alta con las voces del Mac, y colorear código; mismo rev que rune.
+rune-speech = { workspace = true }
+rune-highlights = { workspace = true }
+# Seguir los pasos del Instalador de macOS por accesibilidad.
+undaload-manos.workspace = true
+# Runtime para los closures de fondo (Latest): búsquedas de fuentes, snapshots de motores y chat.
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "process", "io-util"] }
+reqwest = "0.13"
+zeroize = "1"
+# Cortar lo que lleva una carpeta en cuanto se para (ya iba en el árbol).
+tokio-util = "0.7"
+# Contratos JSON de las fuentes (lectura sin derive: Value → campos).
+serde_json = "1"
+libc = "0.2"
+# Los servidores MCP que añade la persona al asistente: el cliente oficial, sin lo de hacer de servidor.
+rmcp = { version = "3.17", default-features = false, features = ["client", "transport-async-rw", "transport-streamable-http-client-reqwest"] }
+# Las claves de las carpetas, en el Llavero (ya iba en el árbol).
+base64 = "0.23"
+# Preferencias guardadas en JSON.
+serde = { version = "1", features = ["derive"] }
+# La lista de licencias va comprimida dentro de la app.
+flate2 = "1.1.11"
+# Avisos del sistema cuando la app está en segundo plano; mismo rev que rune.
+rune-notify = { workspace = true }
+# Poner en español las tres entradas del menú de la app que Rune deja en inglés; mismo rev.
+rune-objc = { workspace = true }
+
+# `atado.rs` y el banco de medida implementan el `HttpTransport` de las fuentes.
+async-trait = "0.1"
+
+[dev-dependencies]
+undaload-encierro.workspace = true
+# El visor fotograma a fotograma: el vidrio se comprueba sobre píxeles de verdad.
+rune = { workspace = true, features = ["tooling"] }
+# Las teles de mentira de `undaload/tests/comun/teles.rs`.
+tokio-rustls = { version = "0.26", default-features = false, features = ["aws_lc_rs", "tls12"] }
+
+[[test]]
+name = "navegador"
+harness = false
+
+[[test]]
+name = "router"
+harness = false
+
+[[test]]
+name = "tor_en_vivo"
+harness = false

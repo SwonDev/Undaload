@@ -1,0 +1,45 @@
+[package]
+name = "undaload-casa"
+description = "Mandar y recibir entre aparatos de casa con el protocolo de LocalSend, y la página para el móvil."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+base64 = "0.23"
+bytes = "1"
+# La suma que lleva cada archivo dentro de un ZIP.
+crc32fast = "1.5"
+futures-util = { version = "0.3", default-features = false, features = ["alloc", "std"] }
+hmac = "0.13"
+# HTTP de las dos puntas: lo que llega de otro aparato no se lee con un analizador hecho a mano.
+http-body-util = "0.1"
+hyper = { version = "1", features = ["client", "http1", "server"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+libc = "0.2"
+rand = "0.10"
+# El certificado con el que se presenta este Mac.
+rcgen = { version = "0.14", default-features = false, features = ["aws_lc_rs", "crypto"] }
+# Lo que pide una tele viene en XML (el mismo lector que usa undaload-engines).
+roxmltree = "0.21"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+spake2 = { version = "0.5.0-pre.0", features = ["getrandom"] }
+subtle = "2.6"
+time = { version = "0.3", features = ["formatting", "parsing"] }
+tokio = { version = "1", features = ["fs", "io-util", "macros", "net", "rt", "sync", "time"] }
+tokio-rustls = { version = "0.26", default-features = false, features = ["aws_lc_rs", "tls12"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+undaload-engines.workspace = true
+undaload-idioma.workspace = true
+undaload-sistema.workspace = true
+unicode-normalization = "0.1"
+
+[dev-dependencies]
+undaload-encierro.workspace = true
+tokio = { version = "1", features = ["full", "test-util"] }
+# Que los ZIP que se hacen aquí los lea otro.
+zip = { version = "9.10", default-features = false }

@@ -1,0 +1,35 @@
+[package]
+name = "undaload-brain"
+description = "Asistente de Undaload: modelo local, decisiones, reordenación por significado y avisos proactivos."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# Las tildes de un nombre pueden venir juntas o aparte de su letra.
+unicode-normalization = "0.1"
+# Request/response serialization for the OpenAI-compatible endpoints.
+serde = { version = "1", features = ["derive"] }
+# Con el orden puesto, como en la app: el modelo decide distinto según cómo van los campos.
+serde_json = { version = "1", features = ["preserve_order"] }
+# Las reglas con las que se entiende lo que pide la persona. Ya estaba en el árbol, por las fuentes y los torrents.
+regex = "1"
+# HTTP transport (reqwest 0.13 per docs/arquitectura.md); `json` is already unified by
+# undaload-sources/engines, so no second copy of the crate appears.
+reqwest = { version = "0.13", features = ["json"] }
+# Async runtime and primitives: macros (#[tokio::test]), timers for backoff, and
+# net/io-util for the test servers and process for the model servers.
+tokio = { version = "1", features = ["rt", "sync", "time", "macros", "net", "io-util", "process", "fs"] }
+# SHA-256 of every downloaded piece of the assistant (same version as undaload-engines).
+sha2 = "0.11"
+# Comprobación única de versión de macOS y arquitectura.
+undaload-sistema = { workspace = true }
+undaload-idioma = { workspace = true }
+# Qué versión de cada motor se usa.
+undaload-piezas = { workspace = true }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["test-util"] }
+undaload-encierro.workspace = true

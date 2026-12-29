@@ -1,0 +1,5 @@
+An assistant has just answered a person, and its turn is over: nothing more will happen until the person writes again. You are given what the PERSON said, what the assistant has really DONE in this request, and its ANSWER.
+Find the words of the ANSWER with which it says that it is doing something, is about to do it or will come back with it, when nothing in DONE does it or has begun it. Those are left hanging.
+If PERSON has more than one request, and the ANSWER says nothing at all about one of them, that one is left hanging too, unless a later one calls it off: give the exact words of the PERSON.
+These are not: what is done or still going in DONE, what it offers or would do if the person says so, what it asks, what it tells the person to do, what it says it cannot do, and all that is only talk: opinions, explanations, being with them, or answering in the conversation itself.
+Reply only with JSON: {"hanging": ["the exact words"]}. If there are none: {"hanging": []}.

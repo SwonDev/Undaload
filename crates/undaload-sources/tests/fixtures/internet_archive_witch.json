@@ -1,0 +1,80 @@
+{
+  "responseHeader": {
+    "status": 0,
+    "QTime": 186,
+    "params": {
+      "query": "text:witch OR text:witch OR text__reviews:witch",
+      "qin": "witch",
+      "fields": "identifier,title,mediatype,collection,downloads,item_size,publicdate",
+      "wt": "json",
+      "rows": 5,
+      "start": 0
+    }
+  },
+  "response": {
+    "numFound": 41689,
+    "start": 0,
+    "docs": [
+      {
+        "collection": [
+          "podcasts_mirror_bobarchives",
+          "podcasts_mirror"
+        ],
+        "downloads": 14,
+        "identifier": "0njogs0wvqv3dwuqupekkaq6wky5vixjtu19n4gc",
+        "item_size": 185370798,
+        "mediatype": "audio",
+        "publicdate": "2021-01-17T07:59:21Z",
+        "title": "#51: Chaos in Portland - ANTIFA Exposed"
+      },
+      {
+        "collection": [
+          "tapas-io",
+          "individual-image-collections"
+        ],
+        "downloads": 0,
+        "identifier": "tapas-io-254072-the-coventry-dilemma",
+        "item_size": 5821938,
+        "mediatype": "texts",
+        "publicdate": "2026-11-19T20:50:55Z",
+        "title": "The Coventry Dilemma"
+      },
+      {
+        "collection": [
+          "podcasts_mirror_bobarchives",
+          "podcasts_mirror"
+        ],
+        "downloads": 1,
+        "identifier": "1xh8dkkgaukvmmqwoublfzghc7wbtqrxkynqoz6b",
+        "item_size": 23480321,
+        "mediatype": "audio",
+        "publicdate": "2023-07-08T02:04:57Z",
+        "title": "PipemanRadio Interviews Enforced About War Remains"
+      },
+      {
+        "collection": [
+          "podcasts_mirror_bobarchives",
+          "podcasts_mirror"
+        ],
+        "downloads": 1,
+        "identifier": "5t6dah78txxfjaedwj3kuxeuuqwdsulofmsixqbj",
+        "item_size": 35419438,
+        "mediatype": "audio",
+        "publicdate": "2024-03-10T15:45:12Z",
+        "title": "Starling Tribune - Season 7 Edition - Unmasked (A CW Network Arrow Television Show Fan Podcast) ST221"
+      },
+      {
+        "collection": [
+          "podcasts_mirror_bobarchives",
+          "podcasts_mirror"
+        ],
+        "downloads": 7,
+        "identifier": "0mn9lkagjzfuhjecc332pvzu48gtlp3ze5ejlylk",
+        "item_size": 67437514,
+        "mediatype": "audio",
+        "publicdate": "2022-01-18T01:57:57Z",
+        "title": "Episode #225 The Witch (evil goat)"
+      }
+    ]
+  }
+}

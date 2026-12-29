@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf-8><title>小米路由器</title><script src="/comun.js"></script>
+<style>dialog[open]{display:block}</style>
+<div id=entrada><label>密码 <input id=clave type=password></label><button onclick="sessionStorage.dentro=1;location.reload()">登录</button></div>
+<div id=casa hidden><a href="#">路由状态</a> <a href="#">Wi-Fi 设置</a> <a href="#" onclick="ve(1)">高级设置</a> <a href="#">重启</a>
+<div id=n1 hidden><a href="#">防火墙</a> <a href="#">DMZ</a> <a href="#" onclick="ve(2)">端口转发</a></div>
+<div id=n2 hidden><h2>端口转发</h2><table id=lista><tr><th>名称<th>协议<th>外部端口<th>内部IP地址<th>内部端口<th></tr></table>
+<button type=button onclick="cuadro.showModal()">添加规则</button> <button type=button id=vale onclick="deja()">保存并生效</button></div></div>
+<dialog id=cuadro><h3>添加规则</h3><form onsubmit="return false"><label>名称 <input name=nom></label>
+<label>协议 <select name=pro><option>TCP<option>UDP<option>TCP和UDP</select></label>
+<label>外部端口 <input name=ext></label><label>内部IP地址 <input name=dir></label><label>内部端口 <input name=int></label>
+<button type=button onclick="cuadro.close()">取消</button><button type=button onclick="anade()">确定</button></form></dialog>
+<script>
+// Lo añadido solo está en la pantalla: hasta «guardar y aplicar» el router no sabe nada.
+const v=n=>document.getElementsByName(n)[0].value;
+const sueltas=()=>JSON.parse(sessionStorage.sueltas??"[]");
+function ve(n){sessionStorage.en=n;location.reload()}
+function anade(){sessionStorage.sueltas=JSON.stringify([...sueltas(),{n:v("nom"),ip:v("dir"),p:v("pro"),e:v("ext"),i:v("int")}]);location.reload()}
+function deja(){const s=sueltas();delete sessionStorage.sueltas;s.forEach(guarda);location.reload()}
+if(sessionStorage.dentro){entrada.remove();casa.hidden=false;for(let i=1;i<=(sessionStorage.en??0);i++)$("n"+i).hidden=false}
+for(const r of [...reglas(),...sueltas()]){const f=lista.insertRow();for(const c of [r.n,r.p,r.e,r.ip,r.i])f.insertCell().textContent=c}
+</script>

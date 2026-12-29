@@ -1,0 +1,8 @@
+{"rowCount":5,"rows":[
+{"title":"Mammoth skull","content":{"quality":"Thumb","uri":"https://3d-api.si.edu/content/document/3d_package:aaa/mamut-thumb.glb","file_type":"glb","model_url":"3d_package:aaa"}},
+{"title":"Mammoth skull","content":{"quality":"Thumb","uri":"https://3d-api.si.edu/content/document/3d_package:aaa/mamut-thumb.jpg","file_type":"jpg","model_url":"3d_package:aaa"}},
+{"title":"Mammoth skull","content":{"quality":"High","uri":"https://3d-api.si.edu/content/document/3d_package:aaa/mamut-high.glb","file_type":"glb","model_url":"3d_package:aaa"}},
+{"title":"Mammoth skull","content":{"quality":"Medium","uri":"https://3d-api.si.edu/content/document/3d_package:aaa/mamut-medium.glb","file_type":"glb","model_url":"3d_package:aaa"}},
+{"title":"Crab","content":{"quality":"AR","uri":"https://3d-api.si.edu/content/document/3d_package:bbb/crab.usdz","file_type":"usdz","model_url":"3d_package:bbb"}},
+{"title":"Ajeno","content":{"quality":"High","uri":"https://otro.example.org/x.glb","file_type":"glb","model_url":"3d_package:ccc"}}
+]}

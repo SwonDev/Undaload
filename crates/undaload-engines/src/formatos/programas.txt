@@ -1,0 +1,56 @@
+# clave ; nombre ; para qué ; su nombre en Homebrew, si publica una huella y no lo ha retirado (23-12-2026) ; su página
+iina ; IINA ; Ver vídeos ; iina ; https://iina.io
+blackmagic ; Blackmagic RAW Player ; Ver lo que graban sus cámaras ; ; https://www.blackmagicdesign.com/products/blackmagicraw
+foobar2000 ; foobar2000 ; Oír música de formatos raros ; foobar2000 ; https://www.foobar2000.org/mac
+vlc ; VLC ; Ver y oír casi cualquier cosa ; vlc ; https://www.videolan.org/vlc/
+audacity ; Audacity ; Editar sonido ; audacity ; https://www.audacityteam.org
+musescore ; MuseScore ; Leer y escribir partituras ; musescore ; https://musescore.org
+gimp ; GIMP ; Editar imágenes ; gimp ; https://www.gimp.org
+krita ; Krita ; Dibujar ; krita ; https://krita.org
+inkscape ; Inkscape ; Dibujo vectorial ; inkscape ; https://inkscape.org
+rawtherapee ; RawTherapee ; Revelar fotos ; rawtherapee ; https://rawtherapee.com
+darktable ; darktable ; Revelar fotos ; ; https://www.darktable.org
+scribus ; Scribus ; Maquetar ; scribus ; https://www.scribus.net
+penpot ; Penpot ; Diseñar pantallas ; ; https://penpot.app
+horos ; Horos ; Ver pruebas médicas ; ; https://horosproject.org
+calibre ; Calibre ; Leer y convertir libros ; calibre ; https://calibre-ebook.com
+thorium ; Thorium Reader ; Leer libros prestados ; thorium ; https://www.edrlab.org/software/thorium-reader/
+yacreader ; YACReader ; Leer cómics ; yacreader ; https://www.yacreader.com
+djview ; DjView ; Leer libros escaneados ; ; https://djvu.sourceforge.net
+okular ; Okular ; Leer documentos ; ; https://okular.kde.org
+ade ; Adobe Digital Editions ; Descargar libros con un .acsm ; adobe-digital-editions ; https://www.adobe.com/solutions/ebook/digital-editions.html
+libreoffice ; LibreOffice ; Documentos, hojas y presentaciones ; libreoffice ; https://www.libreoffice.org
+projectlibre ; ProjectLibre ; Planificar proyectos ; projectlibre ; https://www.projectlibre.com
+texstudio ; TeXstudio ; Escribir en LaTeX ; ; https://www.texstudio.org
+drawio ; draw.io ; Hacer diagramas ; drawio ; https://www.drawio.com
+freeplane ; Freeplane ; Mapas de ideas ; freeplane ; https://www.freeplane.org
+thunderbird ; Thunderbird ; Correo ; thunderbird ; https://www.thunderbird.net
+aegisub ; Aegisub ; Editar subtítulos ; aegisub ; https://aegisub.org
+vscodium ; VSCodium ; Leer y escribir código ; vscodium ; https://vscodium.com
+jupyter ; JupyterLab ; Cuadernos de Python ; jupyterlab-app ; https://jupyter.org
+fontforge ; FontForge ; Hacer tipos de letra ; ; https://fontforge.org
+keka ; Keka ; Comprimir y descomprimir ; keka ; https://www.keka.io
+unarchiver ; The Unarchiver ; Abrir comprimidos raros ; the-unarchiver ; https://theunarchiver.com
+etcher ; balenaEtcher ; Grabar tarjetas y USB ; etcher ; https://etcher.balena.io
+utm ; UTM ; Ordenadores virtuales ; utm ; https://mac.getutm.app
+java ; Java (Temurin) ; Abrir programas de Java ; temurin ; https://adoptium.net
+ruffle ; Ruffle ; Abrir lo que se hizo en Flash ; ruffle ; https://ruffle.rs
+ares ; ares ; Jugar a consolas antiguas ; ares-emulator ; https://ares-emu.net
+melonds ; melonDS ; Jugar a Nintendo DS ; ; https://melonds.kuribo64.net
+dolphin ; Dolphin ; Jugar a GameCube y Wii ; dolphin ; https://dolphin-emu.org
+retroarch ; RetroArch ; Ordenadores y consolas antiguas ; ; https://www.retroarch.com
+multipatch ; MultiPatch ; Aplicar parches a juegos ; multipatch ; https://projects.sappharad.com/multipatch/
+blender ; Blender ; Tres dimensiones ; blender ; https://www.blender.org
+prusaslicer ; PrusaSlicer ; Preparar impresiones 3D ; prusaslicer ; https://www.prusa3d.com/prusaslicer/
+freecad ; FreeCAD ; Diseño industrial ; freecad ; https://www.freecad.org
+librecad ; LibreCAD ; Planos ; ; https://librecad.org
+kicad ; KiCad ; Circuitos ; kicad ; https://www.kicad.org
+qgis ; QGIS ; Mapas ; qgis ; https://qgis.org
+cloudcompare ; CloudCompare ; Nubes de puntos ; cloudcompare ; https://www.cloudcompare.org
+lmstudio ; LM Studio ; Usar modelos de IA ; lm-studio ; https://lmstudio.ai
+dbbrowser ; DB Browser for SQLite ; Bases de datos ; db-browser-for-sqlite ; https://sqlitebrowser.org
+dbeaver ; DBeaver ; Bases de datos grandes ; dbeaver-community ; https://dbeaver.io
+pymol ; PyMOL ; Moléculas ; ; https://pymol.org
+joplin ; Joplin ; Notas ; joplin ; https://joplinapp.org
+keepassxc ; KeePassXC ; Contraseñas ; keepassxc ; https://keepassxc.org
+tunnelblick ; Tunnelblick ; Conectarse a una VPN ; tunnelblick ; https://tunnelblick.net

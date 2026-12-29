@@ -1,0 +1,13 @@
+[package]
+name = "undaload-agua"
+description = "Agua simulada: la ola que se lleva lo borrado, calculada gota a gota y dejada en una tira de fotogramas de puntos."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+
+[dev-dependencies]
+undaload-encierro.workspace = true

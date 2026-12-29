@@ -1,0 +1,17 @@
+[package]
+name = "undaload-manos"
+description = "Sigue los pasos del Instalador de macOS por accesibilidad, sin leer nada que no reconozca."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# La caja en la que se lee el paquete.
+undaload-sistema = { path = "../undaload-sistema" }
+# Cadenas, listas y diccionarios de Core Foundation, que es en lo que habla la accesibilidad.
+core-foundation = "0.10"
+
+[dev-dependencies]
+undaload-encierro.workspace = true

@@ -1,0 +1,133 @@
+{
+  "items": [
+    {
+      "id": 512070,
+      "name": "魔女コス/witch cos(XL,ill,pony)",
+      "type": "LORA",
+      "modelVersions": [
+        {
+          "downloadUrl": "https://civitai.com/api/download/models/2025370",
+          "publishedAt": "2025-07-19T07:45:16.573Z",
+          "stats": {
+            "downloadCount": 1050,
+            "thumbsUpCount": 144,
+            "thumbsDownCount": 1
+          },
+          "files": [
+            {
+              "sizeKB": 62577.5078125,
+              "hashes": {
+                "AutoV1": "F795C266",
+                "AutoV2": "E284C0255D",
+                "SHA256": "E284C0255DA349FB335BA0DAE054C1B7F247E1A4717242DCA7CDEB4EF1B440C4",
+                "CRC32": "DBFDCD97",
+                "BLAKE3": "0B96A29A42B3AFD258965CBD8A34C9D0757AD58E96F0890836333DB97FD75F91",
+                "AutoV3": "A468B2A32E6D",
+                "SHA256_12": "E284C0255DA3"
+              }
+            }
+          ]
+        },
+        {
+          "downloadUrl": "https://civitai.com/api/download/models/569097",
+          "publishedAt": "2024-06-13T00:16:03.584Z",
+          "stats": {
+            "downloadCount": 2576,
+            "thumbsUpCount": 318,
+            "thumbsDownCount": 0
+          },
+          "files": [
+            {
+              "sizeKB": 56076.62890625,
+              "hashes": {
+                "AutoV1": "E51C08EF",
+                "AutoV2": "F89E2CE5F3",
+                "SHA256": "F89E2CE5F34960E3A129C450E291AD3F71B800FA370FF683A88B76E2B87D027D",
+                "CRC32": "C30A5F9A",
+                "BLAKE3": "188F3F86AC203A46B8438B2868AC578F3ED72F2AE9CCA0E96909E18F60E6928E",
+                "AutoV3": "C9D970F6D815",
+                "SHA256_12": "F89E2CE5F349"
+              }
+            }
+          ]
+        },
+        {
+          "downloadUrl": "https://civitai.com/api/download/models/1001507",
+          "publishedAt": "2024-10-28T00:23:08.672Z",
+          "stats": {
+            "downloadCount": 1915,
+            "thumbsUpCount": 188,
+            "thumbsDownCount": 0
+          },
+          "files": [
+            {
+              "sizeKB": 62576.109375,
+              "hashes": {
+                "AutoV1": "7D663355",
+                "AutoV2": "B754B166AE",
+                "SHA256": "B754B166AE7B8E43A9FEB08E5E3D638CA5551C930716C1E6517F08059E712A42",
+                "CRC32": "254F8027",
+                "BLAKE3": "2688DDE3E801C6F5AFAC796D042B25D3C21C16DE80D5582C8AC7AD2ED1800ACB",
+                "AutoV3": "CDDDEFBEAE92",
+                "SHA256_12": "B754B166AE7B"
+              }
+            }
+          ]
+        },
+        {
+          "downloadUrl": "https://civitai.com/api/download/models/569821",
+          "publishedAt": "2025-01-23T12:59:00.789Z",
+          "stats": {
+            "downloadCount": 911,
+            "thumbsUpCount": 72,
+            "thumbsDownCount": 0
+          },
+          "files": [
+            {
+              "sizeKB": 56076.60546875,
+              "hashes": {
+                "AutoV1": "B8AD9620",
+                "AutoV2": "32B5657956",
+                "SHA256": "32B56579565E2B06B51973D711D47CE699FD1FB371C399DB227661DECF6AC631",
+                "CRC32": "439DB4B2",
+                "BLAKE3": "8C671B8852CE573048CA066B3FCE5346319E123D85051854CA82EEAFCBE563E2",
+                "AutoV3": "B10D728D2175",
+                "SHA256_12": "32B56579565E"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 78280,
+      "name": "WitchcraftPunkAI - konyconi",
+      "type": "LORA",
+      "modelVersions": [
+        {
+          "downloadUrl": "https://civitai.com/api/download/models/83078",
+          "publishedAt": "2023-05-27T20:20:35.699Z",
+          "stats": {
+            "downloadCount": 5546,
+            "thumbsUpCount": 517,
+            "thumbsDownCount": 0
+          },
+          "files": [
+            {
+              "sizeKB": 147570.2421875,
+              "hashes": {
+                "AutoV1": "3D0DB733",
+                "AutoV2": "C4BC56E713",
+                "SHA256": "C4BC56E713684FEA31B3127D508F8D0F391A807901B440D9609FD641676ADDBF",
+                "CRC32": "E5AA54C7",
+                "BLAKE3": "5D03602E6D605AB6853A3B2BF178E47E3F1E52D574E0A09879C97A67AE12C065",
+                "AutoV3": "C6890AD14D50",
+                "SHA256_12": "C4BC56E71368"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

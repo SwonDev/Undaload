@@ -1,0 +1,15 @@
+%!PS-Adobe-3.0
+%%Pages: 2
+%%BoundingBox: 0 0 595 842
+/titulo { /Times-Bold findfont 32 scalefont setfont } def
+/texto { /Times-Roman findfont 16 scalefont setfont } def
+%%Page: 1 1
+titulo 72 740 moveto (Tabla de mareas) show
+texto 0 1 23 { dup 24 mul 690 exch sub 72 exch moveto 12 string cvs show (:00) show } for
+0.1 0.36 0.52 setrgbcolor 3 setlinewidth
+newpath 300 690 moveto 0 5 550 { dup 2 mul sin 60 mul 300 add exch 690 exch sub lineto } for stroke
+showpage
+%%Page: 2 2
+titulo 72 740 moveto (Bajamar) show
+showpage
+%%EOF

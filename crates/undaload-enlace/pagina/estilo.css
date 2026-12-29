@@ -1,0 +1,72 @@
+/* Los colores de Marea, el tema de serie de Undaload (DESIGN.md, 2). */
+:root {
+  color-scheme: light dark;
+  --pagina: light-dark(#eaefee, #070b0d);
+  --texto: light-dark(#121f22, #e9f0ef);
+  --segundo: light-dark(#47595c, #9dabac);
+  --detalle: light-dark(#536467, #849395);
+  --alzado: light-dark(#dde5e3, #162024);
+  --relleno: light-dark(#0a7072, #0b7a7c);
+  --acento: light-dark(#087375, #4fd8c9);
+  --agua-1: light-dark(#e85d5a, #ff8f8a);
+  --agua-2: light-dark(#8a5cd6, #b38cf2);
+  --agua-3: light-dark(#2b7fd9, #58a6f5);
+  --agua-4: light-dark(#0b9a92, #4fe0cf);
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html {
+  background: var(--pagina);
+  color: var(--texto);
+  font: 1.0625rem/1.45 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+  accent-color: var(--acento);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+body { margin: 0; min-height: 100dvh; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+h1, p, ul { margin: 0; padding: 0; }
+header, main { width: 100%; max-width: 640px; margin-inline: auto; padding-inline: max(24px, env(safe-area-inset-left)) max(24px, env(safe-area-inset-right)); }
+header { display: flex; align-items: center; gap: 10px; padding-top: calc(12px + env(safe-area-inset-top)); font-weight: 600; }
+main { padding-top: clamp(40px, 13dvh, 128px); }
+
+/* Lo que se manda es lo único grande de la página. */
+h1 { font-size: clamp(1.75rem, 1.2rem + 2.6vw, 2.5rem); line-height: 1.12; font-weight: 650; letter-spacing: -.02em; text-wrap: balance; margin-block: 6px 8px; }
+.dato { color: var(--segundo); font-variant-numeric: tabular-nums; }
+#aviso { color: var(--detalle); font-size: .9375rem; margin-top: 20px; max-width: 36em; }
+#aviso:empty, #dicho:empty, #cuanto:empty, #antes:empty { display: none; }
+#dicho { max-width: 34em; margin-top: 12px; color: var(--segundo); text-wrap: pretty; }
+#salidas { margin: 12px 0 0; padding-inline-start: 1.2em; color: var(--segundo); max-width: 34em; }
+#salidas li + li { margin-top: 6px; }
+#salidas a { color: var(--acento); }
+header a { color: inherit; text-decoration: none; padding-block: 11px; }
+header a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+progress { width: 100%; height: 6px; margin-top: 18px; appearance: none; border: 0 solid; border-radius: 3px; overflow: clip; background: var(--alzado); }
+progress::-webkit-progress-bar { background: transparent; }
+progress::-webkit-progress-value { background: var(--acento); transition: inline-size .3s linear; }
+progress::-moz-progress-bar { background: var(--acento); }
+
+.mandos { display: flex; flex-wrap: wrap; gap: 10px; }
+.mandos:has(button:not([hidden])) { margin-top: 24px; }
+button {
+  font: inherit; font-weight: 600; min-height: 48px; padding: 0 22px; border: 0; border-radius: 10px;
+  cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none;
+  transition: transform .12s ease-out, background-color .12s ease-out;
+}
+.lleno { background: var(--relleno); color: #fff; }
+.suave { background: var(--alzado); color: var(--texto); }
+button:active { transform: scale(.97); }
+button:disabled { cursor: not-allowed; opacity: .55; }
+@media (hover: hover) and (pointer: fine) {
+  .lleno:hover { background: color-mix(in oklab, var(--relleno), #000 14%); }
+  .suave:hover { background: color-mix(in oklab, var(--alzado), var(--texto) 8%); }
+}
+@media (max-width: 480px) { .mandos button { flex: 1 1 100%; } }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 3px; border-radius: 4px; }
+button:focus-visible { border-radius: 10px; }
+
+/* El agua ocupa lo que sobra y sube con lo que se recibe. Nunca pasa por detrás de un texto. */
+#mar { flex: 1 1 0; min-height: 96px; width: 100%; display: block; margin-top: 28px; pointer-events: none; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { *, ::-webkit-progress-value { transition: none !important; } }
+@media (forced-colors: active) { progress { border: 1px solid; } }

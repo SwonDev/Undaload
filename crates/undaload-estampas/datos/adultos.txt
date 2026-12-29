@@ -1,0 +1,100 @@
+# El ambiente de lo de adultos: el sitio, la hora, la estación, la época y el género de la historia. Es una lista
+# cerrada: lo que no está aquí no se mira. Mismo formato que `lexico.txt`, y va aparte para que no se mezclen.
+#
+# Aquí no entra nada que hable de personas, de cuerpos ni de lo que hacen, y tampoco de clases, colegios ni edades.
+# Lo que se dibuja sale de una lista de símbolos sin nadie (`adultos.rs`): añadir una palabra no la abre.
+[palabras]
+# --- sitios
+playa beach costa coast isla island tropical caribe = s:isla_palmera|ola|barco l:costa h:amanecer
+mar sea oceano ocean = s:ola|barco|ancla l:mar
+yate yacht barco boat crucero cruise = s:barco|crucero|ancla l:mar
+piscina pool = s:ola|martini l:costa h:dia
+hotel motel = s:cortina|llave|hotel l:calle h:noche
+ciudad city urbano urban = s:luna_ventana|azotea|rascacielos l:ciudad h:luna
+calle street = s:faro_calle l:calle h:noche
+casa home house hogar = s:cortina|puerta|luna_ventana l:habitacion
+oficina office = s:lampara|maquina_escribir|reloj l:habitacion
+cocina kitchen = s:copa|taza|vela l:habitacion
+bar pub club discoteca nightclub = s:neon|martini|brindis l:calle h:noche
+casino poker = s:naipes|dados|monedas h:noche
+teatro theater theatre cabaret escenario stage show = s:terciopelo|camerino|telon l:teatro g:foco
+cine cinema movie film pelicula = s:proyector|rollo|entrada l:teatro
+estudio studio plato = s:camara|objetivo|proyector g:foco
+biblioteca library = s:libro|vela|lampara l:habitacion
+tren train = s:tren|maleta|reloj l:campo
+coche car garaje garage = s:volante|coche|faro_calle l:carretera h:noche
+carretera road autopista highway = s:coche|carretera l:desierto h:amanecer
+avion plane airplane aeropuerto airport vuelo flight = s:avion|maleta l:cielo
+campo countryside country rural granja farm = s:huerto|arbol|molino l:campo h:amanecer
+jardin garden = s:flor|rosa|abanico l:campo h:dia
+bosque forest woods = s:arbol|bosque l:bosque h:luna
+montana mountain mountains = s:montana|cabana l:montanas
+cabana cabin cottage = s:cabana|hoguera l:bosque t:nieve h:noche
+desierto desert = s:desierto|sol l:dunas h:disco
+castillo castle palacio palace mansion = s:castillo|corona|vela l:montanas h:luna
+paris francia france french = s:eiffel|copa l:ciudad h:noche
+venecia venice carnaval carnival = s:mascara_plumas|antifaz|puente_piedra l:pueblo h:luna
+japon japan tokio tokyo kioto kyoto = s:torii|abanico l:japon
+roma rome italia italy grecia greece = s:templo|copa l:ruinas
+londres london = s:campanario|paraguas l:ciudad t:niebla
+nueva_york new_york = s:rascacielos|ventana l:ciudad h:luna
+espacio space galaxy galaxia = s:planeta|nave|cohete l:espacio
+# --- horas y tiempo
+noche night nights noches medianoche midnight nocturno = s:luna_creciente|vela|ventana h:luna
+luna moon moonlight = s:luna|ventana h:luna
+manana morning desayuno breakfast = s:taza|ventana|sol h:dia
+amanecer sunrise dawn atardecer sunset = s:sol|ventana l:mar h:amanecer
+siesta tarde afternoon = s:abanico|ventana h:dia
+lluvia rain rainy = s:paraguas|ventana t:lluvia
+nieve snow = s:copo|cabana l:nieve t:nieve
+tormenta storm = s:rayo|ventana t:tormenta
+# --- estaciones y fiestas
+verano summer = s:sol|helado|isla_palmera l:costa h:dia
+otono autumn = s:hoja|arbol l:bosque
+invierno winter = s:copo|hoguera l:nieve t:nieve
+primavera spring = s:flor|mariposa l:campo h:dia
+navidad christmas xmas = s:arbol_navidad|regalo t:nieve
+halloween = s:calabaza|vela l:bosque h:luna
+san_valentin valentine valentines = s:rosa|carta|corazon
+cumpleanos birthday aniversario anniversary = s:tarta|copa g:destellos
+fiesta party celebracion = s:brindis|globo|martini g:destellos
+boda wedding = s:anillo|campana|tarta
+vacaciones vacation holiday viaje trip travel = s:maleta|avion|isla_palmera
+# --- épocas
+vintage retro clasico classic antiguo = s:gramofono|camara|proyector
+anos_70 70s seventies = s:musica|disco g:destellos
+anos_80 80s eighties = s:casete|radio|recreativa
+anos_90 90s nineties = s:casete|disco
+victoriano victorian epoca = s:abanico|carta|pluma
+medieval = s:castillo|corona|copa l:montanas
+barroco baroque = s:vela|espejo|mascara
+# --- de qué va la historia
+romance romantico romantica romantic amor love = s:rosa|carta|vela
+misterio mystery secreto secret secretos secrets = s:llave|antifaz|candado h:noche
+intriga thriller suspense = s:lupa|llave|reloj h:noche
+espias espia spy agent = s:maleta|llave|telefono h:noche
+fantasia fantasy = s:bola_cristal|castillo|varita l:montanas h:luna
+ciencia_ficcion sci_fi scifi futuro future = s:planeta|cohete|ovni l:espacio
+terror horror vampiro vampire gotico gothic = s:vela|castillo|murcielago h:luna
+comedia comedy parodia parody = s:mascara|mascaras l:teatro
+drama = s:telon|mascaras l:teatro
+aventura adventure = s:mapa|brujula|barco
+pirata piratas pirate pirates = s:pirata_barco|cofre|ancla l:mar
+oeste western = s:sombrero|carreta l:desierto h:amanecer
+documental documentary entrevista interview = s:camara|microfono
+musical musica music = s:piano|saxofon|microfono g:notas
+magia magic = s:chistera|naipes|varita g:destellos
+juego game = s:dados|naipes
+# --- ambiente
+terciopelo velvet seda silk satin = s:terciopelo|copa l:teatro
+neon neones = s:neon l:calle h:noche g:destellos
+antifaz mascarada masquerade enmascarado masked mask = s:antifaz|mascara_plumas l:teatro
+vela velas candle candles candlelight = s:vela
+vino wine champan champagne copa = s:brindis|copa|botella
+coctel cocktail martini = s:martini
+rosa rosas rose roses petalos = s:rosa
+espejo mirror = s:espejo
+llave key cerradura = s:llave|candado
+carta letter diario diary = s:carta|pluma
+casero homemade amateur webcam camara camera = s:camara|objetivo
+lujo luxury elegante elegant glamour = s:diamante|copa|anillo g:destellos

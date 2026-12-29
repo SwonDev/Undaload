@@ -1,0 +1,130 @@
+[package]
+name = "undaload-engines"
+description = "Motores de descarga: librqbit embebido, eD2k con su amuled, directas y vídeos."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# Motor BitTorrent embebido (Session::new + AddTorrent::from_url, progreso y eventos).
+librqbit = { path = "../../vendor/librqbit" }
+
+# Parser de URIs magnet (magnet:?xt=…) para dedupe/normalización por infohash.
+magnet-url = "3.0.0"
+
+# Estado persistido de descargas y veredictos (SQLite local).
+rusqlite = { version = "0.42", features = ["bundled"] }
+
+# HTTP propio: amuleapi, descargas directas, componentes y listas.
+reqwest = { version = "0.13", features = ["json"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "fs", "io-util", "net", "process"] }
+# Corta de golpe la sesión de torrents al cambiar de red (el mismo que usa librqbit).
+tokio-util = "0.7"
+
+# Esperar a varias búsquedas de Kad a la vez sin sacarlas de la tarea que las puede cancelar.
+futures-util = { version = "0.3", default-features = false, features = ["alloc"] }
+
+# Apertura automática de puertos (PCP → NAT-PMP → UPnP IGD) para ID alta en eD2k y torrents.
+crab_nat = "0.8"
+igd-next = { version = "0.18", features = ["aio_tokio"] }
+
+# MD5 de ECPassword en amule.conf (formato exigido por amuled).
+md-5 = "0.11"
+
+# Los tipos que van dentro de la copia para otro Mac.
+serde = { version = "1", features = ["derive"] }
+
+# Contratos JSON de amuleapi y de los motores (Value → tipos del crate).
+serde_json = "1"
+
+# Gate: hash-first del gate — SHA-256 de cada archivo (streaming, sin cargar en
+# memoria).
+sha2 = "0.11"
+
+# Creación de archivos .torrent (piezas e infohash SHA-1, BEP 3).
+sha1 = "0.11"
+# La suma de los archivos que van partidos por enlace.
+crc32fast = "1.5"
+
+# Gate: reglas YARA-X de fake-bait (yara-x 1.25.0): compilación y escaneo sin subprocess.
+yara-x = "1.25.0"
+
+# Política SSRF (IP públicas y DNS fijado) compartida con undaload-sources sin arrastrar Tor.
+undaload-sources = { workspace = true, default-features = false }
+# Qué sale de una carpeta que se comparte. Sin Tor: eso lo pone la interfaz.
+undaload-compartir = { workspace = true }
+# Mandar algo a quien no tiene la app: un enlace que se abre en su navegador.
+undaload-enlace = { workspace = true }
+# Lo piden los rasgos de librqbit para leer una carpeta compartida (ya iba en el árbol con él).
+anyhow = "1"
+# Comprobación única de versión de macOS y arquitectura.
+undaload-sistema = { workspace = true }
+undaload-idioma = { workspace = true }
+# Qué versión de cada programa ajeno se usa, y cómo se cambia.
+undaload-piezas = { workspace = true }
+# El proceso encerrado que lee cómics, imágenes, PDF, comprimidos y etiquetas de música.
+undaload-taller = { workspace = true }
+undaload-etiquetas = { workspace = true }
+# La sesión de la persona en una web de vídeos.
+undaload-cuenta = { workspace = true }
+
+# Papelera de macOS (NSFileManager), que dice dónde queda lo que se tira, y etiquetas del Finder.
+objc2 = "0.6"
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSArray", "NSDictionary", "NSEnumerator", "NSError", "NSFileManager", "NSString", "NSURL", "NSValue"] }
+
+# El `.torrent` dentro de la copia para otro Mac (ya iba en el árbol de dependencias).
+base64 = "0.23"
+
+# DB-IP Lite (CC BY 4.0), empaquetada para resolver el país sin consultas externas.
+maxminddb = "0.35"
+
+# Descargas públicas de MEGA: AES-128-CTR y comprobación del MAC por bloques.
+aes = "0.9"
+ctr = "0.10"
+zeroize = "1"
+
+# Un nombre con tilde se puede escribir de dos maneras: entre dos Mac tiene que ser el mismo.
+unicode-normalization = "0.1"
+
+# Huecos en un archivo y marca de oculto (`restos.rs`): la biblioteca estándar no los tiene.
+libc = "0.2"
+
+# Descompresión gzip en streaming para acotar la lista de bloqueo (sin subprocesos).
+flate2 = "1.1.11"
+
+# Mirar por dentro los modelos de PyTorch, que son un ZIP (ya iba en el árbol con yara-x).
+zip = { version = "9.10", default-features = false, features = ["deflate-flate2"] }
+
+# Medir si la ventana de un juego está negra o quieta (ya iba en el árbol con `image`).
+png = "0.18"
+
+# Las teles de casa (`tele/`): su conexión cifrada, su XML y salir por la red de casa aunque haya una
+# VPN. Los tres iban ya en el árbol de dependencias.
+tokio-rustls = { version = "0.26", default-features = false, features = ["aws_lc_rs", "tls12"] }
+roxmltree = "0.21"
+# Lo que mira macOS en un certificado: en los servidores de casa, si no vale, se le pregunta a la persona. Es el de reqwest.
+rustls-platform-verifier = "0.7"
+socket2 = { version = "0.6", features = ["all"] }
+
+# En qué letras están los nombres de un ZIP antiguo (ya iba en el árbol por los lectores de texto).
+chardetng = "1"
+
+# Firma de las publicaciones de yt-dlp (`firma_pgp.rs`): solo comprueba, nunca firma ni descifra.
+rsa = { version = "0.10", default-features = false }
+
+# Hace de taller cuando se arranca con su argumento.
+[[test]]
+name = "etiquetas"
+harness = false
+
+[dev-dependencies]
+# Certificados caducados y de otro nombre para las pruebas (el mismo que usa undaload-casa).
+rcgen = { version = "0.14", default-features = false, features = ["aws_lc_rs", "crypto"] }
+# Para hablar uTP con el motor haciéndose pasar por otro (el mismo que usa librqbit).
+librqbit-utp = "0.7"
+undaload-encierro.workspace = true
+# Firmar listas de piezas con claves que nacen y mueren en las pruebas.
+rune-update = { workspace = true, features = ["packaging"] }
+tokio = { version = "1", features = ["test-util"] }

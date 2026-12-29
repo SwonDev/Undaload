@@ -1,0 +1,17 @@
+<!doctype html><meta charset=utf-8><title>Livebox</title><script src="/comun.js"></script>
+<div id=entrada><form onsubmit="sessionStorage.dentro=1;location.reload();return false"><label>Usuario <input value=admin></label>
+<label>Contraseña <input id=clave type=password required></label><button>Acceder</button></form></div>
+<div id=casa hidden><ul><li><a href="#" onclick="ve(1)">Configuración avanzada</a><li><a href="#">Mi Wi-Fi</a></ul>
+<ul id=n1 hidden><li><a href="#" onclick="ve(2)">Configuración de la red</a><li><a href="#">Cortafuegos</a><li><a href="#">Administración remota</a></ul>
+<div id=n2 hidden><a role=tab href="#">DHCP</a> <a role=tab href="#" onclick="ve(3)">NAT/PAT</a> <a role=tab href="#">DMZ</a></div>
+<div id=n3 hidden><h2>NAT/PAT</h2><table id=lista><tr><th>Aplicación/Servicio<th>Puerto interno<th>Puerto externo<th>Protocolo<th>Equipo<th>Activar<th></tr>
+<tr><td><input name=nom><td><input name=int maxlength=11><td><input name=ext maxlength=11><td><select name=pro><option>TCP<option>UDP<option>Ambos</select>
+<td><select name=dir><option>Elige<option>tele-del-salon<option>macbook</select><td><input type=checkbox name=act><td><button type=button onclick="anade()">Guardar</button></tr></table></div></div>
+<script>
+const v=n=>document.getElementsByName(n)[0];
+function ve(n){sessionStorage.en=n;location.reload()}
+function anade(){if(!v("dir").selectedIndex)return alert("Elige un equipo");
+guarda({n:v("nom").value,ip:v("dir").value,p:v("pro").value,e:v("ext").value,i:v("int").value,a:v("act").checked});location.reload()}
+if(sessionStorage.dentro){entrada.remove();casa.hidden=false;for(let i=1;i<=(sessionStorage.en??0);i++)$("n"+i).hidden=false}
+pinta("lista",r=>[r.n,r.i,r.e,r.p,r.ip,r.a?"Sí":"No"]);
+</script>

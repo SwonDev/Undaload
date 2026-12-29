@@ -1,0 +1,31 @@
+{
+  "undaload": "tema 1",
+  "nombre": "Escarcha",
+  "oscura": {
+    "pagina": "#10161b",
+    "tinta": "#e9f0f4",
+    "acento": "#8fc3dd",
+    "aguas": [
+      "#dfe9ee",
+      "#93b3c4",
+      "#56788f",
+      "#6f7f9f"
+    ]
+  },
+  "clara": {
+    "pagina": "#d9e3e9",
+    "tinta": "#14222b",
+    "acento": "#1f5f80",
+    "aguas": [
+      "#8aa3b1",
+      "#5b8197",
+      "#2f566d",
+      "#5a6488"
+    ]
+  },
+  "olas": 0.7,
+  "movimiento": 0.3,
+  "transparencia": 0.7,
+  "esquinas": 0.6,
+  "letra": "sistema"
+}

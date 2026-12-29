@@ -1,0 +1,31 @@
+{
+  "undaload": "tema 1",
+  "nombre": "Gaceta",
+  "oscura": {
+    "pagina": "#14161a",
+    "tinta": "#efeadd",
+    "acento": "#e9e2cf",
+    "aguas": [
+      "#e4ddca",
+      "#a39f94",
+      "#c4543c",
+      "#68737d"
+    ]
+  },
+  "clara": {
+    "pagina": "#e8e4d5",
+    "tinta": "#171614",
+    "acento": "#2c2a27",
+    "aguas": [
+      "#8d8a7c",
+      "#4d4b44",
+      "#b23a24",
+      "#3f5a68"
+    ]
+  },
+  "olas": 0.2,
+  "movimiento": 0.25,
+  "transparencia": 0.15,
+  "esquinas": 0.0,
+  "letra": "remates"
+}

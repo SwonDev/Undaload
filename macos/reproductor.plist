@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Lo que el modo reforzado de macOS quita y necesita quien reproduce los vídeos, que es otro programa (`undaload-reproductor`)
+  con su propio identificador. Lo pone scripts/firmar.sh. A él la persona no le ha permitido nada: por eso puede cargar una
+  biblioteca ajena, y la app, que sí tiene permisos, no.
+-->
+<plist version="1.0">
+<dict>
+	<!--
+	  Para qué: cargar la libmpv, que se prepara y se firma en el Mac de cada persona.
+	  Sin él: no se ve ningún vídeo dentro de la ventana.
+	-->
+	<key>com.apple.security.cs.disable-library-validation</key>
+	<true/>
+	<!--
+	  Para qué: la libmpv trae LuaJIT, que prepara código en memoria sin firmar.
+	  Es lo que ya tenía cuando este trabajo lo hacía la app.
+	-->
+	<key>com.apple.security.cs.allow-unsigned-executable-memory</key>
+	<true/>
+</dict>
+</plist>

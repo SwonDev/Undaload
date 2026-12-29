@@ -1,0 +1,35 @@
+{
+ "query": {
+  "search": [
+   {
+    "ns": 0,
+    "title": "Cello Suite No. 5, in C minor (Bach, Johann Sebastian)",
+    "snippet": "#REDIRECT [[6 <span class='searchmatch'>Cello</span> Suites, BWV 1007-1012 (<span class='searchmatch'>Bach</span>, Johann Sebastian)]]\n",
+    "size": 68,
+    "wordcount": 8,
+    "timestamp": "2010-12-27T22:35:11Z"
+   },
+   {
+    "ns": 0,
+    "title": "6 Cello Suites, BWV 1007-1012 (Bach, Johann Sebastian)",
+    "snippet": "|Performer Categories=Fournier, Pierre=<span class='searchmatch'>cello</span>\n|Editor={{LinkCopy|Anna Magdalena|<span class='searchmatch'>Bach</span>|1701|1760}}\n",
+    "size": 31350,
+    "wordcount": 3783,
+    "timestamp": "2026-11-22T21:35:33Z"
+   },
+   {
+    "ns": 0,
+    "title": "Cello Suite No.1 in G major, BWV 1007 (Bach, Johann Sebastian)",
+    "snippet": "|Performers={{GardnerPerf|Colin Carr (<span class='searchmatch'>cello</span>)}}\n|Performer Categories=Fournier, Pierre=<span class='searchmatch'>cello</span>\n",
+    "size": 41886,
+    "wordcount": 5161,
+    "timestamp": "2026-12-14T12:15:27Z"
+   }
+  ]
+ },
+ "query-continue": {
+  "search": {
+   "sroffset": 20
+  }
+ }
+}

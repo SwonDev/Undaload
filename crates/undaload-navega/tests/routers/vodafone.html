@@ -1,0 +1,21 @@
+<!doctype html><meta charset=utf-8><title>Vodafone</title><script src="/comun.js"></script>
+<style>.oct{width:36px}dialog[open]{display:block}</style>
+<div id=entrada><label>Contraseña <input id=clave type=password></label><button onclick="sessionStorage.dentro=1;location.reload()">Iniciar sesión</button></div>
+<div id=casa hidden><div class=menu><span onclick="ve(0)">Vista general</span> <span onclick="ve(1)">Internet</span> <span>Wi-Fi</span></div>
+<div id=n1 hidden><a href="#">Cortafuegos</a> <a href="#" onclick="ve(2)">Redirección de puertos</a> <a href="#">DMZ</a></div>
+<div id=n2 hidden><h1>Asignación de puertos</h1><table id=lista><tr><th>Servicio<th>Dispositivo<th>Protocolo<th>Puerto público<th>Puerto local<th></tr></table>
+<button onclick="cuadro.showModal()">+</button> <button id=aplica disabled onclick="sessionStorage.aplicado=1;aplica.disabled=true">Aplicar</button></div></div>
+<dialog id=cuadro><h3>Nueva</h3><form onsubmit="return false"><p><label>Servicio <input name=nom></label>
+<table><tr><td>Dirección IP<td><input class=oct maxlength=3> . <input class=oct maxlength=3> . <input class=oct maxlength=3> . <input class=oct maxlength=3></tr>
+<tr><td>Protocolo<td><label><input type=radio name=pro value=TCP checked>TCP</label><label><input type=radio name=pro value=UDP>UDP</label></tr>
+<tr><td>Puerto público<td><input name=ext> - <input name=ext2></tr><tr><td>Puerto local<td><input name=int> - <input name=int2></tr></table>
+<button type=button onclick="cuadro.close()">Cancelar</button><button type=button onclick="anade()">Guardar</button></form></dialog>
+<script>
+const v=n=>document.getElementsByName(n)[0].value;
+function ve(n){sessionStorage.en=n;location.reload()}
+function anade(){guarda({n:v("nom"),ip:[...document.querySelectorAll(".oct")].map(o=>o.value).join("."),p:document.querySelector("[name=pro]:checked").value,e:v("ext")+"-"+v("ext2"),i:v("int")+"-"+v("int2")});
+sessionStorage.falta=1;location.reload()}
+if(sessionStorage.dentro){entrada.remove();casa.hidden=false;for(let i=1;i<=(sessionStorage.en??0);i++)$("n"+i).hidden=false}
+aplica.disabled=!sessionStorage.falta;
+pinta("lista",r=>[r.n,r.ip,r.p,r.e,r.i]);
+</script>

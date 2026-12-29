@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf-8><title>ASUS Wireless Router RT-AX58U</title><script src="/comun.js"></script>
+<div id=entrada><input placeholder=Username> <input id=clave type=password placeholder=Password> <div role=button onclick="sessionStorage.dentro=1;location.reload()">Sign In</div></div>
+<div id=casa hidden><table><tr><td onclick="ve(0)">Network Map</tr><tr><td>AiProtection</tr><tr><td onclick="ve(1)">WAN</tr><tr><td>Firewall</tr></table>
+<div id=n1 hidden><span onclick="ve(1)">Internet Connection</span> <span>Port Trigger</span> <span onclick="ve(2)">Virtual Server / Port Forwarding</span> <span>DMZ</span></div>
+<div id=n2 hidden><h2>WAN - Virtual Server / Port Forwarding</h2><h3>Virtual Server / Port Forwarding</h3><table><tr><th>Enable Port Forwarding<td><label><input type=radio name=en onclick="sessionStorage.si=1">Yes</label><label><input type=radio name=en checked>No</label></tr></table>
+<table id=lista><tr><th>Service Name<th>External Port<th>Internal Port<th>Internal IP Address<th>Protocol<th>Source IP<th></tr></table>
+<button onclick="cuadro.showModal()">Add profile</button> <input type=button id=aplica value=Apply></div></div>
+<dialog id=cuadro><table><tr><th>Service Name<td><input name=nom></tr><tr><th>Protocol<td><select name=pro><option>TCP<option>UDP<option>BOTH<option>OTHER</select></tr>
+<tr><th>External Port<td><input name=ext></tr><tr><th>Internal Port<td><input name=int> Optional</tr><tr><th>Internal IP Address<td><input name=dir></tr>
+<tr><th>Source IP<td><input name=src> Optional</tr></table><button onclick="cuadro.close()">Cancel</button><button onclick="anade()">OK</button></dialog>
+<script>
+const v=n=>document.getElementsByName(n)[0].value;
+function ve(n){sessionStorage.en=n;location.reload()}
+function anade(){guarda({n:v("nom"),e:v("ext"),i:v("int"),ip:v("dir"),p:v("pro"),s:v("src")});location.reload()}
+if(sessionStorage.dentro){entrada.remove();casa.hidden=false;for(let i=1;i<=(sessionStorage.en??0);i++)$("n"+i).hidden=false}
+if(sessionStorage.si)document.getElementsByName("en")[0].checked=true;
+aplica.onclick=()=>sessionStorage.aplicado=1;pinta("lista",r=>[r.n,r.e,r.i,r.ip,r.p,r.s]);
+</script>

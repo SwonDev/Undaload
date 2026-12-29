@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Undaload</title>
+    <link rel="stylesheet" href="panel.css" />
+    <script type="module" src="panel.js"></script>
+  </head>
+  <body>
+    <main>
+      <p id="dice" role="status" hidden></p>
+      <section id="soltar" aria-label="Soltar enlaces">
+        <p>Suelta aquí un enlace</p>
+        <small>También uno copiado: pégalo con ⌘V</small>
+      </section>
+      <section id="acciones">
+        <button id="mirar" class="principal">Buscar en esta página</button>
+        <button id="pagina">Descargar el vídeo de esta página</button>
+        <button id="abrir" class="llano" hidden>Abrir el panel para soltar enlaces</button>
+      </section>
+      <section id="hallado" hidden aria-label="Lo que hay en esta página">
+        <header>
+          <h1 id="cuantos"></h1>
+          <button id="todos" class="llano">Descargar todo</button>
+        </header>
+        <ul id="lista"></ul>
+      </section>
+    </main>
+  </body>
+</html>

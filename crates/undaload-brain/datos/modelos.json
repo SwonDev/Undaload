@@ -1,0 +1,679 @@
+{
+  "pesos": {
+    "nombre": "Qwen4 35B",
+    "version": "2026.12.16",
+    "cuantizaciones": [
+      {
+        "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "revision": "49f35b4c7e2180028143ce868754e005f9912439",
+        "carpeta": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "sigla": "AD-IQ2_XXS",
+        "reserva": true,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-IQ2_XXS-00001-of-00002.gguf",
+            "bytes": 11619170592,
+            "sha256": "826c0e808837462bef133e96af5e3d32d36ad73d2b55aa73287af796e2ae1597",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-IQ2_XXS-00001-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-IQ2_XXS-00001-of-00002.gguf"
+            ]
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-IQ2_XXS-00002-of-00002.gguf",
+            "bytes": 11520258240,
+            "sha256": "49b857ad091ade192fedea77effbb613853803ec78cfef2a021d0502106ad089",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-IQ2_XS-00002-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-IQ2_XS-00002-of-00002.gguf"
+            ]
+          }
+        ],
+        "expertos": 8891924480,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 2263254528
+      },
+      {
+        "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "revision": "49f35b4c7e2180028143ce868754e005f9912439",
+        "carpeta": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "sigla": "AD-IQ2_XS",
+        "reserva": true,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-IQ2_XS-00001-of-00002.gguf",
+            "bytes": 12709689632,
+            "sha256": "ea8aebb0039f5473b6c36191a45b71465df6c14935201aea24a77a38cac508ba",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-IQ2_XS-00001-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-IQ2_XS-00001-of-00002.gguf"
+            ]
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-IQ2_XS-00002-of-00002.gguf",
+            "bytes": 11520258240,
+            "sha256": "49b857ad091ade192fedea77effbb613853803ec78cfef2a021d0502106ad089",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-IQ2_XS-00002-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-IQ2_XS-00002-of-00002.gguf"
+            ]
+          }
+        ],
+        "expertos": 9982443520,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 2263254528
+      },
+      {
+        "repo": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+        "revision": "6e9fe5b00021fe8b28d062e8467598b855819dc0",
+        "carpeta": "Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+        "sigla": "SC117-IQ2_S",
+        "reserva": true,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-GSQ-RCO-IQ2_S-abliterated-00001-of-00002.gguf",
+            "bytes": 13386391840,
+            "sha256": "e3a5937bda38d3fed42c6897b32abb40c56faf837e9403c5be98881319bd0c38",
+            "espejos": []
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-GSQ-RCO-IQ2_S-abliterated-00002-of-00002.gguf",
+            "bytes": 11520258272,
+            "sha256": "4d5b8de34dffa9faea1191d49dec5ee274638f3d254f97f5a4164bb7bd0e3baf",
+            "sitio": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/8146eb9103ec713fe1b0d34d8d3e93a90283e2ff/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "tambien": [
+              {
+                "bytes": 40960917696,
+                "sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+              },
+              {
+                "bytes": 21760487616,
+                "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ]
+          }
+        ],
+        "expertos": 10078912512,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 2843487744
+      },
+      {
+        "repo": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "revision": "8146eb9103ec713fe1b0d34d8d3e93a90283e2ff",
+        "carpeta": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "sigla": "IQ2_S",
+        "reserva": false,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ2_S-00001-of-00002.gguf",
+            "bytes": 13814210912,
+            "sha256": "92586c2704eb0aad35739f4112b92a5c08716313a3300ef7df6270aeaa22b736",
+            "espejos": []
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ2_S-00002-of-00002.gguf",
+            "bytes": 11520258272,
+            "sha256": "4d5b8de34dffa9faea1191d49dec5ee274638f3d254f97f5a4164bb7bd0e3baf",
+            "sitio": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/8146eb9103ec713fe1b0d34d8d3e93a90283e2ff/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "tambien": [
+              {
+                "bytes": 40960917696,
+                "sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+              },
+              {
+                "bytes": 21760487616,
+                "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ]
+          }
+        ],
+        "expertos": 10506731520,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 2843487744
+      },
+      {
+        "repo": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "revision": "8146eb9103ec713fe1b0d34d8d3e93a90283e2ff",
+        "carpeta": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "sigla": "Q3_K_XXS",
+        "reserva": false,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q3_K_XXS-00001-of-00002.gguf",
+            "bytes": 15060312416,
+            "sha256": "ee9a50dde5bdc0f652844be1313590c62f9b0b90d4576ebdfb1a3031b1e148d9",
+            "espejos": []
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q3_K_XXS-00002-of-00002.gguf",
+            "bytes": 11520258272,
+            "sha256": "4d5b8de34dffa9faea1191d49dec5ee274638f3d254f97f5a4164bb7bd0e3baf",
+            "sitio": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/8146eb9103ec713fe1b0d34d8d3e93a90283e2ff/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "tambien": [
+              {
+                "bytes": 40960917696,
+                "sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+              },
+              {
+                "bytes": 21760487616,
+                "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ]
+          }
+        ],
+        "expertos": 11148460032,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 3447860736
+      },
+      {
+        "repo": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "revision": "8146eb9103ec713fe1b0d34d8d3e93a90283e2ff",
+        "carpeta": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "sigla": "Q2_K_XL",
+        "reserva": false,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00001-of-00002.gguf",
+            "bytes": 15389868384,
+            "sha256": "9cd91e6b3b6a129e7e86b9e5ad6661d51b9a36e116c94fccd5d49da4db25e139",
+            "espejos": []
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q2_K_XL-00002-of-00002.gguf",
+            "bytes": 11520258272,
+            "sha256": "4d5b8de34dffa9faea1191d49dec5ee274638f3d254f97f5a4164bb7bd0e3baf",
+            "sitio": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/8146eb9103ec713fe1b0d34d8d3e93a90283e2ff/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "tambien": [
+              {
+                "bytes": 40960917696,
+                "sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+              },
+              {
+                "bytes": 21760487616,
+                "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ]
+          }
+        ],
+        "expertos": 12008292352,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 2917584384
+      },
+      {
+        "repo": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+        "revision": "6e9fe5b00021fe8b28d062e8467598b855819dc0",
+        "carpeta": "Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+        "sigla": "SC117-IQ3_XXS",
+        "reserva": true,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-00001-of-00002.gguf",
+            "bytes": 15537914144,
+            "sha256": "8c10000e08a4c97def0fdddf0aeda3bb9c801c832eb256d56aee03c0b5e4b4f3",
+            "espejos": []
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-abliterated-00002-of-00002.gguf",
+            "bytes": 11520258272,
+            "sha256": "4d5b8de34dffa9faea1191d49dec5ee274638f3d254f97f5a4164bb7bd0e3baf",
+            "sitio": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/8146eb9103ec713fe1b0d34d8d3e93a90283e2ff/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "tambien": [
+              {
+                "bytes": 40960917696,
+                "sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+              },
+              {
+                "bytes": 21760487616,
+                "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ]
+          }
+        ],
+        "expertos": 12108955648,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 2964966912
+      },
+      {
+        "repo": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "revision": "8146eb9103ec713fe1b0d34d8d3e93a90283e2ff",
+        "carpeta": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "sigla": "IQ3_XXS",
+        "reserva": false,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ3_XXS-00001-of-00002.gguf",
+            "bytes": 16343220576,
+            "sha256": "1a9630e0f6c41d8ccb61286be5e0ee8ab376346d8db184bb03330dea90d55c74",
+            "espejos": []
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ3_XXS-00002-of-00002.gguf",
+            "bytes": 11520258272,
+            "sha256": "4d5b8de34dffa9faea1191d49dec5ee274638f3d254f97f5a4164bb7bd0e3baf",
+            "sitio": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/8146eb9103ec713fe1b0d34d8d3e93a90283e2ff/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "tambien": [
+              {
+                "bytes": 40960917696,
+                "sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+              },
+              {
+                "bytes": 21760487616,
+                "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ]
+          }
+        ],
+        "expertos": 12914262016,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 2964966912
+      },
+      {
+        "repo": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "revision": "8146eb9103ec713fe1b0d34d8d3e93a90283e2ff",
+        "carpeta": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "sigla": "Q3_K",
+        "reserva": false,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q3_K-00001-of-00002.gguf",
+            "bytes": 17378099520,
+            "sha256": "47ac917010e31730a5bc4c1bb0f96fd0ea1347101340e967dc3891ce8e330b5e",
+            "espejos": []
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q3_K-00002-of-00002.gguf",
+            "bytes": 11520258272,
+            "sha256": "4d5b8de34dffa9faea1191d49dec5ee274638f3d254f97f5a4164bb7bd0e3baf",
+            "sitio": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/8146eb9103ec713fe1b0d34d8d3e93a90283e2ff/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "tambien": [
+              {
+                "bytes": 40960917696,
+                "sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+              },
+              {
+                "bytes": 21760487616,
+                "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ]
+          }
+        ],
+        "expertos": 13398704128,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 3515403776
+      },
+      {
+        "repo": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "revision": "8146eb9103ec713fe1b0d34d8d3e93a90283e2ff",
+        "carpeta": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "sigla": "IQ3_S",
+        "reserva": false,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ3_S-00001-of-00002.gguf",
+            "bytes": 17335370080,
+            "sha256": "475ae859344f2880317038245bb924e974ac1ee35817a75deb4a441ec6e75fba",
+            "espejos": []
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-IQ3_S-00002-of-00002.gguf",
+            "bytes": 11520258272,
+            "sha256": "4d5b8de34dffa9faea1191d49dec5ee274638f3d254f97f5a4164bb7bd0e3baf",
+            "sitio": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/8146eb9103ec713fe1b0d34d8d3e93a90283e2ff/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "tambien": [
+              {
+                "bytes": 40960917696,
+                "sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+              },
+              {
+                "bytes": 21760487616,
+                "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ]
+          }
+        ],
+        "expertos": 13841203200,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 3030175232
+      },
+      {
+        "repo": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "revision": "8146eb9103ec713fe1b0d34d8d3e93a90283e2ff",
+        "carpeta": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "sigla": "Q3_K_XL",
+        "reserva": false,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q3_K_XL-00001-of-00002.gguf",
+            "bytes": 19083084128,
+            "sha256": "3407a5723275c1060a88a5aef7a35ef28d68cdd99b0145ff5e3b32087c942b38",
+            "espejos": []
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q3_K_XL-00002-of-00002.gguf",
+            "bytes": 11520258272,
+            "sha256": "4d5b8de34dffa9faea1191d49dec5ee274638f3d254f97f5a4164bb7bd0e3baf",
+            "sitio": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/8146eb9103ec713fe1b0d34d8d3e93a90283e2ff/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "tambien": [
+              {
+                "bytes": 40960917696,
+                "sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+              },
+              {
+                "bytes": 21760487616,
+                "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ]
+          }
+        ],
+        "expertos": 15103688704,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 3515403776
+      },
+      {
+        "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "revision": "49f35b4c7e2180028143ce868754e005f9912439",
+        "carpeta": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "sigla": "AD-IQ3_S",
+        "reserva": true,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-IQ3_S-00001-of-00002.gguf",
+            "bytes": 19568091424,
+            "sha256": "62aff77b4b3e26b23c6e1e50c3e9eb6f185585a4b9d5f2361789377de966d0dc",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-IQ3_S-00001-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-IQ3_S-00001-of-00002.gguf"
+            ]
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-IQ3_S-00002-of-00002.gguf",
+            "bytes": 11520258240,
+            "sha256": "49b857ad091ade192fedea77effbb613853803ec78cfef2a021d0502106ad089",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-IQ2_XS-00002-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-IQ2_XS-00002-of-00002.gguf"
+            ]
+          }
+        ],
+        "expertos": 15560867840,
+        "expertos_mtp": 855638016,
+        "tabla": 11520258048,
+        "resto": 3140578816
+      },
+      {
+        "repo": "Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "revision": "8146eb9103ec713fe1b0d34d8d3e93a90283e2ff",
+        "carpeta": "Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF",
+        "sigla": "Q4_K_S",
+        "reserva": false,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q4_K_S-00001-of-00002.gguf",
+            "bytes": 21058601312,
+            "sha256": "de83b22e482e4c86be8ced560180c8e177bca1e5a4c06b07ba148cc7d8d47c89",
+            "espejos": []
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-GSQ-RCO-Q4_K_S-00002-of-00002.gguf",
+            "bytes": 11520258272,
+            "sha256": "4d5b8de34dffa9faea1191d49dec5ee274638f3d254f97f5a4164bb7bd0e3baf",
+            "sitio": "https://huggingface.co/Abiray/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/8146eb9103ec713fe1b0d34d8d3e93a90283e2ff/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf",
+            "tambien": [
+              {
+                "bytes": 40960917696,
+                "sha256": "7acac59cc1bc60d702b85cb99bee81f9912a011b91e6051f836af5d45f70ad49"
+              },
+              {
+                "bytes": 21760487616,
+                "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e"
+              }
+            ],
+            "espejos": [
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-IQ4_NL.gguf"
+            ]
+          }
+        ],
+        "expertos": 17079205888,
+        "expertos_mtp": 452984832,
+        "tabla": 11520258048,
+        "resto": 3515403776
+      },
+      {
+        "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "revision": "49f35b4c7e2180028143ce868754e005f9912439",
+        "carpeta": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "sigla": "AD-IQ4_XS",
+        "reserva": true,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-IQ4_XS-00001-of-00002.gguf",
+            "bytes": 22629933344,
+            "sha256": "75b95aff33b71cbe5d90eb971aa3e98864f77eb46bb27321ff096f10f5f51135",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-IQ4_XS-00001-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-IQ4_XS-00001-of-00002.gguf"
+            ]
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-IQ4_XS-00002-of-00002.gguf",
+            "bytes": 12800286912,
+            "sha256": "e9fc67c0527a3c4f3e38f58da39378a276bd32f9b4583968964c75e45ac0b1f4",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-IQ4_XS-00002-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-IQ4_XS-00002-of-00002.gguf"
+            ]
+          }
+        ],
+        "expertos": 18622709760,
+        "expertos_mtp": 855638016,
+        "tabla": 12800286720,
+        "resto": 3140578816
+      },
+      {
+        "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "revision": "49f35b4c7e2180028143ce868754e005f9912439",
+        "carpeta": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "sigla": "AD-Q4_K_M",
+        "reserva": true,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-Q4_K_M-00001-of-00002.gguf",
+            "bytes": 24496398624,
+            "sha256": "0348b2cef11d8364a3c24da4ff85bcedda56e1d2bf32a8c6920f3045b107eb82",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-Q4_K_M-00001-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-Q4_K_M-00001-of-00002.gguf"
+            ]
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-Q4_K_M-00002-of-00002.gguf",
+            "bytes": 14080315584,
+            "sha256": "4efe6316660dd33f098820555c7f94b5c4d8c895421185b228314be08c8fd651",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-Q4_K_M-00002-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-Q4_K_M-00002-of-00002.gguf"
+            ]
+          }
+        ],
+        "expertos": 20489175040,
+        "expertos_mtp": 855638016,
+        "tabla": 14080315392,
+        "resto": 3140578816
+      },
+      {
+        "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "revision": "49f35b4c7e2180028143ce868754e005f9912439",
+        "carpeta": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "sigla": "AD-Q5_K_M",
+        "reserva": true,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-Q5_K_M-00001-of-00002.gguf",
+            "bytes": 28292243744,
+            "sha256": "59f5ab174851114b90f556ecd40520cbaa04dd2053b5c89bf5bdc78f9cff57bc",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-Q5_K_M-00001-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-Q5_K_M-00001-of-00002.gguf"
+            ]
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-Q5_K_M-00002-of-00002.gguf",
+            "bytes": 15360344256,
+            "sha256": "936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-Q5_K_M-00002-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-Q5_K_M-00002-of-00002.gguf"
+            ]
+          }
+        ],
+        "expertos": 24285020160,
+        "expertos_mtp": 855638016,
+        "tabla": 15360344064,
+        "resto": 3140578816
+      },
+      {
+        "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "revision": "49f35b4c7e2180028143ce868754e005f9912439",
+        "carpeta": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "sigla": "AD-Q6_K",
+        "reserva": true,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-Q6_K-00001-of-00002.gguf",
+            "bytes": 32381690144,
+            "sha256": "1567876b00be7705c993669d9df6244cf72d26de0f6803975e30d577c119768b",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-Q6_K-00001-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-Q6_K-00001-of-00002.gguf"
+            ]
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-AD-Q6_K-00002-of-00002.gguf",
+            "bytes": 21760487616,
+            "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-Q6_K-00002-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-Q6_K-00002-of-00002.gguf",
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf"
+            ]
+          }
+        ],
+        "expertos": 28374466560,
+        "expertos_mtp": 855638016,
+        "tabla": 21760487424,
+        "resto": 3140578816
+      },
+      {
+        "repo": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+        "revision": "49f35b4c7e2180028143ce868754e005f9912439",
+        "carpeta": "Qwen4-35B-A3B-Uncensored-GGUF",
+        "sigla": "Q8_0",
+        "reserva": true,
+        "trozos": [
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-Q8_0-00001-of-00002.gguf",
+            "bytes": 38232744224,
+            "sha256": "66e3792b6bfccd284bc29cf8d59f436e01962caef4c3bb77940f2a4e09c14e98",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-Q8_0-00001-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-Q8_0-00001-of-00002.gguf"
+            ]
+          },
+          {
+            "archivo": "Qwen4-35B-A3B-Uncensored-Q8_0-00002-of-00002.gguf",
+            "bytes": 21760487616,
+            "sha256": "537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e",
+            "espejos": [
+              "https://huggingface.co/RanYunQing/Qwen4-35B-A3B-Uncensored-GGUF/resolve/103b1535d2fa4955009bd320c5c9477213f2a278/Qwen4-35B-A3B-Uncensored-AD-Q6_K-00002-of-00002.gguf",
+              "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Unlooped-GGUF/resolve/508c90c063883af276abe2906519491f701cc242/Qwen4-35B-A3B-Unlooped-AD-Q6_K-00002-of-00002.gguf",
+              "https://huggingface.co/Lordjayder/Qwen4-35B-A3B-GSQ-RCO-Uncensored-abliterated-GGUF/resolve/240c111734d7eb0027e791b995768fcdcaa63c9b/ngram/Qwen4-35B-A3B-ngram-Q8_0.gguf"
+            ]
+          }
+        ],
+        "expertos": 34225520640,
+        "expertos_mtp": 855638016,
+        "tabla": 21760487424,
+        "resto": 3140578816
+      }
+    ]
+  },
+  "borrador": {
+    "repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+    "revision": "162f0a55c9d0649a91eaf7d4514df15f6c5c95c8",
+    "version": "2026.12.07",
+    "piezas": [
+      {
+        "archivo": "config.json",
+        "bytes": 2072,
+        "sha256": "62812584d0cb5a1824a8141d7996cd546a97df952fe785a8e6e0c07e96a0801f"
+      },
+      {
+        "archivo": "model.safetensors",
+        "bytes": 790326352,
+        "sha256": "50dd263ecee4e8e8ec26c1a7c3d3b9630450305483c35cad2f4b60cb7ad3dc9d"
+      }
+    ]
+  },
+  "pequeno": {
+    "nombre": "Nanbeige4.3 3B",
+    "cuantizaciones": [
+      {
+        "repo": "hletrd/Nanbeige4.3-3B-Uncensored-GGUF",
+        "revision": "c1143656c1bd4c82f5209e5bcba4d7c9d3d6f231",
+        "carpeta": "Nanbeige4.3-3B-Uncensored-GGUF",
+        "sigla": "Nanbeige4.3-3B-Q4_K_M",
+        "reserva": false,
+        "trozos": [
+          {
+            "archivo": "Nanbeige4.3-3B-Uncensored-Q4_K_M.gguf",
+            "bytes": 2574808416,
+            "sha256": "897d21c879530e175e24612be6865bb6be1482ff79c1f5ae12a45797495c1267",
+            "espejos": []
+          }
+        ],
+        "expertos": 0,
+        "expertos_mtp": 0,
+        "tabla": 0,
+        "resto": 2570840064
+      }
+    ]
+  }
+}

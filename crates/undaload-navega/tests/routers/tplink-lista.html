@@ -1,0 +1,8 @@
+<!doctype html><title>lista</title><script src="/comun.js"></script><h2>Virtual Servers</h2>
+<form method=get action="/nueva.html"><table id=lista border=1><tr><th>ID<th>Service Port<th>Internal Port<th>IP Address<th>Protocol<th>Status<th>Modify</tr></table>
+<input type=submit value="Add New..."> <input type=button value="Enable All"> <input type=button value="Delete All"></form>
+<script>
+const q=new URLSearchParams(location.search);
+if(q.has("ExPort")){guarda({e:q.get("ExPort"),i:q.get("InPort"),ip:q.get("Ip"),p:q.get("Protocol")});location.replace("/lista.html")}
+pinta("lista",r=>["1",r.e,r.i,r.ip,r.p,"Enabled"]);
+</script>

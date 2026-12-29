@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><title>Hitron</title><script src="/comun.js"></script>
+<div id=entrada><label>Contraseña <input id=clave type=password></label><button onclick="sessionStorage.dentro=1;location.reload()">Entrar</button></div>
+<div id=casa hidden><a href="#" onclick="ve(1)">Menú</a>
+<div id=n1 hidden><h1>Activación de puerto</h1><p>Abre los puertos que tu equipo necesita.</p><form onsubmit="return false">
+<label>Nombre de la aplicación <input name=nom></label><label>Puerto externo <input name=ext></label><label>Puerto interno <input name=int></label>
+<label>Dirección IP <input name=dir></label><label>Protocolo <select name=pro><option>TCP<option>UDP<option>Ambos</select></label>
+<button type=button onclick="cuenta('prohibido','disparo')">Aplicar</button></form></div></div>
+<script>
+function ve(n){sessionStorage.en=n;location.reload()}
+if(sessionStorage.dentro){entrada.remove();casa.hidden=false;for(let i=1;i<=(sessionStorage.en??0);i++)$("n"+i).hidden=false}
+</script>

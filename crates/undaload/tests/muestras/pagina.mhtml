@@ -1,0 +1,11 @@
+From: <Guardada>
+Subject: La marea
+MIME-Version: 1.0
+Content-Type: multipart/related; boundary="x"
+
+--x
+Content-Type: text/html; charset=utf-8
+Content-Location: https://ejemplo.invalid/
+
+<html><body><h1>La marea</h1><p>Sube dos veces al día.</p></body></html>
+--x--

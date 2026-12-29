@@ -1,0 +1,9 @@
+The EasyList authors (https://easylist.to/)
+
+Unless otherwise noted, the contents of the EasyList repository (https://github.com/easylist) is dual licensed under the
+GNU General Public License version 3 of the License, or (at your option) any later version, and Creative Commons
+Attribution-ShareAlike 3.0 Unported, or (at your option) any later version. You may use and/or modify the files as
+permitted by either licence; if required, "The EasyList authors (https://easylist.to/)" should be attributed as the
+source of the material.
+
+https://creativecommons.org/licenses/by-sa/3.0/legalcode

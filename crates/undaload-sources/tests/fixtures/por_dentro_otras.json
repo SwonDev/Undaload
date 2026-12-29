@@ -1,0 +1,369 @@
+{
+ "modrinth": {
+  "body": "**This mod is the result of thousands of hours of development, and is made possible thanks to players like you.** If you would like to show a token of your appreciation for my work, and help support the development of Sodium in the process, then consider [buying me a coffee](https://caffeinemc.net/donate).\n\n[![Buy me a coffee](https://cdn.modrinth.com/data/cached_images/b888841adf2a7d4d76c5274d634c205ee88e9e20.png)](https://caffeinemc.net/donate)\n[![Join us on Discord](https://cdn.modrinth.com/data/cached_images/de7f2f606702569cd98fc1f6a0b29dbf817dd870.png)](https://caffeinemc.net/discord)\n\n---\n\n<center>\n <img src=\"https://cdn.modrinth.com/data/AANobbMI/images/5ca2e8f6c72f3d543dd3dc95b706964",
+  "categories": [
+   "optimization"
+  ],
+  "gallery": [
+   {
+    "url": "https://cdn.modrinth.com/data/AANobbMI/images/d84313e6f57dc9e7896961dbd2dfc2689d482758_350.webp",
+    "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/d84313e6f57dc9e7896961dbd2dfc2689d482758.webp",
+    "featured": false,
+    "title": "Underwater Lighting Improvements",
+    "description": "Sodium fixes many graphical issues with smooth lighting while underwater.",
+    "created": "2023-06-25T21:35:39.891789Z",
+    "ordering": 0
+   },
+   {
+    "url": "https://cdn.modrinth.com/data/AANobbMI/images/6b0e58705156ba67a6d97a74b9f9ac05da69f502_350.webp",
+    "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/6b0e58705156ba67a6d97a74b9f9ac05da69f502.webp",
+    "featured": false,
+    "title": "Biome Blending Improvements",
+    "description": "Sodium improves biome blending to use gradients across each block, making the effect look much smoother.",
+    "created": "2023-06-25T21:32:36.805733Z",
+    "ordering": 1
+   },
+   {
+    "url": "https://cdn.modrinth.com/data/AANobbMI/images/b681a9e87daa53a0e85336a894db70427007149b_350.webp",
+    "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/b681a9e87daa53a0e85336a894db70427007149b.webp",
+    "featured": false,
+    "title": "Fluid Rendering Improvements",
+    "description": "Sodium implements smooth lighting for all fluids, fixing a long-standing issue in Minecraft.",
+    "created": "2023-06-25T21:34:46.764479Z",
+    "ordering": 10
+   },
+   {
+    "url": "https://cdn.modrinth.com/data/AANobbMI/images/56c4599efcb529a19aed0e118caad4178d7fd540.webp",
+    "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/56c4599efcb529a19aed0e118caad4178d7fd540.webp",
+    "featured": false,
+    "title": "Block Shading Improvements",
+    "description": "Sodium greatly improves the shading of blocks, fixing a number of bugs while making block shadows look more smooth and consistent.",
+    "created": "2023-06-25T21:36:48.985787Z",
+    "ordering": 30
+   },
+   {
+    "url": "https://cdn.modrinth.com/data/AANobbMI/images/5ca2e8f6c72f3d543dd3dc95b706964c5678d80e_350.webp",
+    "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/5ca2e8f6c72f3d543dd3dc95b706964c5678d80e.png",
+    "featured": false,
+    "title": "Sodium 0.5.2",
+    "description": "Sodium greatly optimizes the game's renderer to be faster and more efficient, which can often result in FPS improvements of 300% or more.",
+    "created": "2023-08-19T17:00:08.788447Z",
+    "ordering": 999
+   },
+   {
+    "url": "https://cdn.modrinth.com/data/AANobbMI/images/c39debea7fc623306e9c45148084585399fc59ee.webp",
+    "raw_url": "https://cdn.modrinth.com/data/AANobbMI/images/c39debea7fc623306e9c45148084585399fc59ee.webp",
+    "featured": false,
+    "title": "Sodium 0.4.1",
+    "description": "Sodium greatly optimizes the game's renderer to be faster and more efficient, which can often result in FPS improvements of 300% or more.",
+    "created": "2023-06-25T21:30:34.663388Z",
+    "ordering": 1000
+   }
+  ],
+  "game_versions": [
+   "1.16.3",
+   "26.4.1"
+  ],
+  "loaders": [
+   "fabric",
+   "neoforge",
+   "quilt"
+  ],
+  "downloads": 271061737,
+  "followers": 44150
+ },
+ "modrinth_versiones": [
+  {
+   "name": "Sodium 0.9.4 for Fabric 26.4",
+   "date_published": "2026-12-08T17:00:48.347208Z",
+   "changelog": "Sodium 0.9.4 ports Sodium to 26.4. See our changelogs for Minecraft 26.3 for more details on recent changes and improvements.\n\n- Updated to Minecraft 26.4\n- Improved the presentation of our debug information\n- Implemented changes to ChunkVertexConsumer as required by NeoForge\n  This may break mods that interact with Sodium through these interfaces.",
+   "version_type": "release",
+   "files": [
+    {
+     "id": "rT8VLZnE",
+     "hashes": {
+      "sha512": "e4dea8840af5397584f0b665b6acc551ce0170e41f47428b11f18755269203c7ab3133d89e171ea28af14dfdad279e328252246e7d1d137315e258df6cb3f391",
+      "sha1": "db5d21e783f2cf8d8beaaca2e4e41acf39368463"
+     },
+     "url": "https://cdn.modrinth.com/data/AANobbMI/versions/Q5eO2uNw/sodium-fabric-0.9.4%2Bmc26.4.jar",
+     "filename": "sodium-fabric-0.9.4+mc26.4.jar",
+     "primary": true,
+     "size": 2228088,
+     "file_type": null
+    }
+   ]
+  },
+  {
+   "name": "Sodium 0.9.4 for NeoForge 26.4",
+   "date_published": "2026-12-08T17:00:48.267685Z",
+   "changelog": "Sodium 0.9.4 ports Sodium to 26.4. See our changelogs for Minecraft 26.3 for more details on recent changes and improvements.\n\n- Updated to Minecraft 26.4\n- Improved the presentation of our debug information\n- Implemented changes to ChunkVertexConsumer as required by NeoForge\n  This may break mods that interact with Sodium through these interfaces.",
+   "version_type": "release",
+   "files": [
+    {
+     "id": "dnPrNU1c",
+     "hashes": {
+      "sha1": "639fe488e61ea12f161c8063a7228118a2eb3ab1",
+      "sha512": "0d77bfdbecdfbc5317f72216dce50d5cc6d774f4650a172707556191b0e37f0c10a818bf240010b002f41cea246ba32bec158d6fafd1c418eace34949d7072ba"
+     },
+     "url": "https://cdn.modrinth.com/data/AANobbMI/versions/dlZOrj9H/sodium-neoforge-0.9.4%2Bmc26.4.jar",
+     "filename": "sodium-neoforge-0.9.4+mc26.4.jar",
+     "primary": true,
+     "size": 1211434,
+     "file_type": null
+    }
+   ]
+  }
+ ],
+ "peertube": {
+  "description": "Blender Studio is now working on a feature film called OVERGROWN! Learn more at https://studio.blender.org/projects/overgrown/\r\n\r\nOVERGROWN is a post-human and robo-apocalyptic feature film for the future of open filmmaking. We need your help to make it real: reaching 7000 Blender Studio subscribers will move this project forward!\r\n\r\n",
+  "tags": [
+   "b3d",
+   "blenderstudio",
+   "openmovie"
+  ],
+  "views": 12972,
+  "likes": 26,
+  "channel": {
+   "displayName": "Blender Studio"
+  }
+ },
+ "peertube_comentarios": {
+  "data": [
+   {
+    "text": "<p>¡Qué ganas de verla!</p>",
+    "createdAt": "2026-07-11T10:00:00.000Z",
+    "isDeleted": false,
+    "heldForReview": false,
+    "account": {
+     "displayName": "Persona de ejemplo"
+    }
+   },
+   {
+    "text": "",
+    "isDeleted": true
+   }
+  ]
+ },
+ "zenodo": {
+  "metadata": {
+   "description": "<p>The volume held in each of about 65 Victorian reservoirs at the end of every month since January 2010, in megalitres, one row per reservoir and month. Updated monthly.</p><p>This is the 2025-10-31 version of this dataset on publicdata.au, with 12,474 rows and 3 fields. The same version is kept at <a href=\"https://publicdata.au/d/vic-water-storage-levels/v/2025-10-31/\">https://publicdata.au/d/vic-water-storage-levels/v/2025-10-31/</a> in 8 formats, with every earlier version and a query API. Each Zenodo version of this record is one publicdata.au version.</p><p>The data is published by Department of Energy, Environment and Climate Action under CC BY 4.0, <a href=\"https://creativecommons.org/licenses/by/4.0/\">https://creativecommons.org/licenses/by/4.0/</a>. The licence requires this attribution:</p><blockquote>Department of Energy, Environment and Climate Action, Victorian Government, ",
+   "keywords": [
+    "Australia",
+    "government open data",
+    "publicdata.au",
+    "dam levels",
+    "water storage",
+    "reservoir levels"
+   ],
+   "version": "2025-10-31",
+   "creators": [
+    {
+     "name": "Autora de Ejemplo"
+    }
+   ]
+  },
+  "files": [
+   {
+    "key": "schema.json",
+    "size": 585
+   },
+   {
+    "key": "data.json",
+    "size": 939174
+   },
+   {
+    "key": "data.xlsx",
+    "size": 242821
+   },
+   {
+    "key": "publicdata.json",
+    "size": 2864
+   },
+   {
+    "key": "data.csv",
+    "size": 392118
+   },
+   {
+    "key": "data.parquet",
+    "size": 67591
+   }
+  ],
+  "stats": {
+   "downloads": 253,
+   "unique_downloads": 201,
+   "views": 124,
+   "unique_views": 109,
+   "version_downloads": 253,
+   "version_unique_downloads": 201,
+   "version_unique_views": 109,
+   "version_views": 124
+  }
+ },
+ "openlibrary": {
+  "description": "The main character of Fantastic Mr. Fox is an extremely clever anthropomorphized fox named Mr. Fox. He lives with his wife and four little foxes. In order to feed his family, he steals food from the cruel, brutish farmers named Boggis, Bunce, and Bean every night.\r\n\r\nFinally tired of being constantly outwitted by Mr. Fox, the farmers attempt to capture and kill him. The foxes escape in time by burrowing deep into the ground. The farmers decide to wait outside the hole for the foxes to emerge. Unable to leave the hole and steal food, Mr. Fox and his family begin to starve. Mr. Fox devises a plan to steal food from the farmers by tunneling into the ground and borrowing into the farmer's houses.\r\n\r\nAided by a friendly Badger, the animals bring the stolen food back and Mrs. Fox prepares a great celebratory banquet attended by the other starving animals and their families. Mr. Fox invites all",
+  "subjects": [
+   "Animals",
+   "Hunger",
+   "Open Library Staff Picks",
+   "Juvenile fiction",
+   "Children's stories, English",
+   "Foxes"
+  ],
+  "subject_places": [
+   "English countryside"
+  ],
+  "subject_people": [
+   "Bean",
+   "Boggis",
+   "Bunce",
+   "Mr Fox"
+  ],
+  "subject_times": [
+   "20th Century"
+  ]
+ },
+ "openlibrary_notas": {
+  "summary": {
+   "average": 3.9516129032258065,
+   "count": 124,
+   "sortable": 3.726577295310339
+  },
+  "counts": {
+   "1": 11,
+   "2": 7,
+   "3": 18,
+   "4": 29,
+   "5": 59
+  }
+ },
+ "europepmc": {
+  "resultList": {
+   "result": [
+    {
+     "abstractText": "Coral reefs face growing threats from disease, wherein <i>Vibrio coralliilyticus</i> acts as a key pathogenic agent. We generated quorum-sensing (QS) mutants of coral-isolated <i>V. coralliilyticus</i> BH52 to disentangle three QS pathways. AI-1 signaling disrupts coral symbiotic homeostasis and initiates disease, whereas AI-2 and CAI-1 modulate interspecies metabolic interactions. Targeting these QS pathways provides a potential strategy to mitigate coral disease.",
+     "citedByCount": 0,
+     "doi": "10.1002/imo2.70165",
+     "authorString": "Ejemplo A, Ejemplo B.",
+     "journalInfo": {
+      "journal": {
+       "title": "iMetaOmics"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "met": {
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ep/original/DP-42549-001.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-004.jpg",
+   "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-003.jpg",
+   "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-002.jpg",
+   "https://images.metmuseum.org/CRDImages/ep/original/LC-EP_1993_132_suppl_CH-001.jpg"
+  ],
+  "tags": [
+   {
+    "term": "Landscapes",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300132294",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q191163"
+   },
+   {
+    "term": "Cypresses",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300343641",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q146911"
+   },
+   {
+    "term": "Summer",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300133099",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q1313"
+   }
+  ],
+  "objectDate": "1889",
+  "medium": "Oil on canvas",
+  "dimensions": "28 13/16 × 36 3/4 in. (73.2 × 93.4 cm)",
+  "artistDisplayName": "Vincent van Gogh",
+  "artistDisplayBio": "Dutch, Zundert 1853–1890 Auvers-sur-Oise",
+  "department": "European Paintings",
+  "creditLine": "Purchase, The Annenberg Foundation Gift, 1993"
+ },
+ "polyhaven": {
+  "description": "Free unclipped 16K HDRI of an abandoned church in autumn - soft, low-contrast natural morning/afternoon light under partly cloudy skies.",
+  "tags": [
+   "tree",
+   "autumn",
+   "church",
+   "abandoned",
+   "leaves"
+  ],
+  "authors": {
+   "Sergej Majboroda": "All"
+  },
+  "download_count": 25327
+ },
+ "nasa": {
+  "collection": {
+   "version": "1.1",
+   "href": "http://images-api.nasa.gov/search?q=saturn&media_type=video&page_size=2",
+   "items": [
+    {
+     "href": "https://images-assets.nasa.gov/video/Moon and Saturn/collection.json",
+     "data": [
+      {
+       "album": [
+        "Artemis_I"
+       ],
+       "center": "JSC",
+       "date_created": "2022-11-19T00:00:00Z",
+       "description": "art001m1013232148 (Nov. 19, 2022) On flight day 4, Orion caught this view of our Moon juxtaposed with Saturn toward the upper left of the frame by using one of the cameras mounted on its solar arrays.",
+       "keywords": [
+        "Artemis I resource reel",
+        "Artemis",
+        "Artemis I",
+        "Orion",
+        "Moon",
+        "Saturn"
+       ],
+       "media_type": "video",
+       "nasa_id": "Moon and Saturn",
+       "title": "Orion Sees the Moon and Saturn"
+      }
+     ]
+    }
+   ],
+   "metadata": {
+    "total_hits": 116
+   }
+  }
+ },
+ "commons": {
+  "query": {
+   "pages": {
+    "43894484": {
+     "pageid": 43894484,
+     "ns": 6,
+     "title": "File:The Earth seen from Apollo 17.jpg",
+     "imagerepository": "local",
+     "imageinfo": [
+      {
+       "extmetadata": {
+        "ImageDescription": {
+         "value": "\"<a href=\"https://en.wikipedia.org/wiki/The_Blue_Marble\" class=\"extiw\" title=\"en:The Blue Marble\">The Blue Marble</a>\" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the <a href=\"https://en.wikipedia.org/wiki/Apollo_17\" class=\"extiw\" title=\"en:Apollo 17\">Apollo 17</a> spacecraft en route to the Moon at a distance of about 29,400 kilometres (18,300 mi). It shows <a href=\"https://en.wikipedia.org/wiki/Africa\" class=\"extiw\" title=\"en:Africa\">Africa</a>, <a href=\"https://en.wikipedia.org/wiki/Antarctica\" class=\"extiw\" title=\"en:Antarctica\">Antarctica</a>, and the <a href=\"https://en.wikipedia.org/wiki/Arabian_Peninsula\" class=\"extiw\" title=\"en:Arabian Peninsula\">Arabian Peninsula</a>.",
+         "source": "commons-desc-page"
+        },
+        "DateTimeOriginal": {
+         "value": "7 December 1972<div style=\"display: none;\">date QS:P571,+1972-12-07T00:00:00Z/11</div>",
+         "source": "commons-desc-page"
+        },
+        "LicenseShortName": {
+         "value": "Public domain",
+         "source": "commons-desc-page",
+         "hidden": ""
+        }
+       }
+      }
+     ]
+    }
+   }
+  }
+ }
+}

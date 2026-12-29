@@ -1,0 +1,9 @@
+{"response":{"header":{"total":{"$":809}},"results":{"result":[
+{"metadata":{"oaf:entity":{"oaf:result":{
+"title":{"@classid":"main title","$":"Migración y asilo en el sur"},"creator":[{"$":"Pérez, Ana"},{"$":"Gómez, Luis"}],"dateofacceptance":{"$":"2025-01-01"},
+"pid":[{"@classid":"handle","$":"10651/80161"},{"@classid":"doi","$":"10.5281/Zenodo.1234"}],
+"children":{"instance":[{"license":{"$":"CC BY 4.0"},"webresource":{"url":{"$":"https://repositorio.example.org/tesis.pdf"}}},{"webresource":{"url":{"$":"https://hdl.handle.net/10651/80161"}}}]}}}}},
+{"metadata":{"oaf:entity":{"oaf:result":{
+"title":[{"@classid":"subtitle","$":"Sub"},{"@classid":"main title","$":"Solo ficha"}],"creator":{"$":"Ruiz, Eva"},
+"children":{"instance":{"webresource":{"url":{"$":"https://repositorio.example.org/ficha"}}}}}}}}
+]}}}

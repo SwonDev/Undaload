@@ -1,0 +1,12 @@
+{"numberOfResults":334,"foundAssets":[
+{"assetId":"Wood099","dataType":"Material","displayName":"Wood 099","releaseDate":"2026-11-22 13:00:00","downloadCount":21886,
+"previewImage":{"256-PNG":"https://acg-media.struffelproductions.com/file/ambientCG-Web/media/thumbnail/256-PNG/Wood099.png"},
+"downloadFolders":{"default":{"downloadFiletypeCategories":{"zip":{"downloads":[
+{"downloadLink":"https://ambientcg.com/get?file=Wood099_1K-JPG.zip","size":2906408,"attribute":"1K-JPG"},
+{"downloadLink":"https://ambientcg.com/get?file=Wood099_2K-JPG.zip","size":7562357,"attribute":"2K-JPG"}]}}}}},
+{"assetId":"SunsetSky001","dataType":"HDRI","displayName":"Sunset Sky 001","previewImage":{"256-PNG":"https://otro.example.org/a.png"},
+"downloadFolders":{"default":{"downloadFiletypeCategories":{"zip":{"downloads":[
+{"downloadLink":"https://ambientcg.com/get?file=SunsetSky001_1K.zip","size":2558998,"attribute":"1K"}]}}}}},
+{"assetId":"Fuera","dataType":"Material","downloadFolders":{"default":{"downloadFiletypeCategories":{"zip":{"downloads":[
+{"downloadLink":"https://otro.example.org/x.zip","attribute":"2K-JPG"}]}}}}}
+]}

@@ -1,0 +1,324 @@
+{
+ "id": 512070,
+ "name": "魔女コス/witch cos(XL,ill,pony)",
+ "coverImageId": null,
+ "sfwCoverImageId": null,
+ "description": "<p>pony;Lora strength of 0.6 is recommended</p><p>XL;Lora strength of 1.0 is recommended</p>",
+ "allowNoCredit": true,
+ "allowCommercialUse": [
+  "RentCivit"
+ ],
+ "allowDerivatives": true,
+ "allowDifferentLicense": true,
+ "type": "LORA",
+ "minor": false,
+ "sfwOnly": false,
+ "poi": false,
+ "nsfw": false,
+ "nsfwLevel": 1,
+ "availability": "Public",
+ "hasActivePaidAccess": false,
+ "hasSfwFace": false,
+ "baseModels": [
+  "NoobAI",
+  "Pony",
+  "Illustrious",
+  "SDXL 1.0"
+ ],
+ "supportsGeneration": true,
+ "stats": {
+  "downloadCount": 6452,
+  "thumbsUpCount": 576,
+  "thumbsDownCount": 1,
+  "commentCount": 1,
+  "tippedAmountCount": 30
+ },
+ "creator": {
+  "username": "bolero537",
+  "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/56256a6b-6b63-4e26-97e9-ecf8f3721001/width=96/bolero537.jpeg"
+ },
+ "tags": [
+  "anime",
+  "witch",
+  "outfit",
+  "clothing"
+ ],
+ "modelVersions": [
+  {
+   "id": 2025370,
+   "index": 0,
+   "name": "v1.0 noob",
+   "baseModel": "NoobAI",
+   "baseModelType": "Standard",
+   "createdAt": "2025-07-19T07:36:30.129Z",
+   "publishedAt": "2025-07-19T07:45:16.573Z",
+   "status": "Published",
+   "flags": 0,
+   "availability": "Public",
+   "nsfwLevel": 1,
+   "trainedWords": [
+    "witch,witch hat,dress,pantyhose,halloween,jack-o'-lantern"
+   ],
+   "covered": true,
+   "coveredNext": true,
+   "files": [
+    {
+     "id": 1922293,
+     "sizeKB": 62577.5078125,
+     "name": "witch_noobai_V1.0.safetensors",
+     "overrideName": null,
+     "type": "Model",
+     "pickleScanResult": "Success",
+     "pickleScanMessage": "No Pickle imports",
+     "virusScanResult": "Success",
+     "virusScanMessage": null,
+     "scannedAt": "2025-07-19T07:40:37.917Z",
+     "metadata": {
+      "format": "SafeTensor"
+     },
+     "hashes": {
+      "AutoV1": "F795C266",
+      "AutoV2": "E284C0255D",
+      "SHA256": "E284C0255DA349FB335BA0DAE054C1B7F247E1A4717242DCA7CDEB4EF1B440C4",
+      "CRC32": "DBFDCD97",
+      "BLAKE3": "0B96A29A42B3AFD258965CBD8A34C9D0757AD58E96F0890836333DB97FD75F91",
+      "AutoV3": "A468B2A32E6D",
+      "SHA256_12": "E284C0255DA3"
+     },
+     "downloadUrl": "https://civitai.com/api/download/models/2025370?fileId=1922293",
+     "primary": true
+    }
+   ],
+   "images": [
+    {
+     "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b2532cbf-f138-4b06-ae93-4ab2abeb5e3d/original=true/89144193.jpeg",
+     "nsfwLevel": 1,
+     "width": 2352,
+     "height": 3120,
+     "hash": "UCGaqN^*]zE10$t6TI%L~Vt7v}oc01M{NHbH",
+     "type": "image",
+     "minor": false,
+     "poi": false,
+     "hasMeta": true,
+     "hasPositivePrompt": true,
+     "onSite": false,
+     "remixOfId": null
+    },
+    {
+     "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/888ab5d6-b993-4b33-84a8-b78a26b63495/original=true/89144194.jpeg",
+     "nsfwLevel": 1,
+     "width": 1760,
+     "height": 2352,
+     "hash": "UHF#m;=|~UI.9a%Lg3?GD%RjMys:E2aeIoE2",
+     "type": "image",
+     "minor": false,
+     "poi": false,
+     "hasMeta": true,
+     "hasPositivePrompt": true,
+     "onSite": false,
+     "remixOfId": null
+    },
+    {
+     "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/7a4a02e3-9a38-43d0-a4d1-f8f42f385318/original=true/89145319.jpeg",
+     "nsfwLevel": 1,
+     "width": 2352,
+     "height": 3120,
+     "hash": "UFHUFFWAI9xa.TR+9taxEM$%VsRj01NbR+t7",
+     "type": "image",
+     "minor": false,
+     "poi": false,
+     "hasMeta": true,
+     "hasPositivePrompt": true,
+     "onSite": false,
+     "remixOfId": null
+    }
+   ],
+   "downloadUrl": "https://civitai.com/api/download/models/2025370",
+   "description": ""
+  },
+  {
+   "id": 569097,
+   "index": 1,
+   "name": "v1.0 pony",
+   "baseModel": "Pony",
+   "baseModelType": "Standard",
+   "createdAt": "2024-06-13T00:13:35.611Z",
+   "publishedAt": "2024-06-13T00:16:03.584Z",
+   "status": "Published",
+   "flags": 0,
+   "availability": "Public",
+   "nsfwLevel": 1,
+   "trainedWords": [
+    "jyojifuku, witch, dress, pantyhose,hat"
+   ],
+   "covered": true,
+   "coveredNext": true,
+   "files": [
+    {
+     "id": 484839,
+     "sizeKB": 56076.62890625,
+     "name": "witch_Pony_V1.0.safetensors",
+     "overrideName": null,
+     "type": "Model",
+     "pickleScanResult": "Success",
+     "pickleScanMessage": "No Pickle imports",
+     "virusScanResult": "Success",
+     "virusScanMessage": null,
+     "scannedAt": "2024-06-13T00:16:10.869Z",
+     "metadata": {
+      "format": "SafeTensor"
+     },
+     "hashes": {
+      "AutoV1": "E51C08EF",
+      "AutoV2": "F89E2CE5F3",
+      "SHA256": "F89E2CE5F34960E3A129C450E291AD3F71B800FA370FF683A88B76E2B87D027D",
+      "CRC32": "C30A5F9A",
+      "BLAKE3": "188F3F86AC203A46B8438B2868AC578F3ED72F2AE9CCA0E96909E18F60E6928E",
+      "AutoV3": "C9D970F6D815",
+      "SHA256_12": "F89E2CE5F349"
+     },
+     "downloadUrl": "https://civitai.com/api/download/models/569097?fileId=484839",
+     "primary": true
+    }
+   ],
+   "images": [
+    {
+     "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a7141055-ee74-4db0-a7d0-d8762061c424/original=true/15582105.jpeg",
+     "nsfwLevel": 1,
+     "width": 512,
+     "height": 1024,
+     "hash": "UZK1Uh-;_N%2x]t7t7jYD*WBIotR4oRkxFWB",
+     "type": "image",
+     "minor": false,
+     "poi": false,
+     "hasMeta": true,
+     "hasPositivePrompt": true,
+     "onSite": false,
+     "remixOfId": null
+    },
+    {
+     "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d2a1ec8a-e88f-48fa-adb9-80ddbf07b310/original=true/15582102.jpeg",
+     "nsfwLevel": 1,
+     "width": 512,
+     "height": 1024,
+     "hash": "UbJHp~of_MRj~qxu-;s:tSxuWCxaMxM{jrNG",
+     "type": "image",
+     "minor": false,
+     "poi": false,
+     "hasMeta": true,
+     "hasPositivePrompt": true,
+     "onSite": false,
+     "remixOfId": null
+    },
+    {
+     "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1d3638b6-0152-4291-95b3-c3b68db125af/original=true/15582104.jpeg",
+     "nsfwLevel": 1,
+     "width": 512,
+     "height": 1024,
+     "hash": "UfOWjKof_N%MIVof%Lae?bazRQayxuofNGWB",
+     "type": "image",
+     "minor": false,
+     "poi": false,
+     "hasMeta": true,
+     "hasPositivePrompt": true,
+     "onSite": false,
+     "remixOfId": null
+    }
+   ],
+   "downloadUrl": "https://civitai.com/api/download/models/569097",
+   "description": ""
+  },
+  {
+   "id": 1001507,
+   "index": 2,
+   "name": "v1.0 illustrious",
+   "baseModel": "Illustrious",
+   "baseModelType": "Standard",
+   "createdAt": "2024-10-28T00:22:10.182Z",
+   "publishedAt": "2024-10-28T00:23:08.672Z",
+   "status": "Published",
+   "flags": 0,
+   "availability": "Public",
+   "nsfwLevel": 1,
+   "trainedWords": [
+    "jyojifuku, witch, witch hat, dress, pantyhose, halloween"
+   ],
+   "covered": true,
+   "coveredNext": true,
+   "files": [
+    {
+     "id": 907300,
+     "sizeKB": 62576.109375,
+     "name": "witch_illustrious_V1.0.safetensors",
+     "overrideName": null,
+     "type": "Model",
+     "pickleScanResult": "Success",
+     "pickleScanMessage": "No Pickle imports",
+     "virusScanResult": "Success",
+     "virusScanMessage": null,
+     "scannedAt": "2024-10-28T00:26:37.678Z",
+     "metadata": {
+      "format": "SafeTensor"
+     },
+     "hashes": {
+      "AutoV1": "7D663355",
+      "AutoV2": "B754B166AE",
+      "SHA256": "B754B166AE7B8E43A9FEB08E5E3D638CA5551C930716C1E6517F08059E712A42",
+      "CRC32": "254F8027",
+      "BLAKE3": "2688DDE3E801C6F5AFAC796D042B25D3C21C16DE80D5582C8AC7AD2ED1800ACB",
+      "AutoV3": "CDDDEFBEAE92",
+      "SHA256_12": "B754B166AE7B"
+     },
+     "downloadUrl": "https://civitai.com/api/download/models/1001507?fileId=907300",
+     "primary": true
+    }
+   ],
+   "images": [
+    {
+     "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/48c5a4d7-7d26-4543-9679-5ca5dac003fb/original=true/36931508.jpeg",
+     "nsfwLevel": 1,
+     "width": 992,
+     "height": 1328,
+     "hash": "U4GuON~BF^5T?GxZRoEL~on$4pSiq[sATKOF",
+     "type": "image",
+     "minor": false,
+     "poi": false,
+     "hasMeta": true,
+     "hasPositivePrompt": true,
+     "onSite": false,
+     "remixOfId": null
+    },
+    {
+     "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/1aed611b-f43d-4b8f-84b4-6bb39267b004/original=true/36931511.jpeg",
+     "nsfwLevel": 1,
+     "width": 992,
+     "height": 1328,
+     "hash": "UIKT#;%M~pwKRPRQa#s-thIBsE%LM~WAxto#",
+     "type": "image",
+     "minor": false,
+     "poi": false,
+     "hasMeta": true,
+     "hasPositivePrompt": true,
+     "onSite": false,
+     "remixOfId": null
+    },
+    {
+     "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/fdf90db2-ccd9-4cd6-9771-4c4f6704b175/original=true/36931509.jpeg",
+     "nsfwLevel": 1,
+     "width": 992,
+     "height": 1328,
+     "hash": "UOKdf2bI~Vxt%Nj@t7of_Nt6WFWYH?a#Rjad",
+     "type": "image",
+     "minor": false,
+     "poi": false,
+     "hasMeta": true,
+     "hasPositivePrompt": true,
+     "onSite": false,
+     "remixOfId": null
+    }
+   ],
+   "downloadUrl": "https://civitai.com/api/download/models/1001507",
+   "description": ""
+  }
+ ]
+}

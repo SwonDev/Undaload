@@ -1,0 +1,24 @@
+[package]
+name = "undaload-publicar"
+description = "Prepara una versión de Undaload y la lista de sus piezas, y las firma. Lo usan scripts/publicar.sh y piezas-nuevas.sh."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+undaload-actualizar = { workspace = true }
+rune-update = { workspace = true, features = ["packaging"] }
+# La clave privada solo está en el Llavero.
+rune = { workspace = true }
+# Las piezas se prueban con el mismo código que las instala en la app.
+undaload-engines = { workspace = true }
+undaload-brain = { workspace = true }
+undaload-sistema = { workspace = true }
+reqwest = { version = "0.13", features = ["json"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "time"] }
+
+[dev-dependencies]
+undaload-encierro.workspace = true

@@ -1,0 +1,7 @@
+[package]
+name = "crypto-hash"
+version = "0.3.5"
+edition = "2024"
+description = "SHA-1 y SHA-256 de macOS, con la forma de crypto-hash 0.3."
+license = "MIT"
+publish = false

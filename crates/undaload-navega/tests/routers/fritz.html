@@ -1,0 +1,23 @@
+<!doctype html><meta charset=utf-8><title>FRITZ!Box</title><script src="/comun.js"></script>
+<div id=entrada><label>Contraseña de FRITZ!Box <input id=clave type=password></label><button onclick="sessionStorage.dentro=1;location.reload()">Iniciar sesión</button></div>
+<div id=casa hidden><ul><li><a href="#">Resumen</a><li><a href="#" onclick="ve(1)">Internet</a><ul id=n1 hidden><li><a href="#">Filtros</a><li><a href="#" onclick="ve(2)">Permitir acceso</a></ul></ul>
+<div id=n2 hidden><a role=tab href="#" onclick="ve(3)">Habilitación de puertos</a> <a role=tab href="#">FRITZ!Box Services</a></div>
+<div id=n3 hidden><h2>Habilitación de puertos</h2><table id=lista><tr><th>Dispositivo<th>Habilitaciones<th>Puerto asignado externamente<th></tr></table>
+<button onclick="ve(4)">Añadir dispositivo para habilitaciones</button> <button id=aplica>Aplicar</button></div>
+<div id=n4 hidden><h2>Habilitaciones de puertos</h2><form onsubmit="return false"><label>Dispositivo <select id=equipo onchange="sessionStorage.equipo=value"><option>Seleccionar<option>macbook<option>impresora</select></label>
+<table id=suyas><tr><th>Estado<th>Denominación<th>Protocolo<th>Puerto asignado externamente<th></tr></table>
+<button type=button onclick="equipo.selectedIndex?cuadro.showModal():alert('Elige un dispositivo')">Nueva habilitación</button>
+<button type=button onclick="sessionStorage.falta=1;ve(3)">Aceptar</button></form></div></div>
+<dialog id=cuadro><h3>Crear habilitación</h3><form onsubmit="return false"><p><label>Denominación <input name=nom></label> <label>Descripción <input name=des></label>
+<p><label>Protocolo <select name=pro><option>TCP<option>UDP<option>ESP</select></label>
+<p>Puerto al dispositivo <input name=int> hasta puerto <input name=int2><p><label>Puerto solicitado externamente <input name=ext></label>
+<p><label><input type=checkbox name=act> Activar habilitación</label><p><button type=button onclick="anade()">Aceptar</button><button type=button onclick="cuadro.close()">Cancelar</button></form></dialog>
+<script>
+const v=n=>document.getElementsByName(n)[0];
+function ve(n){sessionStorage.en=n;location.reload()}
+function anade(){if(v("int").value!==v("int2").value||!v("act").checked)return alert("Faltan datos");
+guarda({n:v("des").value,ip:sessionStorage.equipo,p:v("pro").value,e:v("ext").value});location.reload()}
+if(sessionStorage.dentro){entrada.remove();casa.hidden=false;const en=+(sessionStorage.en??0);
+n1.hidden=en<1;n2.hidden=en<2;n3.hidden=en!==3;n4.hidden=en!==4;equipo.value=sessionStorage.equipo??"Seleccionar"}
+pinta("lista",r=>[r.ip,r.p,r.e]);pinta("suyas",r=>["●",r.n,r.p,r.e]);aplica.onclick=()=>sessionStorage.aplicado=1;
+</script>

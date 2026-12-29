@@ -1,0 +1,7 @@
+{
+  "name": "iconos-de-undaload",
+  "private": true,
+  "type": "module",
+  "scripts": { "dibujar": "node dibujar.mjs" },
+  "dependencies": { "paper": "0.17.0", "paperjs-offset": "2.2.2" }
+}

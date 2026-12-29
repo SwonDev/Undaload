@@ -1,0 +1,42 @@
+{
+ "axisRegistry": [],
+ "familyMetadataList": [
+  {
+   "family": "Lobster",
+   "category": "Display",
+   "classifications": [
+    "Display"
+   ],
+   "designers": [
+    "Impallari Type"
+   ],
+   "lastModified": "2025-09-08",
+   "popularity": 84,
+   "isOpenSource": true
+  },
+  {
+   "family": "Lobster Two",
+   "category": "Display",
+   "classifications": [
+    "Display"
+   ],
+   "designers": [
+    "Impallari Type"
+   ],
+   "lastModified": "2025-09-11",
+   "popularity": 40,
+   "isOpenSource": true
+  },
+  {
+   "family": "Open Sans",
+   "category": "Sans Serif",
+   "classifications": [],
+   "designers": [
+    "Steve Matteson"
+   ],
+   "lastModified": "2025-09-16",
+   "popularity": 4,
+   "isOpenSource": true
+  }
+ ]
+}

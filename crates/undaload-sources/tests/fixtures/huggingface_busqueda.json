@@ -1,0 +1,49 @@
+[
+ {
+  "_id": "6722d34c3189f1de8ad8ce22",
+  "id": "HuggingFaceTB/SmolLM2-135M",
+  "gated": false,
+  "lastModified": "2025-02-06T10:34:41.000Z",
+  "likes": 283,
+  "private": false,
+  "sha": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "downloads": 1265040,
+  "tags": [
+   "transformers",
+   "safetensors",
+   "llama",
+   "text-generation",
+   "en",
+   "arxiv:2502.02737",
+   "license:apache-2.0",
+   "eval-results",
+   "text-generation-inference",
+   "endpoints_compatible",
+   "deploy:azure",
+   "region:us"
+  ],
+  "pipeline_tag": "text-generation"
+ },
+ {
+  "_id": "6723d9b5409a4f96cecc53ed",
+  "id": "bartowski/SmolLM2-135M-Instruct-GGUF",
+  "gated": false,
+  "lastModified": "2024-10-31T19:41:37.000Z",
+  "likes": 25,
+  "private": false,
+  "sha": "09816acd5d99df7be770d85ea30822623dab342c",
+  "downloads": 221341,
+  "tags": [
+   "gguf",
+   "text-generation",
+   "en",
+   "base_model:HuggingFaceTB/SmolLM2-135M-Instruct",
+   "base_model:quantized:HuggingFaceTB/SmolLM2-135M-Instruct",
+   "license:apache-2.0",
+   "endpoints_compatible",
+   "region:us",
+   "conversational"
+  ],
+  "pipeline_tag": "text-generation"
+ }
+]

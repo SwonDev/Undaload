@@ -1,0 +1,27 @@
+# Avisos de seguridad y procedencia de lo que lleva dentro la app. Lo pasa `scripts/avisos.sh`, también el día de
+# publicar. Un aviso que no esté aquí hace fallar; para añadirlo hay que saber por qué no nos alcanza y quién lo arregla.
+# Las licencias las mira `scripts/licencias.py`.
+
+[graph]
+targets = ["aarch64-apple-darwin", "x86_64-apple-darwin"]
+
+[advisories]
+version = 2
+yanked = "deny"
+unmaintained = "all"
+ignore = [
+    { id = "RUSTSEC-2023-0071", reason = "rsa 0.9, de Arti. El fallo saca la clave privada midiendo tiempos, y un cliente de Tor solo comprueba firmas con la pública. Arti ya usa la 0.10 en su repositorio: se quita con su próxima versión" },
+    { id = "RUSTSEC-2026-0543", reason = "chrono, sin mantenimiento y sin fallo conocido. La traen rqbit, parse-torrent-title y YARA" },
+    { id = "RUSTSEC-2026-0542", reason = "humantime, sin mantenimiento y sin fallo conocido. La trae Arti" },
+    { id = "RUSTSEC-2024-0436", reason = "paste, sin mantenimiento. Solo trabaja al compilar. La traen lofty y Arti" },
+]
+
+[bans]
+# Que haya dos versiones de una depende de quien las pide: se ve con `cargo tree -d`.
+multiple-versions = "allow"
+wildcards = "allow"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-git = ["https://github.com/anomalyco/rune", "https://github.com/Piwqust/BoltTorrent", "https://github.com/anomalyco/psychoscript"]

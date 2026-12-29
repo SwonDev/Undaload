@@ -1,0 +1,18 @@
+<!doctype html><meta charset=utf-8><title>Vodafone Station</title><script src="/comun.js"></script>
+<style>dialog[open]{display:block}</style>
+<div id=entrada><label>Passwort <input id=clave type=password></label><button onclick="sessionStorage.dentro=1;location.reload()">Anmelden</button></div>
+<div id=casa hidden><a href="#">Übersicht</a> <a href="#" onclick="ve(1)">Internet</a> <a href="#">WLAN</a> <a href="#">Neustart</a>
+<div id=n1 hidden><a href="#">Firewall</a> <a href="#" onclick="ve(2)">Port-Forwarding</a> <a href="#">Port-Triggering</a></div>
+<div id=n2 hidden><h1>Port-Forwarding</h1><table id=lista><tr><th>Dienstname<th>LAN-IP-Adresse<th>Protokoll<th>WAN Port-Bereich<th>LAN Port-Bereich<th></tr></table>
+<button type=button onclick="cuadro.showModal()">+</button></div></div>
+<dialog id=cuadro><h3>Neu</h3><form onsubmit="return false"><table><tr><td>Dienstname<td><input name=nom></tr>
+<tr><td>LAN-IP-Adresse<td><input name=dir></tr><tr><td>Protokoll<td><select name=pro><option>TCP (Standard)<option>UDP<option>TCP/UDP</select></tr>
+<tr><td>WAN Port-Bereich<td><input name=ext> - <input name=ext2></tr><tr><td>LAN Port-Bereich<td><input name=int> - <input name=int2></tr></table>
+<button type=button onclick="cuadro.close()">Abbrechen</button><button type=button onclick="anade()">Anwenden</button></form></dialog>
+<script>
+const v=n=>document.getElementsByName(n)[0].value;
+function ve(n){sessionStorage.en=n;location.reload()}
+function anade(){guarda({n:v("nom"),ip:v("dir"),p:v("pro"),e:v("ext")+"-"+v("ext2"),i:v("int")+"-"+v("int2")});location.reload()}
+if(sessionStorage.dentro){entrada.remove();casa.hidden=false;for(let i=1;i<=(sessionStorage.en??0);i++)$("n"+i).hidden=false}
+pinta("lista",r=>[r.n,r.ip,r.p,r.e,r.i]);
+</script>

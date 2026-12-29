@@ -1,0 +1,71 @@
+[package]
+name = "rune-text-fonts"
+version = "0.0.1"
+edition = "2024"
+# Crate code is MIT; bundled Inter and IBM Plex Mono fonts under assets/ are OFL-1.1.
+license = "MIT AND OFL-1.1"
+description = "Font registration, family slots, OS discovery, fallback routing, tracking, locale collation, WOFF2 decoding, and bundled default fonts for Rune."
+repository = "https://github.com/anomalyco/rune"
+
+[lib]
+# Re-exported doc examples reference `rune_text::` / `rune::`, which `rune-text-fonts` cannot
+# depend on without a cycle.
+doctest = false
+
+[features]
+default = ["embedded-fonts", "web-browser"]
+# Bundle Inter (Regular, Medium, SemiBold; on web also IBM Plex Mono) as the fonts text falls back
+# to when the app registers none. Enables both `embedded-sans` and `embedded-mono`.
+embedded-fonts = ["embedded-sans", "embedded-mono"]
+# Bundle Inter (Regular, Medium, SemiBold). On native and WASI targets, Inter faces are pre-packed
+# as raw RFC 1951 DEFLATE streams (~0.57 MiB compressed vs ~1.19 MiB raw) and inflated lazily on
+# first use; on browser `wasm32`, cut-Inter faces are embedded and full Inter faces are fetched on
+# demand.
+embedded-sans = ["dep:rune-deflate"]
+# Alias for `embedded-sans`.
+embedded-inter = ["embedded-sans"]
+# Bundle IBM Plex Mono Regular (~152 KiB) as the default monospace font on browser `wasm32`.
+# No effect on native or WASI targets (which discover installed monospace fonts on demand).
+embedded-mono = []
+# Opt-in WOFF2 font container decoding (`"wOF2"`) via `rune-brotli` across all targets (native,
+# WASI, and browser `wasm32`). Off by default so minimal native and web builds serving SFNT
+# (`.ttf`/`.otf`/`.ttc`) omit `rune-brotli` (and its 122,784-byte static RFC 7932 dictionary) and
+# WOFF2 table reconstruction.
+woff2 = ["dep:rune-brotli"]
+# Web (`wasm32-unknown-unknown`): enable browser JS bindings (`platform_text.js` and
+# `fonts/collate/web.js`). Off (for example with `default-features = false`), `rune-text-fonts`
+# emits no `wasm-bindgen` JS snippets on `wasm32-unknown-unknown`. No effect on native or WASI.
+web-browser = ["dep:wasm-bindgen"]
+# Web: every family resolves to the browser's Canvas 2D platform face. No effect on native or WASI.
+web-platform-text = ["web-browser"]
+# Internal test hooks consumed by `rune-text`'s `[dev-dependencies]` integration tests.
+test-hooks = []
+
+[dependencies]
+procwatch = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1" }
+# Optional across all targets (enabled by the opt-in `woff2` feature).
+rune-brotli = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1", default-features = false, optional = true }
+rune-core = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1", default-features = false }
+rune-font = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1", default-features = false }
+rune-text-types = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1" }
+# Unified Unicode 18.0.0 properties and script metadata.
+rune-unicode = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1", default-features = false }
+
+[target.'cfg(not(all(target_arch = "wasm32", target_os = "unknown")))'.dependencies]
+# Optional on native and WASI targets (enabled by `embedded-sans`) for lazy inflation of bundled
+# Inter `.ttf.deflate` faces; browser `wasm32` embeds uncompressed cut-Inter faces instead.
+rune-deflate = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1", default-features = false, optional = true }
+
+[target.'cfg(all(target_arch = "wasm32", target_os = "unknown"))'.dependencies]
+wasm-bindgen = { version = "0.2", optional = true }
+
+[target.'cfg(target_vendor = "apple")'.dependencies]
+# CoreFoundation and CoreText font fallback/family lookups and locale collation.
+rune-objc = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1", features = ["core-text"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+rune-win32 = { git = "https://github.com/anomalyco/rune", rev = "68b2e59de73913f1327ccfebf375791edd8eaef1" }
+
+[target.'cfg(unix)'.dependencies]
+libc = { version = "0.2.191", default-features = false, features = ["std"] }
+

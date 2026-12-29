@@ -1,0 +1,11 @@
+DB-IP Lite, país
+
+La base dbip-country-lite-2026-12.mmdb se distribuye bajo Creative Commons
+Attribution 4.0 International (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Atribución: datos de país por dirección IP de DB-IP.com, edición de diciembre
+de 2026. Fuente y licencia: https://db-ip.com/db/lite.php
+
+SHA-1 del archivo MMDB sin comprimir:
+4b021e5c70e810a04ef3eee0eafe85b4b232dd9c

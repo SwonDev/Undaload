@@ -1,0 +1,14 @@
+DB-IP Lite: país por dirección IP
+
+Atribución: datos de país por dirección IP de DB-IP.com, edición de diciembre de 2026.
+IP Geolocation by DB-IP.com.
+Fuente de la base: https://db-ip.com/db/lite.php
+La base dbip-country-lite-2026-12.mmdb se distribuye dentro de Undaload sin modificaciones.
+
+Licencia: Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+Código legal: https://creativecommons.org/licenses/by/4.0/legalcode
+
+DB-IP Lite puede compartirse y adaptarse, incluso con fines comerciales, dando crédito
+adecuado a DB-IP.com, enlazando la licencia e indicando si se han hecho cambios. Esta
+base se incluye sin cambios. No debe sugerirse que DB-IP.com aprueba Undaload o este uso.

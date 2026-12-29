@@ -1,0 +1,30 @@
+[package]
+name = "undaload-estampas"
+description = "Las miniaturas de Undaload: entiende un título, compone una escena y la deja en un mapa de densidad."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# El dibujante de SVG de Rune; mismo rev.
+rune-svg = { workspace = true, features = ["svg"] }
+# Lo que se ve en una imagen lo dice Vision, de macOS; mismo rev.
+rune-objc = { workspace = true, features = ["foundation"] }
+serde = { version = "1", features = ["derive"] }
+
+[features]
+# Para `examples/lamina.rs`.
+lamina = []
+
+[[example]]
+name = "lamina"
+required-features = ["lamina"]
+
+[dev-dependencies]
+undaload-encierro.workspace = true
+
+[[example]]
+name = "parecidos"
+required-features = ["lamina"]

@@ -1,0 +1,25 @@
+[package]
+name = "undaload-actualizar"
+description = "Undaload se pone al día sola: confianza, primer arranque vigilado y vuelta atrás."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+# Canal, firma, bajada, preparación y cambio de paquete. Sin su red: aquí sale por la que elija la persona.
+rune-update = { workspace = true, features = ["in-app", "tar-zst", "ed25519"] }
+undaload-sistema = { workspace = true }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+undaload-encierro.workspace = true
+rune-core = { workspace = true }
+# Hacer paquetes y firmarlos en las pruebas, con claves que nacen y mueren en ellas.
+rune-update = { workspace = true, features = ["packaging"] }
+
+# La app de mentira a la que las pruebas ponen al día.
+[[example]]
+name = "app_de_prueba"

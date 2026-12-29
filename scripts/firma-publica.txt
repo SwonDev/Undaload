@@ -1,0 +1,4 @@
+# Certificados con los que se firma la versión pública, por su huella SHA-1: el principal y el de
+# reserva. Van en el requisito de la firma. Si cambian, todos pierden los permisos concedidos.
+B879202363C45D5EEAA3819CAE16107608460073
+08F21394E857146D6D0F0F05FD211149B69DF3A5

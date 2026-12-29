@@ -1,0 +1,13 @@
+[package]
+name = "undaload-voz"
+description = "La voz de Undine y los sonidos de la app: un parloteo por sílabas que suena a lo que se lee, y agua y cristal."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+
+[dev-dependencies]
+undaload-encierro.workspace = true

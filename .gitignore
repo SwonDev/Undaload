@@ -1,0 +1,5 @@
+target/
+publicado/
+.DS_Store
+*.icns.tmp
+__pycache__/

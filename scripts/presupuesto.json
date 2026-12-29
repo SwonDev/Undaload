@@ -1,0 +1,21 @@
+{
+  "nota": "Los topes son techo y no meta: lo que se pueda bajar sin que se note, se baja aunque quepa. En la memoria van incluidos los 83 MB que macOS pone por dibujar con Metal.",
+  "topes_con_ventana": {
+    "memoria_recien_abierta": 280,
+    "memoria_en_reposo": 300,
+    "memoria_biblioteca_10000": 350,
+    "memoria_musica_10000": 350,
+    "memoria_sesion_larga": 400,
+    "procesador_en_reposo": 0.6,
+    "despertares_en_reposo": 20
+  },
+  "topes_sin_ventana": {
+    "memoria_recien_abierta": 240,
+    "memoria_en_reposo": 260,
+    "memoria_biblioteca_10000": 310,
+    "memoria_musica_10000": 310,
+    "primera_pantalla": 100,
+    "ejecutable": 225
+  },
+  "versiones": {}
+}

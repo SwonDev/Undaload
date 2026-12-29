@@ -1,0 +1,19 @@
+# Configuración de empaquetado que lee `rune bundle` (rune-cli).
+# Precedencia: defaults < Cargo.toml ([package.metadata.rune.bundle]) < rune.toml < env < CLI.
+# El `Info.plist` lo genera rune de forma determinista, así que el icono y los
+# metadatos de identidad se declaran aquí y no se tocan a mano.
+
+[bundle]
+package = "undaload"
+bin = "undaload"
+name = "Undaload"
+id = "es.undaload.app"
+# Por capas: macOS 26 y posteriores le dan brillo y sus versiones oscura, teñida y transparente.
+icon = "design/icons/OlaDePuntos.icon"
+category = "public.app-category.utilities"
+min_macos = "13.0"
+# Abrir desde el navegador o el Finder. Undaload enseña el enlace y pregunta antes de descargar.
+# `undaload:` son las invitaciones a una carpeta: tampoco se conecta con nadie sin preguntar.
+schemes = ["magnet", "ed2k", "undaload"]
+# Los tipos de archivo no van aquí: Rune declararía como nuestros los que son de macOS. Salen de la tabla de
+# formatos y los pone `scripts/bundle.sh` (`scripts/tipos.plist`).

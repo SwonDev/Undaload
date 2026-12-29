@@ -1,0 +1,1321 @@
+{
+ "items": [
+  {
+   "id": 897413,
+   "name": "Big Love",
+   "coverImageId": null,
+   "sfwCoverImageId": 152809017,
+   "description": "<p><a target=\"_blank\" rel=\"ugc\" href=\"https://bigloveai.com/models\"><img src=\"https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/224ce289-c71a-480c-9f2f-f2daacbec33b/original=true/224ce289-c71a-480c-9f2f-f2daacbec33b.jpeg\" /></a></p><p><span style=\"color:rgb(250, 176, 5)\"><strong>Any problem? Need another payment option? Contact me </strong></span><a target=\"_blank\" rel=\"ugc\" href=\"https://civitai.red/user/SubtleShader\"><span style=\"color:rgb(34, 139, 230)\"><strong>via chat</strong></span></a><span style=\"color:rgb(250, 176, 5)\"><strong>.</strong></span></p><p></p><p><strong>KreaEdit/KreaLife/Kr",
+   "allowNoCredit": true,
+   "allowCommercialUse": [
+    "Image",
+    "RentCivit"
+   ],
+   "allowDerivatives": false,
+   "allowDifferentLicense": false,
+   "type": "Checkpoint",
+   "minor": false,
+   "sfwOnly": false,
+   "poi": false,
+   "nsfw": true,
+   "nsfwLevel": 61,
+   "availability": "Public",
+   "hasActivePaidAccess": true,
+   "hasSfwFace": true,
+   "baseModels": [
+    "Krea 2",
+    "Flux.2 Klein 9B",
+    "MOSS Image",
+    "Qwen 2.1",
+    "ZImageTurbo",
+    "Qwen",
+    "Other",
+    "Ernie",
+    "SDXL 1.0",
+    "ZImageBase",
+    "Pony"
+   ],
+   "supportsGeneration": true,
+   "stats": {
+    "downloadCount": 218676,
+    "thumbsUpCount": 10562,
+    "thumbsDownCount": 60,
+    "commentCount": 726,
+    "tippedAmountCount": 266583
+   },
+   "creator": {
+    "username": "SubtleShader",
+    "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ab841d93-82f9-43d5-988a-c05b3e18b701/width=96/SubtleShader.jpeg"
+   },
+   "tags": [
+    "photorealistic",
+    "sexy",
+    "base model",
+    "woman",
+    "realistic",
+    "editing"
+   ],
+   "modelVersions": [
+    {
+     "id": 3520391,
+     "index": 1,
+     "name": "KreaEdit4",
+     "baseModel": "Krea 2",
+     "baseModelType": "Standard",
+     "publishedAt": "2026-12-20T17:15:00.972Z",
+     "flags": 0,
+     "availability": "Public",
+     "nsfwLevel": 60,
+     "description": "",
+     "trainedWords": [],
+     "vaeId": null,
+     "coveredNext": true,
+     "paidAccess": {
+      "permanent": true,
+      "endsAt": null
+     },
+     "supportsGeneration": false,
+     "files": [
+      {
+       "id": 3441672,
+       "sizeKB": 12917117.96191406,
+       "name": "BigLoveKreaEdit4_mxfp8.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-18T17:04:38.108Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "mxfp8",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "0BECA823",
+        "AutoV2": "5AE4E32725",
+        "SHA256": "5AE4E32725FB663DC8E006BC4DD7FDAF7C6D8416FE5729DC92CE0C4799881AAD",
+        "CRC32": "08F7F0B7",
+        "BLAKE3": "ECC9E000725A99479B6C1EB9570572F58D5B0B3399595376ABA1B7EF92FD931A",
+        "AutoV3": "BB3697D8E53A",
+        "SHA256_12": "5AE4E32725FB"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520391?type=Model&format=SafeTensor&fp=mxfp8"
+      },
+      {
+       "id": 3441704,
+       "sizeKB": 6742013.15625,
+       "name": "BigLoveKreaEdit4_int4.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-18T17:34:20.445Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "int4",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "0BECA823",
+        "AutoV2": "8A220909E9",
+        "SHA256": "8A220909E9E88ED73CE7973C7FC03929F425AEDBE695636555A25C4103BD25CE",
+        "CRC32": "2D63046E",
+        "BLAKE3": "4ACFD6F3F20138BDF37C96E02039F3BE2A5D1691746A70EFC3973A815CFA591A",
+        "AutoV3": "FC9287E9D88A",
+        "SHA256_12": "8A220909E9E8"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520391?type=Model&format=SafeTensor&fp=int4"
+      },
+      {
+       "id": 3441465,
+       "sizeKB": 7047869.03125,
+       "name": "BigLoveKreaEdit4_Q4_K_M.gguf",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-18T14:44:49.228Z",
+       "metadata": {
+        "format": "GGUF",
+        "quantType": "Q4_K_M",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "FA9F0EF2",
+        "AutoV2": "0ECEE98EC9",
+        "SHA256": "0ECEE98EC97BF9B9D5C66588083741201E5801D57AC1E3EA84D35CFAC894BD8C",
+        "CRC32": "7B017AC3",
+        "BLAKE3": "F1592A05461CD604AC96D4F5B10B7F4EE5CC2B9BBEA631B536ED0B4736FC169C",
+        "AutoV3": "5F5A91FB78DC",
+        "SHA256_12": "0ECEE98EC97B"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520391?type=Model&format=GGUF&quantType=Q4_K_M"
+      },
+      {
+       "id": 3441761,
+       "sizeKB": 7165199.91796875,
+       "name": "BigLoveKreaEdit4_nvfp4.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-18T18:16:23.741Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "nvfp4",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "ADBF9102",
+        "AutoV2": "926C32ADA2",
+        "SHA256": "926C32ADA2A8A9FBC6296092A918E8E77EDB45740A7755E6230A97D6F96BF98C",
+        "CRC32": "6D7837C9",
+        "BLAKE3": "F0886FFD947C6C6C5A7E2B452CD3E3A052D8367CBBC469769443765BC0BA5616",
+        "AutoV3": "38AFF2B44BCA",
+        "SHA256_12": "926C32ADA2A8"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520391?type=Model&format=SafeTensor&fp=nvfp4"
+      },
+      {
+       "id": 3441576,
+       "sizeKB": 12533246.23339844,
+       "name": "BigLoveKreaEdit4_int8.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-18T15:48:52.604Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "int8",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "FA9F0EF2",
+        "AutoV2": "0ECEE98EC9",
+        "SHA256": "0ECEE98EC97BF9B9D5C66588083741201E5801D57AC1E3EA84D35CFAC894BD8C",
+        "CRC32": "7B017AC3",
+        "BLAKE3": "F1592A05461CD604AC96D4F5B10B7F4EE5CC2B9BBEA631B536ED0B4736FC169C",
+        "AutoV3": "5F5A91FB78DC",
+        "SHA256_12": "0ECEE98EC97B"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520391?type=Model&format=SafeTensor&fp=int8"
+      },
+      {
+       "id": 3441848,
+       "sizeKB": 12523895.25292969,
+       "name": "BigLoveKreaEdit4_fp8mixed.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-18T19:24:47.328Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "fp8_mixed",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "0BECA823",
+        "AutoV2": "064EFE6BC1",
+        "SHA256": "064EFE6BC1FC9FB8A019D386736298E65CCB5701A91000C26B90E51E01D91401",
+        "CRC32": "8CCD4FAB",
+        "BLAKE3": "C6C5230205B023FFCE9B45122D300C28DED22261243BDE6CB587A54062465C52",
+        "AutoV3": "3C13907ADAE0",
+        "SHA256_12": "064EFE6BC1FC"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520391",
+       "primary": true
+      },
+      {
+       "id": 3442028,
+       "sizeKB": 25039249.1171875,
+       "name": "BigLoveKreaEdit4_bf16.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-18T21:41:08.582Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "68BBCADB",
+        "AutoV2": "9FC695DD5A",
+        "SHA256": "9FC695DD5A96416B3265003DE01D2B089670DCB5816F0F2E5D01FD165AFE1507",
+        "CRC32": "6FC84B14",
+        "BLAKE3": "D4F353710F1F4A192DA921D3265287D9F7384135323B82E993479773F3A6D1CB",
+        "AutoV3": "E71E51C8C046",
+        "SHA256_12": "9FC695DD5A96"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520391?type=Model&format=SafeTensor&fp=bf16"
+      }
+     ],
+     "images": [
+      {
+       "id": 152809017,
+       "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b5e421e2-82c5-46b2-9d0b-8425ddd8c4b8/original=true/152809017.jpeg",
+       "nsfwLevel": 1,
+       "width": 1024,
+       "height": 1536,
+       "hash": "U8Fhkn8|0d~C0JRB.m0gB;-Vwt9u^5M_?G-o",
+       "type": "image",
+       "minor": false,
+       "poi": false,
+       "hasMeta": true,
+       "hasPositivePrompt": true,
+       "onSite": false,
+       "remixOfId": null
+      }
+     ],
+     "downloadUrl": "https://civitai.com/api/download/models/3520391"
+    },
+    {
+     "id": 3408599,
+     "index": 2,
+     "name": "K-Edit1",
+     "baseModel": "Flux.2 Klein 9B",
+     "baseModelType": "Standard",
+     "publishedAt": "2026-12-13T22:24:38.056Z",
+     "flags": 0,
+     "availability": "Public",
+     "nsfwLevel": 60,
+     "description": "",
+     "trainedWords": [],
+     "vaeId": null,
+     "coveredNext": true,
+     "paidAccess": null,
+     "supportsGeneration": false,
+     "files": [
+      {
+       "id": 3423583,
+       "sizeKB": 1023983.1328125,
+       "name": "BigLoveK-Edit1_bf16_lora.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-12-09T00:14:44.083Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "F24F0D30",
+        "AutoV2": "0C38C4C89A",
+        "SHA256": "0C38C4C89A49B551E39EDE63A0EB335F54F39B140CE550B1135E2444F090051F",
+        "CRC32": "C6B3637E",
+        "BLAKE3": "CBE49B693D773902BF0CB7ED0D9FCE944055615945C1EC04643D4B180518179B",
+        "AutoV3": "0A5CD2881053",
+        "SHA256_12": "0C38C4C89A49"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3408599",
+       "primary": true
+      }
+     ],
+     "images": [
+      {
+       "id": 151980627,
+       "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/a55fbfb2-f547-41c1-ad8e-22a6f774b9d4/original=true/151980627.jpeg",
+       "nsfwLevel": 1,
+       "width": 1024,
+       "height": 1536,
+       "hash": "UTFhItxG?Gxa~UIpt6R*f+M|M|Rkt7jZRkj@",
+       "type": "image",
+       "minor": false,
+       "poi": false,
+       "hasMeta": true,
+       "hasPositivePrompt": true,
+       "onSite": false,
+       "remixOfId": null
+      },
+      {
+       "id": 152069142,
+       "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/c473b9a7-2bd3-40d8-8ca9-aa2061ab4649/original=true/152069142.jpeg",
+       "nsfwLevel": 1,
+       "width": 1024,
+       "height": 1536,
+       "hash": "UMNR1R-;*y#8}Y}@XTEgD4-V%gt7.9kCIoNa",
+       "type": "image",
+       "minor": false,
+       "poi": false,
+       "hasMeta": true,
+       "hasPositivePrompt": true,
+       "onSite": false,
+       "remixOfId": null
+      }
+     ],
+     "downloadUrl": "https://civitai.com/api/download/models/3408599"
+    }
+   ]
+  },
+  {
+   "id": 847101,
+   "name": "Fluxed Up [Flux SFW+Checkpoint]",
+   "coverImageId": null,
+   "sfwCoverImageId": null,
+   "description": "<p>A capable model that focuses on images with a female primary subject.</p><p>It is heavily biased towards fun images.</p><h3 id=\"alternative-download-site\">Alternative Download Site</h3><p><a target=\"_blank\" rel=\"ugc\" href=\"https://subscripteon.com/\"><img src=\"https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/b2a7fc9d-28a0-45eb-9c0d-7090b5852de0/original=true/b2a7fc9d-28a0-45eb-9c0d-7090b5852de0.jpeg\" /></a></p><p>I have made my models available on <a target=\"_blank\" rel=\"ugc\" href=\"https://subscripteon.com/\">Subscripteon.com</a>, where they are available for card purchase, as well as a subsc",
+   "allowNoCredit": true,
+   "allowCommercialUse": [
+    "Image",
+    "RentCivit",
+    "SellMerge"
+   ],
+   "allowDerivatives": true,
+   "allowDifferentLicense": false,
+   "type": "Checkpoint",
+   "minor": false,
+   "sfwOnly": false,
+   "poi": false,
+   "nsfw": false,
+   "nsfwLevel": 31,
+   "availability": "Public",
+   "hasActivePaidAccess": true,
+   "hasSfwFace": false,
+   "baseModels": [
+    "Flux.1 D"
+   ],
+   "supportsGeneration": true,
+   "stats": {
+    "downloadCount": 135864,
+    "thumbsUpCount": 4519,
+    "thumbsDownCount": 27,
+    "commentCount": 182,
+    "tippedAmountCount": 11963614
+   },
+   "creator": {
+    "username": "6tZ",
+    "image": null
+   },
+   "tags": [
+    "base model",
+    "beauty",
+    "fun"
+   ],
+   "modelVersions": [
+    {
+     "id": 3520378,
+     "index": 0,
+     "name": "14.0",
+     "baseModel": "Flux.1 D",
+     "baseModelType": "Standard",
+     "publishedAt": "2026-12-16T22:35:51.745Z",
+     "flags": 0,
+     "availability": "Public",
+     "nsfwLevel": 30,
+     "description": "",
+     "trainedWords": [],
+     "vaeId": null,
+     "coveredNext": true,
+     "paidAccess": {
+      "permanent": true,
+      "endsAt": null
+     },
+     "supportsGeneration": false,
+     "files": [
+      {
+       "id": 3438492,
+       "sizeKB": 6563749.599609375,
+       "name": "FluxedUp_V14.0_NVFP4.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-16T21:34:11.459Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "nvfp4",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "6ED93C9D",
+        "AutoV2": "6E469F9348",
+        "SHA256": "6E469F93486ABC94C9642F7AA4A92D3F93ADD7A8E58994644B4B6BCBE7546AAC",
+        "CRC32": "EF073E7A",
+        "BLAKE3": "0359F77213E721F9EB8A28E5EE043D2130074226BB684F9AE0847AF7EDF5BC62",
+        "AutoV3": "98FBA21D7A64",
+        "SHA256_12": "6E469F93486A"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520378?type=Model&format=SafeTensor&fp=nvfp4"
+      },
+      {
+       "id": 3438496,
+       "sizeKB": 6548069.125,
+       "name": "FluxedUp_V14.0_q4_0.gguf",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-16T21:37:09.288Z",
+       "metadata": {
+        "format": "GGUF",
+        "quantType": "Q4_0",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "609D522A",
+        "AutoV2": "8CF3A9D54C",
+        "SHA256": "8CF3A9D54C21449F760E89FC757B95E754DB5E148A945716728481320B183B83",
+        "CRC32": "595C33C9",
+        "BLAKE3": "B4D5701C1E2D7505602EBA92224A70310C2BB02621592612EF7E304324AA1AC9",
+        "AutoV3": "34A3CAAE76CE",
+        "SHA256_12": "8CF3A9D54C21"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520378?type=Model&format=GGUF&quantType=Q4_0"
+      },
+      {
+       "id": 3438518,
+       "sizeKB": 23245061.4921875,
+       "name": "FluxedUp_V14.0_BF16.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-16T21:44:20.284Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "6ED93C9D",
+        "AutoV2": "6E469F9348",
+        "SHA256": "6E469F93486ABC94C9642F7AA4A92D3F93ADD7A8E58994644B4B6BCBE7546AAC",
+        "CRC32": "EF073E7A",
+        "BLAKE3": "0359F77213E721F9EB8A28E5EE043D2130074226BB684F9AE0847AF7EDF5BC62",
+        "AutoV3": "98FBA21D7A64",
+        "SHA256_12": "6E469F93486A"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520378?type=Model&format=SafeTensor&fp=bf16"
+      },
+      {
+       "id": 3438530,
+       "sizeKB": 11637869.63183594,
+       "name": "FluxedUp_V14.0_INT8_CONVROT.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-16T21:47:26.009Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "int8",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "6ED93C9D",
+        "AutoV2": "6E469F9348",
+        "SHA256": "6E469F93486ABC94C9642F7AA4A92D3F93ADD7A8E58994644B4B6BCBE7546AAC",
+        "CRC32": "EF073E7A",
+        "BLAKE3": "0359F77213E721F9EB8A28E5EE043D2130074226BB684F9AE0847AF7EDF5BC62",
+        "AutoV3": "98FBA21D7A64",
+        "SHA256_12": "6E469F93486A"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520378",
+       "primary": true
+      },
+      {
+       "id": 3438512,
+       "sizeKB": 9543710.1875,
+       "name": "FluxedUp_V14.0_q6_k.gguf",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-16T21:47:49.896Z",
+       "metadata": {
+        "format": "GGUF",
+        "quantType": "Q6_K",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "71FF87D7",
+        "AutoV2": "FEEE14A233",
+        "SHA256": "FEEE14A2334FF8BE0AAAF8EA782F7A5C023F3426743DE2F2ED5891CB9AC632FB",
+        "CRC32": "3376F1E5",
+        "BLAKE3": "24EB26C81B7D7841BACF773C39CB74FD0DF05798C0F3382450F4AF13BD6BF4B0",
+        "AutoV3": "1CD0F80DDA87",
+        "SHA256_12": "FEEE14A2334F"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520378?type=Model&format=GGUF&quantType=Q6_K"
+      },
+      {
+       "id": 3438532,
+       "sizeKB": 12357797.125,
+       "name": "FluxedUp_V14.0_q8_0.gguf",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-16T21:56:17.868Z",
+       "metadata": {
+        "format": "GGUF",
+        "quantType": "Q8_0",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "0457F1C0",
+        "AutoV2": "15EB2513BB",
+        "SHA256": "15EB2513BBDC268C833E673AB2396363B336A4B8EB6548521955FA08D0E3300D",
+        "CRC32": "04603F5C",
+        "BLAKE3": "1CB615EF6E189857940670285C5D3825AA8D3F1DE58BDFAD2B8F0C555E7DC0B0",
+        "AutoV3": "F5BCFE85FDB0",
+        "SHA256_12": "15EB2513BBDC"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3520378?type=Model&format=GGUF&quantType=Q8_0"
+      }
+     ],
+     "images": [],
+     "downloadUrl": "https://civitai.com/api/download/models/3520378"
+    },
+    {
+     "id": 3273057,
+     "index": 1,
+     "name": "13.1",
+     "baseModel": "Flux.1 D",
+     "baseModelType": "Standard",
+     "publishedAt": "2026-08-28T12:24:00.000Z",
+     "flags": 0,
+     "availability": "Public",
+     "nsfwLevel": 31,
+     "description": "",
+     "trainedWords": [],
+     "vaeId": null,
+     "coveredNext": true,
+     "paidAccess": {
+      "permanent": true,
+      "endsAt": null
+     },
+     "supportsGeneration": false,
+     "files": [
+      {
+       "id": 3182075,
+       "sizeKB": 9543708.0625,
+       "name": "FluxedUp_V13.1_q6_k.gguf",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-09-05T01:51:58.845Z",
+       "metadata": {
+        "format": "GGUF",
+        "quantType": "Q6_K",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "05A1F3AA",
+        "AutoV2": "C73F14042E",
+        "SHA256": "C73F14042E9576DE4A0E8D91005CC5E9AE9091B2553172B640F49EC0BEF01875",
+        "CRC32": "00798A9D",
+        "BLAKE3": "98BA33CDAD7DC45F25D9DE04A30CD3FE3CA757928E6883D134A0D389EFD10DE7",
+        "AutoV3": "C0FCC45A7B1A",
+        "SHA256_12": "C73F14042E95"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3273057?type=Model&format=GGUF&quantType=Q6_K"
+      },
+      {
+       "id": 3157473,
+       "sizeKB": 6548067.0625,
+       "name": "FluxedUp_V13.1_q4_0.gguf",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-28T04:10:32.333Z",
+       "metadata": {
+        "format": "GGUF",
+        "quantType": "Q4_0",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "6CD2A942",
+        "AutoV2": "B1E54C8B64",
+        "SHA256": "B1E54C8B6449C9F37184E2E06C268B2C191D82B282B4663D9B22563194E4879A",
+        "CRC32": "4818DF63",
+        "BLAKE3": "9B8A1A6EB12F2EE0B34C20CC5BEF04F4E8138E896EAD736F0E1E470E90F4C633",
+        "AutoV3": "4365DAE6C1E9",
+        "SHA256_12": "B1E54C8B6449"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3273057?type=Model&format=GGUF&quantType=Q4_0"
+      },
+      {
+       "id": 3157598,
+       "sizeKB": 11637867.5859375,
+       "name": "FluxedUp_V13.1_INT8_CONVROT.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-28T05:22:19.853Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "int8",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "F53A1034",
+        "AutoV2": "5A4FAAC8F7",
+        "SHA256": "5A4FAAC8F762119F662AEF1E1C3FC4F0461A10385C2CD9A68CD1B5C08889AED3",
+        "CRC32": "7D3718FD",
+        "BLAKE3": "48CEF00F42E75E19EBE9E4A784C13E29A08251534E09F89E0FA26497716D328E",
+        "AutoV3": "EC80EF2DDB75",
+        "SHA256_12": "5A4FAAC8F762"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3273057?type=Model&format=SafeTensor&fp=int8"
+      },
+      {
+       "id": 3157606,
+       "sizeKB": 11988811.53125,
+       "name": "FluxedUp_V13.1_MXFP8_E4M3.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-28T05:26:46.006Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "mxfp8",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "6CFB6F3D",
+        "AutoV2": "20EA01DDB6",
+        "SHA256": "20EA01DDB6603EB8038362A36CCA9F34E731906754C7AE194C1648A20AE72708",
+        "CRC32": "E927D5C8",
+        "BLAKE3": "02037445C1317A629DDF152E97D50F2EF5BA3894B5B8876E4EA4627A00CC5616",
+        "AutoV3": "1C8B6C296985",
+        "SHA256_12": "20EA01DDB660"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3273057?type=Model&format=SafeTensor&fp=mxfp8"
+      },
+      {
+       "id": 3157607,
+       "sizeKB": 12357795.0625,
+       "name": "FluxedUp_V13.1_q8_0.gguf",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-28T05:28:46.310Z",
+       "metadata": {
+        "format": "GGUF",
+        "quantType": "Q8_0",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "14F3A63C",
+        "AutoV2": "ED3DEBF354",
+        "SHA256": "ED3DEBF354CE9966A3D88B462DDB5E4EB1D4E1D2F25F26A9A4A374DC782702A8",
+        "CRC32": "167F0E83",
+        "BLAKE3": "86897923E89993168997AD0F65B7F3F8222D01CEFA6D3B03AE33C322DF71BEA3",
+        "AutoV3": "145C30A9DBA1",
+        "SHA256_12": "ED3DEBF354CE"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3273057?type=Model&format=GGUF&quantType=Q8_0"
+      },
+      {
+       "id": 3157597,
+       "sizeKB": 11625603.84277344,
+       "name": "FluxedUp_V13.1_F8_E4M3.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-28T05:22:19.767Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "fp8",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "B3417731",
+        "AutoV2": "A05062AE42",
+        "SHA256": "A05062AE423FE50189E266391D99FC162BD3A717B7B36C05B629B8EBFC201765",
+        "CRC32": "820C0A6A",
+        "BLAKE3": "9D97780566CCE2E5A871A5AAF5521C7FB31673A54B86BE210523D29999191B79",
+        "AutoV3": "A1AF8E16D000",
+        "SHA256_12": "A05062AE423F"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3273057",
+       "primary": true
+      },
+      {
+       "id": 3157676,
+       "sizeKB": 23245059.6015625,
+       "name": "FluxedUp_V13.1_BF16.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-28T06:05:10.828Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "BDD6663D",
+        "AutoV2": "4DB5B09565",
+        "SHA256": "4DB5B095652EB61D20210FE73DF4892D431505DB4B42EF4DFCF01167D79B689C",
+        "CRC32": "BFE00078",
+        "BLAKE3": "5D73B96D58ECD024A30EFD77A1771DFE8D54B6B2AA0EB50E8F59208BADC283C9",
+        "AutoV3": "433F016F8A9C",
+        "SHA256_12": "4DB5B095652E"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3273057?type=Model&format=SafeTensor&fp=bf16"
+      }
+     ],
+     "images": [
+      {
+       "id": 141075550,
+       "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5fe70322-f0d1-4cc4-a924-22733858445c/original=true/141075550.jpeg",
+       "nsfwLevel": 1,
+       "width": 1240,
+       "height": 1656,
+       "hash": "ULHLbvD*_NWA--MzE0axxBM|WExaNekCt7xu",
+       "type": "image",
+       "minor": false,
+       "poi": false,
+       "hasMeta": true,
+       "hasPositivePrompt": true,
+       "onSite": false,
+       "remixOfId": null
+      }
+     ],
+     "downloadUrl": "https://civitai.com/api/download/models/3273057"
+    }
+   ]
+  },
+  {
+   "id": 2741166,
+   "name": "Muse By Stable Yogi Krea2",
+   "coverImageId": null,
+   "sfwCoverImageId": null,
+   "description": "<h2 id=\"muse-by-stable-yogi-krea-2-v4.5-turbo\"><span style=\"color:rgb(250, 176, 5)\">Muse by Stable Yogi · Krea 2 V4.5- </span><span style=\"color:rgb(250, 82, 82)\">Turbo</span></h2><p>V4.5 focuses on <strong>photographic realism and skin texture refinement</strong>. It keeps the candid look of Muse, with particular attention to fine skin detail and natural variation in tone.  <a target=\"_blank\" rel=\"ugc\" href=\"https://forgebun.com/go/pro_models\">Pro version on my portal</a>.</p><h3 id=\"what-it's-good-for\">What it’s good for</h3><p>Try it for close-up portraits, candid full-body photographs, and",
+   "allowNoCredit": false,
+   "allowCommercialUse": [
+    "RentCivit"
+   ],
+   "allowDerivatives": false,
+   "allowDifferentLicense": false,
+   "type": "Checkpoint",
+   "minor": false,
+   "sfwOnly": false,
+   "poi": false,
+   "nsfw": false,
+   "nsfwLevel": 31,
+   "availability": "Public",
+   "hasActivePaidAccess": false,
+   "hasSfwFace": false,
+   "baseModels": [
+    "Krea 2",
+    "Krea 2 Turbo"
+   ],
+   "supportsGeneration": true,
+   "stats": {
+    "downloadCount": 111456,
+    "thumbsUpCount": 3261,
+    "thumbsDownCount": 9,
+    "commentCount": 250,
+    "tippedAmountCount": null
+   },
+   "creator": {
+    "username": "Stable_Yogi",
+    "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f5a706c6-b640-4b6d-8a03-fc8421ec1428/width=96/Stable_Yogi.jpeg"
+   },
+   "tags": [
+    "realism",
+    "base model",
+    "beauty",
+    "instagram",
+    "characters",
+    "muse",
+    "influencers",
+    "avatars"
+   ],
+   "modelVersions": [
+    {
+     "id": 3519093,
+     "index": 3,
+     "name": "V4.5 NVFP4",
+     "baseModel": "Krea 2",
+     "baseModelType": "Standard",
+     "publishedAt": "2026-12-22T12:10:00.000Z",
+     "flags": 0,
+     "availability": "Public",
+     "nsfwLevel": 28,
+     "description": "<p>Muse by Stable Yogi Krea 2 V4.5, NVFP4. This SAFETENSORS build is 7.67 GB. V4.5 refines skin texture while keeping the candid photographic look of Muse.</p><p>Suggested settings: Euler, Beta, 8 ste",
+     "trainedWords": [],
+     "vaeId": null,
+     "coveredNext": true,
+     "paidAccess": null,
+     "supportsGeneration": false,
+     "files": [
+      {
+       "id": 3438978,
+       "sizeKB": 7493843.7109375,
+       "name": "Muse by Stable Yogi Krea2 V4.5 Civ NVFP4 C98.safetensors",
+       "overrideName": null,
+       "type": "Diffusion Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-17T04:50:13.577Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "nvfp4",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "67B5BAB3",
+        "AutoV2": "5B1E86F935",
+        "SHA256": "5B1E86F935A8A9AA7DBE4C4541CB5186179032ED4732A414F27C5332F17CDE39",
+        "CRC32": "C5579799",
+        "BLAKE3": "A1D7C4D91230F227D4000B54832D83AA46496D269F76B593CE2A2DA6FCA03848",
+        "AutoV3": "CF59673FB1C9",
+        "SHA256_12": "5B1E86F935A8"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3519093",
+       "primary": true
+      }
+     ],
+     "images": [],
+     "downloadUrl": "https://civitai.com/api/download/models/3519093"
+    },
+    {
+     "id": 3519072,
+     "index": 4,
+     "name": "V4.5 INT4",
+     "baseModel": "Krea 2",
+     "baseModelType": "Standard",
+     "publishedAt": "2026-12-21T12:10:00.000Z",
+     "flags": 0,
+     "availability": "Public",
+     "nsfwLevel": 30,
+     "description": "<p>Muse by Stable Yogi Krea 2 V4.5, INT4-ConvRot. This SAFETENSORS build is 7.41 GB. V4.5 refines skin texture while keeping the candid photographic look of Muse.</p><p>Suggested settings: Euler, Beta",
+     "trainedWords": [],
+     "vaeId": null,
+     "coveredNext": true,
+     "paidAccess": null,
+     "supportsGeneration": false,
+     "files": [
+      {
+       "id": 3438919,
+       "sizeKB": 7240595.6015625,
+       "name": "Muse by Stable Yogi Krea2 V4.5 Civ INT4-ConvRot C98.safetensors",
+       "overrideName": null,
+       "type": "Diffusion Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": "Not virus-scanned: the file is too large for the virus scanner. Its pickle scan found no code.",
+       "scannedAt": "2026-12-17T03:45:20.063Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "int4",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "09318AE1",
+        "AutoV2": "24D56EB395",
+        "SHA256": "24D56EB3958D379ABEFA5E12B3EC35793310F140986746074CA02BA2BD5695D9",
+        "CRC32": "27B023FF",
+        "BLAKE3": "0ADB9691ABB71F13D08A2939AB42DABF234C5EC365CD1AFA9F22F2ACFBC83A3C",
+        "AutoV3": "330C96E1CF19",
+        "SHA256_12": "24D56EB3958D"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3519072",
+       "primary": true
+      }
+     ],
+     "images": [],
+     "downloadUrl": "https://civitai.com/api/download/models/3519072"
+    }
+   ]
+  },
+  {
+   "id": 2837571,
+   "name": "Minimax H3 Turbo LoRas",
+   "coverImageId": null,
+   "sfwCoverImageId": null,
+   "description": "<p>lightx2v_8step_768p_v1.2 uploaded<br />Current best settings: 8-10 steps, er_sde simple, strength 0.8-1.0<br />pika_h3_flex_fl2va/ref2va_v1_bf16 uploaded<br />Current best settings: 6-8 steps er_sde/res_multistep simple, strength 1.0<br />minimax_h3_dmad_full_dareties_v4_step600_comfy experimentally merged myself with the current best LoRAs uploaded.<br />Current best settings: 6-8 steps, er_sde/lcm, simple, Strength 1.0 Video/Audio Shift 12/3<br />dmad_minimax_h3_4step_full_critic_comfyui uploaded (On par with larryvrhv4 video but better audio quality imo)<br />Current best settings: 6-8 s",
+   "allowNoCredit": true,
+   "allowCommercialUse": [
+    "Image",
+    "RentCivit",
+    "Rent",
+    "Sell",
+    "SellMerge"
+   ],
+   "allowDerivatives": true,
+   "allowDifferentLicense": true,
+   "type": "LORA",
+   "minor": false,
+   "sfwOnly": false,
+   "poi": false,
+   "nsfw": false,
+   "nsfwLevel": 3,
+   "availability": "Public",
+   "hasActivePaidAccess": false,
+   "hasSfwFace": false,
+   "baseModels": [
+    "MiniMax H3"
+   ],
+   "supportsGeneration": true,
+   "stats": {
+    "downloadCount": 68812,
+    "thumbsUpCount": 1510,
+    "thumbsDownCount": 0,
+    "commentCount": 115,
+    "tippedAmountCount": 7260
+   },
+   "creator": {
+    "username": "tsolful",
+    "image": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/ae0860ff-f95c-4a89-9411-9590a8b888ba/width=96/tsolful.jpeg"
+   },
+   "tags": [
+    "base model",
+    "turbo",
+    "h3",
+    "minimax h3"
+   ],
+   "modelVersions": [
+    {
+     "id": 3202732,
+     "index": 0,
+     "name": "larryvrh_4step_pruned",
+     "baseModel": "MiniMax H3",
+     "baseModelType": "Standard",
+     "publishedAt": "2026-08-06T07:17:53.598Z",
+     "flags": 0,
+     "availability": "Public",
+     "nsfwLevel": 2,
+     "description": "",
+     "trainedWords": [],
+     "vaeId": null,
+     "coveredNext": true,
+     "paidAccess": null,
+     "supportsGeneration": true,
+     "files": [
+      {
+       "id": 3091422,
+       "sizeKB": 605747.6484375,
+       "name": "minimax_h3_turbo_v4_step600_pruned_comfyui.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-08T13:39:47.493Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "BF48E1A0",
+        "AutoV2": "4F95AFB2AB",
+        "SHA256": "4F95AFB2AB503EAC876AE5571F4D78B0E0FD0198B626A89F4B7727018ED198A9",
+        "CRC32": "FF351611",
+        "BLAKE3": "EDF9693A4E59C2134423F2D91199ABDA0E5EB7D5681C87050EA6FD40DD4150B7",
+        "AutoV3": "DA26C0C2B8BE",
+        "SHA256_12": "4F95AFB2AB50"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3202732",
+       "primary": true
+      },
+      {
+       "id": 3090387,
+       "sizeKB": 605747.6484375,
+       "name": "minimax_h3_turbo_v4_step600_ema_pruned_comfyui.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-08T05:45:02.325Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "75CF3F01",
+        "AutoV2": "7098ACF3EE",
+        "SHA256": "7098ACF3EE75028FD9FCD948F50FCC8D995057FABB76F86BD3CA2C0FFC58E409",
+        "CRC32": "32B6625C",
+        "BLAKE3": "BD67D679F1BE5049E5DC7789918C06BAD0CD64D1D058CF153F7B25F876B87D9D",
+        "AutoV3": "076A428A59A7",
+        "SHA256_12": "7098ACF3EE75"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3202732?type=Model&format=SafeTensor&fp=bf16"
+      },
+      {
+       "id": 3086567,
+       "sizeKB": 605747.6484375,
+       "name": "minimax_h3_turbo_4step_ckpt850_pruned_comfyui.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-07T01:23:36.895Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "46E16B4A",
+        "AutoV2": "7AACB29AD6",
+        "SHA256": "7AACB29AD6BBD1716B5EC1547072FFD7FD96B7EB195CBD2990815A30CF3D3AA5",
+        "CRC32": "6413F934",
+        "BLAKE3": "CF169DE4BB5E359BD1381F371033FDC5357C95B0B9D3CA84DB262855EAB5201F",
+        "AutoV3": "02DD0FF3DFAE",
+        "SHA256_12": "7AACB29AD6BB"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3202732?type=Model&format=SafeTensor&fp=bf16"
+      },
+      {
+       "id": 3089083,
+       "sizeKB": 605747.703125,
+       "name": "minimax_h3_turbo_4step_ema_ckpt500_pruned_comfyui.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-07T20:02:44.893Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "6D18DD4C",
+        "AutoV2": "1AD5C813E2",
+        "SHA256": "1AD5C813E23C8575BBFA16E7404C0C7F5EF274FB68665F61C860366B3DDD7211",
+        "CRC32": "3F5C9D86",
+        "BLAKE3": "E88BD2A56D572EA8085DFF4E6E0F10AABD49B15EC4220F544E63CAB34B61E83D",
+        "AutoV3": "78F1885CD7E5",
+        "SHA256_12": "1AD5C813E23C"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3202732?type=Model&format=SafeTensor&fp=bf16"
+      },
+      {
+       "id": 3089082,
+       "sizeKB": 605747.6484375,
+       "name": "minimax_h3_turbo_4step_ema_ckpt850_pruned_comfyui.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-07T20:02:37.611Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "16FE2B09",
+        "AutoV2": "CA29F15222",
+        "SHA256": "CA29F15222F42D8A8EDF91DC29FCE8438044E5F65B52FA1EB7396567C2B3A3B4",
+        "CRC32": "6DB36DB5",
+        "BLAKE3": "473D6B4C4D59C3C807284B6B11CA79290823F3CA1D220D956628C275F140880E",
+        "AutoV3": "305AC7CDA975",
+        "SHA256_12": "CA29F15222F4"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3202732?type=Model&format=SafeTensor&fp=bf16"
+      },
+      {
+       "id": 3084283,
+       "sizeKB": 605747.703125,
+       "name": "minimax_h3_turbo_4step_ckpt500_pruned_comfyui.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-06T08:32:23.509Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "70A3E98B",
+        "AutoV2": "7F92761A2E",
+        "SHA256": "7F92761A2E3C8CE9C61177EB3E8836F2BBCB937A6C1615389355CF6DD5DC960D",
+        "CRC32": "07EF5448",
+        "BLAKE3": "C60B42487387D13490D6890C81EF2E4907E3193BAD376E9BD54CB5F52385E79F",
+        "AutoV3": "3F661D79221A",
+        "SHA256_12": "7F92761A2E3C"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3202732?type=Model&format=SafeTensor&fp=bf16"
+      },
+      {
+       "id": 3084287,
+       "sizeKB": 605747.015625,
+       "name": "minimax_h3_turbo_4step_comfy_pruned.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-06T08:35:10.020Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "5E6CE772",
+        "AutoV2": "66CDF3FC5F",
+        "SHA256": "66CDF3FC5FB26D33B6B20B10C83BBD8F2C0E1B1B8C39A67DFED09BA814F5C2C3",
+        "CRC32": "009E1F12",
+        "BLAKE3": "5716AA72CFD821E93EACBF027FCDFA9447077DDF295F1835370FB5299712B665",
+        "AutoV3": "C580191962A0",
+        "SHA256_12": "66CDF3FC5FB2"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3202732?type=Model&format=SafeTensor&fp=bf16"
+      },
+      {
+       "id": 3086842,
+       "sizeKB": 23.9697265625,
+       "name": "MiniMax_H3.json",
+       "overrideName": null,
+       "type": "Other",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-08-07T03:42:40.257Z",
+       "metadata": {
+        "format": "Other",
+        "isRequired": true
+       },
+       "hashes": {
+        "AutoV2": "646BA7972C",
+        "SHA256": "646BA7972C98B06AE5211265C02FA89219809D024FD232AF41C655E8B882677C",
+        "CRC32": "E7BA07EA",
+        "BLAKE3": "83D1679D61113009AA23985FC123E330923D38AFE3F32A66C3235E2F0901BFBF",
+        "AutoV3": "947693924DCD",
+        "SHA256_12": "646BA7972C98"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3202732?type=Other&format=Other"
+      }
+     ],
+     "images": [],
+     "downloadUrl": "https://civitai.com/api/download/models/3202732"
+    },
+    {
+     "id": 3519628,
+     "index": 1,
+     "name": "lightx2v_8step_768p_v1.2",
+     "baseModel": "MiniMax H3",
+     "baseModelType": "Standard",
+     "publishedAt": "2026-12-16T09:06:35.056Z",
+     "flags": 0,
+     "availability": "Public",
+     "nsfwLevel": 2,
+     "description": "",
+     "trainedWords": [],
+     "vaeId": null,
+     "coveredNext": true,
+     "paidAccess": null,
+     "supportsGeneration": true,
+     "files": [
+      {
+       "id": 3437560,
+       "sizeKB": 327739.224609375,
+       "name": "minimax_h3_fl2v_turbo_8step_v1.2_768p_pruned_avg_rank_24_bf16.safetensors",
+       "overrideName": null,
+       "type": "Model",
+       "pickleScanResult": "Success",
+       "pickleScanMessage": null,
+       "virusScanResult": "Success",
+       "virusScanMessage": null,
+       "scannedAt": "2026-12-16T09:06:14.700Z",
+       "metadata": {
+        "format": "SafeTensor",
+        "fp": "bf16",
+        "isRequired": false
+       },
+       "hashes": {
+        "AutoV1": "7CDA11C7",
+        "AutoV2": "77F19EFFC5",
+        "SHA256": "77F19EFFC5F42DF09431A3041DAF326A53FA5850EA8407D82F1C235933D394FB",
+        "CRC32": "9807EE37",
+        "BLAKE3": "741194E564870EC21775D21D753CB9D473A102E6F3CC2A12CFDE3846A4C4F4C9",
+        "AutoV3": "1DAA4FCA3286",
+        "SHA256_12": "77F19EFFC5F4"
+       },
+       "downloadUrl": "https://civitai.com/api/download/models/3519628",
+       "primary": true
+      }
+     ],
+     "images": [],
+     "downloadUrl": "https://civitai.com/api/download/models/3519628"
+    }
+   ]
+  }
+ ],
+ "metadata": {
+  "nextCursor": "39442|634|2600919",
+  "nextPage": "https://civitai.com/api/v1/models?limit=6&nsfw=false&sort=Most%20Downloaded&period=Week&cursor=39442%7C634%7C2600919"
+ }
+}

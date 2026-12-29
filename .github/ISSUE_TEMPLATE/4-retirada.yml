@@ -1,0 +1,35 @@
+name: Retirar algo · Takedown request
+description: Tienes derechos sobre algo de aquí, o es tu web y no quieres que se busque en ella. You hold rights to something here, or it is your site and you do not want it searched.
+labels: [retirada]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Esto se ve en público. Para hacerlo en privado, [escribe aquí](https://github.com/SwonDev/Undaload/security/advisories/new).
+
+        This is public. To do it in private, [write here](https://github.com/SwonDev/Undaload/security/advisories/new).
+  - type: textarea
+    id: que
+    attributes:
+      label: Qué es y dónde está · What and where
+      description: |
+        La dirección del archivo, el nombre de la fuente o en qué pantalla sale.
+        The address of the file, the name of the source or the screen where it shows up.
+    validations: { required: true }
+  - type: textarea
+    id: quien
+    attributes:
+      label: Qué relación tienes con ello · Your relation to it
+      description: |
+        Es tuyo, representas a quien lo hizo o llevas esa web. No pongas documentos ni datos personales.
+        It is yours, you represent whoever made it, or you run that site. Do not post documents or personal details.
+    validations: { required: true }
+  - type: dropdown
+    id: pides
+    attributes:
+      label: Qué pides · What you ask for
+      options:
+        - Que se quite · Remove it
+        - Que se corrija la autoría o la licencia · Fix the credit or the license
+        - Que Undaload no busque en mi web · Not to search my site
+    validations: { required: true }

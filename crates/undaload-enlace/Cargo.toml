@@ -1,0 +1,30 @@
+[package]
+name = "undaload-enlace"
+description = "Mandar un archivo a quien no tiene Undaload: un enlace, su navegador y este Mac, sin nadie en medio que lo vea."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+
+[dependencies]
+aws-lc-rs = { version = "1", default-features = false }
+base64 = "0.22"
+futures-util = { version = "0.3", default-features = false, features = ["alloc", "sink", "std"] }
+hmac = "0.13"
+# Los mensajes de Nostr van firmados: sin firma, ningún repetidor los pasa. Cada enlace usa una clave que no vuelve a usarse.
+k256 = { version = "0.14", default-features = false, features = ["schnorr", "std"] }
+rand = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+# La conexión directa con el navegador del otro. No abre enchufes ni hilos: solo dice qué hay que mandar.
+str0m = { version = "0.26", default-features = false, features = ["aws-lc-rs"] }
+tokio = { version = "1", features = ["io-util", "macros", "net", "rt", "sync", "time"] }
+tokio-tungstenite = { version = "0.30", default-features = false, features = ["handshake"] }
+tokio-util = { version = "0.7", features = ["rt"] }
+undaload-sistema.workspace = true
+
+[dev-dependencies]
+undaload-encierro.workspace = true
+tokio = { version = "1", features = ["full", "test-util"] }

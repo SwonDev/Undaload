@@ -1,0 +1,26 @@
+name: Una idea · An idea
+description: Algo que te haría la vida más fácil. Something that would make your life easier.
+labels: [idea]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Qué te pasa ahora · What happens today
+      description: |
+        El problema, antes que la solución. ¿Cuándo te pasa y qué haces hoy para salir del paso?
+        The problem, before the solution. When does it happen, and how do you get by today?
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: Qué te gustaría · What you would like
+    validations: { required: true }
+  - type: checkboxes
+    id: repaso
+    attributes:
+      label: Antes de enviarla · Before sending
+      options:
+        - label: He buscado si ya estaba propuesta · I have looked for an existing one
+          required: true
+        - label: No pide saltarse captchas, DRM, pagos ni inicios de sesión · It does not ask to get around captchas, DRM, payments or sign-ins
+          required: true

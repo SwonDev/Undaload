@@ -1,0 +1,398 @@
+{
+ "data": {
+  "Catalog": {
+   "searchStore": {
+    "elements": [
+     {
+      "title": "El faro de la niebla",
+      "description": "El faro de la niebla",
+      "offerType": "OTHERS",
+      "keyImages": [
+       {
+        "type": "OfferImageTall",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/alta.png"
+       },
+       {
+        "type": "OfferImageWide",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/ancha.png"
+       }
+      ],
+      "productSlug": null,
+      "categories": [
+       {
+        "path": "freegames"
+       },
+       {
+        "path": "games"
+       },
+       {
+        "path": "applications"
+       }
+      ],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [
+       {
+        "pageSlug": "el-faro-1a2b3c",
+        "pageType": "productHome"
+       }
+      ],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 0
+       }
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-22T16:00:00.000Z",
+           "endDate": "2026-12-23T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     },
+     {
+      "title": "Juego misterioso 8",
+      "description": "Juego misterioso 8",
+      "offerType": "OTHERS",
+      "keyImages": [
+       {
+        "type": "OfferImageTall",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/alta.png"
+       },
+       {
+        "type": "OfferImageWide",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/ancha.png"
+       }
+      ],
+      "productSlug": "[]",
+      "categories": [
+       {
+        "path": "freegames"
+       },
+       {
+        "path": "games"
+       },
+       {
+        "path": "applications"
+       }
+      ],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 0
+       }
+      },
+      "promotions": {
+       "promotionalOffers": [],
+       "upcomingPromotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-23T16:00:00.000Z",
+           "endDate": "2026-12-24T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "title": "Sin ficha propia",
+      "description": "Sin ficha propia",
+      "offerType": "OTHERS",
+      "keyImages": [
+       {
+        "type": "OfferImageTall",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/alta.png"
+       },
+       {
+        "type": "OfferImageWide",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/ancha.png"
+       }
+      ],
+      "productSlug": "[]",
+      "categories": [
+       {
+        "path": "freegames"
+       },
+       {
+        "path": "games"
+       },
+       {
+        "path": "applications"
+       }
+      ],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 0
+       }
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-22T16:00:00.000Z",
+           "endDate": "2026-12-23T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     },
+     {
+      "title": "Caducado",
+      "description": "Caducado",
+      "offerType": "OTHERS",
+      "keyImages": [
+       {
+        "type": "OfferImageTall",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/alta.png"
+       },
+       {
+        "type": "OfferImageWide",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/ancha.png"
+       }
+      ],
+      "productSlug": "caducado",
+      "categories": [
+       {
+        "path": "freegames"
+       },
+       {
+        "path": "games"
+       },
+       {
+        "path": "applications"
+       }
+      ],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 0
+       }
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-10T16:00:00.000Z",
+           "endDate": "2026-12-17T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     },
+     {
+      "title": "Rebajado a medias",
+      "description": "Rebajado a medias",
+      "offerType": "OTHERS",
+      "keyImages": [
+       {
+        "type": "OfferImageTall",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/alta.png"
+       },
+       {
+        "type": "OfferImageWide",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/ancha.png"
+       }
+      ],
+      "productSlug": "medias",
+      "categories": [
+       {
+        "path": "freegames"
+       },
+       {
+        "path": "games"
+       },
+       {
+        "path": "applications"
+       }
+      ],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 0
+       }
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-22T16:00:00.000Z",
+           "endDate": "2026-12-29T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 50
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     },
+     {
+      "title": "Trajes para El faro",
+      "description": "Trajes para El faro",
+      "offerType": "OTHERS",
+      "keyImages": [
+       {
+        "type": "OfferImageTall",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/alta.png"
+       },
+       {
+        "type": "OfferImageWide",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/ancha.png"
+       }
+      ],
+      "productSlug": "trajes",
+      "categories": [
+       {
+        "path": "freegames"
+       },
+       {
+        "path": "addons"
+       },
+       {
+        "path": "games"
+       }
+      ],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 0
+       }
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-22T16:00:00.000Z",
+           "endDate": "2026-12-23T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     },
+     {
+      "title": "El faro de la niebla Demo",
+      "description": "El faro de la niebla Demo",
+      "offerType": "OTHERS",
+      "keyImages": [
+       {
+        "type": "OfferImageTall",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/alta.png"
+       },
+       {
+        "type": "OfferImageWide",
+        "url": "https://cdn1.epicgames.com/spt-assets/1/ancha.png"
+       }
+      ],
+      "productSlug": "faro-demo",
+      "categories": [
+       {
+        "path": "freegames"
+       },
+       {
+        "path": "games"
+       },
+       {
+        "path": "applications"
+       }
+      ],
+      "catalogNs": {
+       "mappings": []
+      },
+      "offerMappings": [],
+      "price": {
+       "totalPrice": {
+        "discountPrice": 0,
+        "originalPrice": 0
+       }
+      },
+      "promotions": {
+       "promotionalOffers": [
+        {
+         "promotionalOffers": [
+          {
+           "startDate": "2026-12-22T16:00:00.000Z",
+           "endDate": "2026-12-23T16:00:00.000Z",
+           "discountSetting": {
+            "discountType": "PERCENTAGE",
+            "discountPercentage": 0
+           }
+          }
+         ]
+        }
+       ],
+       "upcomingPromotionalOffers": []
+      }
+     }
+    ],
+    "paging": {
+     "count": 1000,
+     "total": 7
+    }
+   }
+  }
+ },
+ "extensions": {}
+}
